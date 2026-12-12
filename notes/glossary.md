@@ -14,7 +14,7 @@ confirm.
 | correct solution | درست حل | Preferred over اچھا حل for the mathematical sense |
 | to find, to search | تلاش کرنا | |
 | fundamentally | بنیادی طور پر | |
-| artificial intelligence | مصنوعی ذہانت | |
+| artificial intelligence | AI | Written as AI everywhere, subtitle included; مصنوعی ذہانت is not used |
 | mathematics | ریاضی | |
 | research | تحقیق | |
 | algorithm | الگورتھم | |
@@ -27,6 +27,8 @@ confirm.
 | the unseen | غیب | |
 | innate nature | فطرت | |
 | faith | ایمان | |
+| Quran reference | (قرآن 10:6) (?) | Reference only, no translation. Proofreaders to choose Western or Urdu digits |
+| seating plan | (?) | Chapter 1 puzzle |
 
 ## Key sentences
 

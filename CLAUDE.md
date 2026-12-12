@@ -20,13 +20,19 @@ before changing anything.
    bil-ghayb) are presented as parallels, never as derivations.
 3. **Do not run down the West.** Knowledge is a relay across civilisations.
    The message is "this belongs to you too".
-4. **One idea per chapter, one puzzle per chapter.** About two pages each.
+4. **One idea per chapter, one puzzle per chapter.** Keep to the word
+   budget in `OUTLINE.md` (about 1,000 English words a chapter).
 5. **End with questions.** The final chapter gives no verdict.
 6. **Plain language.** No jargon without a one-line explanation. A reader
    with matric-level mathematics must be able to follow.
-7. **Quran references** are given by surah and ayah number. Quoted Arabic and
-   its Urdu translation must be checked by the proofreaders; name the
-   translation used.
+7. **Quran references** are given as a reference only, in the form
+   (Quran 10:6), in English and in Urdu alike. Do not print translations:
+   they cannot carry the full expression of the Arabic and can mislead.
+   The text may state the idea an ayah is cited for; the proofreaders
+   confirm that each reference supports that idea.
+8. **Neutral on humans and machines.** Machines are tools people build to
+   pursue their own goals. The booklet does not argue that human minds
+   escape the limits machines face, nor that they do not.
 
 ## Workflow
 
@@ -43,10 +49,17 @@ before changing anything.
 
 - Title word: ثبوت (proof), not دلیل. The booklet questions whether truth
   needs proof; it does not question reasoning.
+- The title is written to draw readers in. It is not a definition of
+  P vs NP; the problem itself is discussed at length inside (chapter 3).
+- "AI" replaces مصنوعی ذہانت everywhere, subtitle included.
+- Length: 40 to 50 printed pages at most, all in.
+- Findable, verifiable and true are linked layers, not equal ones. The text
+  must keep them distinct and never present them as the same thing.
+- The chapter 1 puzzle uses an everyday Pakistani setting, not Sudoku.
 
 ## Open decisions
 
-- Whether to print مصنوعی ذہانت alone or مصنوعی ذہانت (AI) in the subtitle.
+None at present.
 
 ## Commits
 

@@ -3,17 +3,33 @@
 Principle: do not argue the conclusion. Walk the reader through a series of
 small surprises until they arrive at the question themselves.
 
-Target: a preface plus 8 chapters, about 2 pages each, 18 pages plus title
-and closing, in English. Urdu set in Nastaliq usually runs longer than the
-English, so the printed booklet will be larger.
-
-Hard ceiling: 40 to 50 printed pages in all, including the preface, title,
+Hard ceiling: 40 to 50 printed pages in all, including the title, preface,
 puzzles, answers and further reading.
+
+## Budget
+
+Urdu set in Nastaliq takes more room than English, so the budget is kept in
+English words and checked against the first typeset chapter.
+
+| Part | English words | Rough printed Urdu pages |
+| --- | --- | --- |
+| Preface | about 600 | 2 to 3 |
+| Chapter 3 (P vs NP at length) | up to 1,400 | 5 to 6 |
+| Each other chapter (1, 2, 4 to 8) | about 1,000 | 4 |
+| Answers, further reading | about 500 | 2 |
+| Title and front matter | | 2 to 3 |
+| **Total** | **about 9,500** | **about 40 to 45** |
+
+This leaves a few pages of margin under the ceiling for figures and puzzle
+grids. If the first typeset chapter runs longer than 4 pages, cut the word
+budget before drafting further chapters.
+
+## Chapters
 
 | # | Chapter | The surprise | Puzzle for the reader |
 | --- | --- | --- | --- |
 | 0 | Preface | Why the author asked the question, and what the booklet is not | None |
-| 1 | A puzzle | Checking is easy, solving is hard, and nobody knows why | A Sudoku grid |
+| 1 | A puzzle | Checking is easy, solving is hard, and nobody knows why | A wedding seating plan |
 | 2 | This is your inheritance | The roots of computing run through Baghdad and this very soil | Who gave "algorithm" its name? |
 | 3 | The question itself | P vs NP, with a million-dollar prize, is still open | Is recognising easier than finding? |
 | 4 | The shock | Mathematics proved that some truths cannot be proven | "This statement cannot be proved" |
@@ -25,6 +41,11 @@ puzzles, answers and further reading.
 ## The three nested layers (backbone of chapters 3 to 5)
 
 findable ⊆ verifiable ⊆ true
+
+The layers are linked, but they are not equal, and the text must keep them
+distinct. Each is contained in the next; whether the first two differ is
+unknown, while the third is proven to reach beyond what any system can
+prove.
 
 1. What can be found efficiently (P).
 2. What can be verified efficiently (NP). Whether this is strictly larger

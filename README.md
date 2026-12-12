@@ -7,7 +7,7 @@ booklet is more likely to be picked up and finished.
 
 **Title:** کیا حق کی پہچان ثبوت کی محتاج ہے؟
 
-**Subtitle:** ریاضی اور جدید تحقیق کی روشنی میں: کیا مصنوعی ذہانت اس بنیادی سوال کا جواب دے سکتی ہے؟
+**Subtitle:** ریاضی اور جدید تحقیق کی روشنی میں: کیا AI اس بنیادی سوال کا جواب دے سکتی ہے؟
 
 **Author:** Muhammad Usman Jamil Bhatti
 

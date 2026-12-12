@@ -13,7 +13,9 @@ Leave the reader thinking. No verdict.
   does that recognition come from?
 - Is creating really harder than recognising? What would it mean if it
   were not?
-- If a machine cannot step outside its own rules, can a human?
+- Machines are tools we build to pursue our own goals. Do the limits in
+  this booklet belong to the tools, to the people who build them, or to
+  both?
 - What would you need to see to change your mind, in either direction?
 - Which unsolved problem will someone from this region solve next?
 

@@ -4,7 +4,8 @@ Status: outline
 
 ## Purpose
 
-State P vs NP in plain language and make clear it is unsolved.
+State P vs NP in plain language and make clear it is unsolved. This is the
+chapter where the problem is discussed at length (budget up to 1,400 words).
 
 ## Points to cover
 
@@ -20,6 +21,13 @@ State P vs NP in plain language and make clear it is unsolved.
 - History in brief: Cook (1971), Levin, Karp's 21 problems (1972). Thousands
   of problems turned out to be the same problem in disguise (NP-complete).
 - Most researchers believe P is not equal to NP. Belief is not proof.
+- Why not chess? Chess is hard in a different way. For chess played on
+  ever larger boards, it is proven that no fast method can always find the
+  winning move. And unlike the seating plan, there is no known quick way
+  even to check that a claimed winning strategy really wins: the strategy
+  itself can be enormous. The seating plan is the right example because
+  checking it is easy. (Do not say chess is proven to lie outside NP; that
+  is not known.)
 
 ## Puzzle
 

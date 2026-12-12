@@ -15,13 +15,13 @@ beyond proof, is "I believe only what can be verified" a sound rule?
   itself has shown that this rule fails even inside mathematics.
 - One answer from the Islamic tradition, offered as a parallel and not a
   proof:
-  - Fitra: the inborn capacity to recognise truth (7:172).
+  - Fitra: the inborn capacity to recognise truth (Quran 7:172).
   - Revelation as what is shown to us, which we could not have produced but
-    can recognise (2:23, 4:82).
-  - Iman bil-ghayb: trust in what lies beyond verification (2:3).
-  - Human knowledge is real but measured (17:85, 2:255).
+    can recognise (Quran 2:23, Quran 4:82).
+  - Iman bil-ghayb: trust in what lies beyond verification (Quran 2:3).
+  - Human knowledge is real but measured (Quran 17:85, Quran 2:255).
 - The third gap, which mathematics cannot describe: knowing and still
-  refusing (Iblis, 7:12). The obstacle is not always information.
+  refusing (Iblis, Quran 7:12). The obstacle is not always information.
 - Islam does not reject reasoning. It asks for it. The claim here is
   narrower: reasoning has an edge, and truth continues past it.
 - Honest caveat in the text: none of this is a mathematical proof of faith.
@@ -34,5 +34,6 @@ verified?
 
 ## Claims to verify
 
-See `notes/fact-check.md` rows tagged ch7. All ayah references and their
-translations go to the proofreaders.
+See `notes/fact-check.md` rows tagged ch7. Ayat are cited by reference only,
+with no translation; the proofreaders confirm each one supports the idea it
+is cited for.
