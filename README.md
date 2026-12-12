@@ -45,6 +45,7 @@ with questions, not a verdict.
 
 | # | Chapter | English | Verified | Urdu | Proofread |
 | --- | --- | --- | --- | --- | --- |
+| 0 | Preface | draft | no | no | no |
 | 1 | A puzzle | outline | no | no | no |
 | 2 | This is your inheritance | outline | no | no | no |
 | 3 | The question itself | outline | no | no | no |

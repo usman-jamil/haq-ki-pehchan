@@ -9,6 +9,9 @@ could look up (book, paper, encyclopedia entry, official page).
 
 | ID | Ch | Claim | Status | Source | Notes |
 | --- | --- | --- | --- | --- | --- |
+| F25 | 0 | AI has begun to help solve mathematical problems that stood open for decades | unverified | | Wording softened to "help solve"; still needs one sourced example |
+| F26 | 0 | P vs NP is still unsolved | unverified | | Recheck just before printing |
+| F27 | 0 | In 1931 Gödel proved that any consistent system of rules rich enough for arithmetic contains true statements it cannot prove | unverified | | Preface wording corrected from "can never be proven". See F17 |
 | F01 | 1 | Generalised Sudoku (n² x n² grids) is NP-complete | unverified | | Yato and Seta, 2003 is the usual citation |
 | F02 | 1 | P vs NP is a Clay Millennium Prize problem worth US$1 million | unverified | | Check claymath.org |
 | F03 | 2 | "Algorithm" derives from the Latinised name of al-Khwarizmi | unverified | | |

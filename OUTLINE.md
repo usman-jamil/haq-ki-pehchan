@@ -12,6 +12,7 @@ puzzles, answers and further reading.
 
 | # | Chapter | The surprise | Puzzle for the reader |
 | --- | --- | --- | --- |
+| 0 | Preface | Why the author asked the question, and what the booklet is not | None |
 | 1 | A puzzle | Checking is easy, solving is hard, and nobody knows why | A Sudoku grid |
 | 2 | This is your inheritance | The roots of computing run through Baghdad and this very soil | Who gave "algorithm" its name? |
 | 3 | The question itself | P vs NP, with a million-dollar prize, is still open | Is recognising easier than finding? |
