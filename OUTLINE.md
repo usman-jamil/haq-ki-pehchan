@@ -3,7 +3,12 @@
 Principle: do not argue the conclusion. Walk the reader through a series of
 small surprises until they arrive at the question themselves.
 
-Target: 8 chapters, about 2 pages each, 16 pages plus title and closing.
+Target: a preface plus 8 chapters, about 2 pages each, 18 pages plus title
+and closing, in English. Urdu set in Nastaliq usually runs longer than the
+English, so the printed booklet will be larger.
+
+Hard ceiling: 40 to 50 printed pages in all, including the preface, title,
+puzzles, answers and further reading.
 
 | # | Chapter | The surprise | Puzzle for the reader |
 | --- | --- | --- | --- |

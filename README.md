@@ -1,7 +1,9 @@
 # Haq ki Pehchan
 
-A short Urdu booklet (10 to 20 pages) for curious young readers in Pakistan,
-to be printed and distributed free.
+A short Urdu booklet for curious young readers in Pakistan, to be printed
+and distributed free. It must stay short: no more than 40 to 50 printed
+pages in all, because reading books is not a widespread habit and a thin
+booklet is more likely to be picked up and finished.
 
 **Title:** کیا حق کی پہچان ثبوت کی محتاج ہے؟
 
