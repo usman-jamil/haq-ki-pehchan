@@ -3,7 +3,7 @@
 A short Urdu booklet (10 to 20 pages) for curious young readers in Pakistan,
 to be printed and distributed free.
 
-**Title:** کیا حق کی پہچان دلیل کی محتاج ہے؟
+**Title:** کیا حق کی پہچان ثبوت کی محتاج ہے؟
 
 **Subtitle:** ریاضی اور جدید تحقیق کی روشنی میں: کیا مصنوعی ذہانت اس بنیادی سوال کا جواب دے سکتی ہے؟
 

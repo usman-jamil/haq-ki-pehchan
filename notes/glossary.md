@@ -8,8 +8,8 @@ confirm.
 | --- | --- | --- |
 | truth | حق | Title word |
 | recognition | پہچان | Title word |
-| reasoning, argument | دلیل | Title word (see open decision in CLAUDE.md) |
-| proof, evidence | ثبوت | |
+| reasoning, argument | دلیل | Not the title word; title uses ثبوت |
+| proof, evidence | ثبوت | Title word |
 | solution | حل | |
 | correct solution | درست حل | Preferred over اچھا حل for the mathematical sense |
 | to find, to search | تلاش کرنا | |

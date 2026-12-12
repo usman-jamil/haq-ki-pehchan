@@ -39,10 +39,13 @@ before changing anything.
 - Proofreaders' corrections go in `ur/review-log.md`.
 - Update the status table in `README.md` when a chapter changes stage.
 
+## Settled decisions
+
+- Title word: ثبوت (proof), not دلیل. The booklet questions whether truth
+  needs proof; it does not question reasoning.
+
 ## Open decisions
 
-- Title word: دلیل (current) or ثبوت. If دلیل stays, chapter 1 or 7 must make
-  clear the booklet is not against reasoning.
 - Whether to print مصنوعی ذہانت alone or مصنوعی ذہانت (AI) in the subtitle.
 
 ## Commits
