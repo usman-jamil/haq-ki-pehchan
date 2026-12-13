@@ -36,6 +36,16 @@ confirm.
 | beyond proof | ثبوت سے ماورا (?) | Ch2 to ch4 only. Keep distinct from "beyond measurement" and "beyond comprehension" |
 | this sentence is false | یہ جملہ جھوٹا ہے (?) | Ch2 riddle, painted on a truck in illustration 2.3 |
 | this statement cannot be proved | اس بیان کو ثابت نہیں کیا جا سکتا (?) | Ch2 puzzle |
+| member (of a set) | رکن (?) | Ch3. Keep apart from "subset": a set's subsets are not said to be "contained" in it as members |
+| free of contradiction | تضاد سے پاک (?) | Ch2 and ch3. Same choice as the "consistent" row above |
+| contradiction | تضاد | |
+| second theorem (Gödel's) | گوڈل کا دوسرا مسئلہ (?) | Ch3. Follow whatever the proofreaders choose for "theorem" |
+| to vouch for (oneself) | اپنی ضمانت دینا (?) | Ch3. Not تصدیق کرنا, which is kept for "verify" |
+| to certify | سند دینا (?) | Ch3 role: no system can fully certify itself |
+| assumption | مفروضہ | Ch3: "we cross that bridge from outside, on an assumption" |
+| from outside / from inside | باہر سے / اندر سے | Ch3 title idea |
+| set of everything | ہر چیز کا سیٹ (?) | Ch3 puzzle |
+| slip (of paper) | پرچی | Ch3 classroom argument |
 
 ## Key sentences
 
