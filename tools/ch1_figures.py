@@ -60,6 +60,12 @@ def map_figure(title, route=None):
             (x1, y1), (x2, y2) = xy(a), xy(b)
             body.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" '
                         f'y2="{y2:.1f}" stroke="{GREEN}" stroke-width="3"/>')
+            # Direction arrow at 72% of the leg, clear of the distance label.
+            ax, ay = x1 + (x2 - x1) * 0.72, y1 + (y2 - y1) * 0.72
+            ang = math.degrees(math.atan2(y2 - y1, x2 - x1))
+            body.append(f'<polygon points="7,0 -6,-6 -6,6" fill="{GREEN}" '
+                        f'transform="translate({ax:.1f},{ay:.1f}) '
+                        f'rotate({ang:.1f})"/>')
             mx, my = (x1 + x2) / 2, (y1 + y2) / 2
             if math.hypot(x2 - x1, y2 - y1) < 90:  # short leg: label above
                 my -= 24
