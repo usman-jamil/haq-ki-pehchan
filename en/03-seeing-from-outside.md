@@ -9,8 +9,13 @@ always points beyond.
 
 ## Points to cover
 
-- Every set is a subset of itself. A thing contains itself. Yet containing
-  yourself is not the same as certifying yourself.
+- A system can speak about itself: Gödel built a statement that talks about
+  its own provability. Yet describing yourself is not the same as
+  certifying yourself.
+- Wording note: do not write "a set contains itself". Every set is a
+  *subset* of itself (it includes all its own members), but being a
+  *member* of itself is a different matter, and in ordinary set theory no
+  set is. Keep "subset" and "member" apart in the text.
 - Gödel's second theorem: a consistent system cannot prove its own
   consistency. To be sure the rules are sound you must step outside them.
 - Seeing that Gödel's unprovable statement is true means standing outside
