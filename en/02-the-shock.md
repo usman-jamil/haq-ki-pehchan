@@ -139,8 +139,8 @@ once found, checking them is routine.
 Chapter 1 asked whether *finding* is really harder than *checking*, and
 nobody knows. Gödel answered a different question, about the next gap:
 whether everything *true* can be *checked* by a proof. It cannot. For his
-statement the trouble is not that the proof is hard to find. There is no
-proof to find.
+statement the trouble is not that the proof is hard to find. With these
+rules, there is no proof to find.
 
 So the layers really are different. What can be found sits inside what can
 be checked, which sits inside what is true. Whether the first two are the
@@ -162,6 +162,10 @@ Results this surprising are easy to stretch. Three warnings:
   just understood why one of them is true.
 - It does **not** prove anything about God. It says one precise thing:
   in mathematics, truth is larger than proof.
+
+Still, that one thing is worth a moment's thought outside mathematics.
+Many of us now trust only what can be checked. Yet in the most exact
+subject we have, checking does not reach every truth.
 
 But look again at the case argument. We said the statement is true *if the
 rules never prove anything false*. How do we know that about our rules?
