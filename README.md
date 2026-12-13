@@ -14,7 +14,7 @@ booklet is more likely to be picked up and finished.
 ## What the booklet does
 
 It has one subject: truth beyond what can be verified. It starts from a
-famous unsolved question in mathematics (P vs NP: is recognising a correct
+famous unsolved question in mathematics (P vs NP: is checking a correct
 answer fundamentally easier than finding one?), moves through the proven
 limits of proof (Gödel, Turing), asks whether the same pattern holds in
 human life, and invites the reader to consider that a truth beyond our

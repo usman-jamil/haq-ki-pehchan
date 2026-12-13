@@ -8,7 +8,7 @@ versus NP, remains unsolved. I wanted to understand why. So I questioned an
 AI about it, back and forth, until I understood what the problem actually
 asks. The more I understood, the less it looked like just another
 mathematical problem, and the more it looked like a question of philosophy.
-One line stayed with me: is recognising a correct answer fundamentally
+One line stayed with me: is checking a correct answer fundamentally
 easier than finding one?
 
 That question led to another discovery, one that surprised me more. In 1931

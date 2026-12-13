@@ -7,12 +7,13 @@ confirm.
 | English | Urdu | Notes |
 | --- | --- | --- |
 | truth | حق | Title word |
-| recognition | پہچان | Title word |
+| recognition | پہچان | Title word. Reserved for recognising truth; not used for checking an answer in P vs NP |
 | reasoning, argument | دلیل | Not the title word; title uses ثبوت |
 | proof, evidence | ثبوت | Title word |
 | solution | حل | |
 | correct solution | درست حل | Preferred over اچھا حل for the mathematical sense |
 | to find, to search | تلاش کرنا | |
+| to check (an answer) | جانچنا (?) | P vs NP sense, ch1 onwards. Keeps پہچان free for the title question |
 | fundamentally | بنیادی طور پر | |
 | artificial intelligence | AI | Written as AI everywhere, subtitle included; مصنوعی ذہانت is not used |
 | mathematics | ریاضی | |
@@ -38,5 +39,5 @@ confirm.
 
 ## Key sentences
 
-- Is recognising a correct solution fundamentally easier than finding one?
-  کیا کسی درست حل کو پہچاننا، اسے تلاش کرنے سے بنیادی طور پر آسان ہے؟
+- Is checking a correct solution fundamentally easier than finding one?
+  کیا کسی درست حل کو جانچنا، اسے تلاش کرنے سے بنیادی طور پر آسان ہے؟ (?)
