@@ -32,8 +32,12 @@ page; do not add new hues):
   fills and light only, never for text
 - Paper #FBF6EC: background
 Skin tones, fabric, sky and shadow are made from tints of these colours.
-No neutral greys or browns outside the palette: shadows and glows are
-tints of ink or saffron.
+No neutral greys or browns outside the palette, anywhere (roads, metal,
+walls, clothing, birds, buckets): use tints of ink instead. Shadows and
+glows are tints of ink or saffron.
+Never add a lantern, tick or sun that the prompt does not ask for: each
+icon carries a meaning (finding, checked or proved, true), and an extra one
+can say the opposite of the text.
 Saffron means WHAT IS TRUE in this booklet, so do not use saffron as a
 decorative fill behind question marks or doubtful things.
 Colour must never be the only signal: green and terracotta look alike to
@@ -54,7 +58,10 @@ placeholder where the official Survey of Pakistan outline will be placed.
 Do not draw any other country's borders.
 
 Faces: everyone in the foreground and middle ground has a simple face
-(eyes, mouth) and recognisably Pakistani dress; no faceless blocks.
+(eyes, mouth) and recognisably Pakistani dress; no faceless blocks, and no
+arm or object covering a face.
+Groups: when a prompt asks for boys and girls, make the difference easy to
+see (dupatta, braid or hair for girls; short hair or cap for boys).
 
 Export: SVG or PDF (vector) as well as PNG at 300 dpi at the printed size.
 
