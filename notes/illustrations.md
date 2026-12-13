@@ -25,21 +25,50 @@ the illustration appears.
   `tools/` (chapter 1: `tools/ch1_figures.py`). Their English
   labels are replaced with Urdu for the printed edition.
 
+## Prompts for Claude Design
+
+Ready-to-paste prompts, one file per chapter, in `notes/prompts/`
+(chapter 1: `notes/prompts/ch1-claude-design.md`). Each file starts with a
+shared style block that carries the rules above.
+
 ## Status values
 
-`brief` (described only), `sketch`, `final`. Diagrams in `en/figures/` start
+`brief` (described only), `sketch`, `final`. Sketches and restyles live in
+`en/illustrations/ch<N>/`. Diagrams in `en/figures/` start
 at `draft`.
 
 ## List
 
 | ID | Ch | Kind | Subject | Size | Status |
 | --- | --- | --- | --- | --- | --- |
-| 1.1 | 1 | Illustration | Salesman at a bus terminal tracing a route on a wall map of Pakistan | full width | brief |
+| 1.1 | 1 | Illustration | Salesman at a bus terminal tracing a route on a wall map of Pakistan | full width | sketch |
 | 1.2 | 1 | Figure | Eight cities on the map (`ch1-map-cities.svg`); outline from the official map | half page | draft |
 | 1.3 | 1 | Figure | Distance chart, road-atlas style (`ch1-distance-chart.svg`) | half page | draft |
 | 1.4 | 1 | Figure | The friend's route with leg distances (`ch1-friends-route.svg`) | half page | draft |
-| 1.5 | 1 | Illustration | Finding (crumpled paper, crossed-out map) vs checking (adding a column) | half width | brief |
-| 1.6 | 1 | Illustration | Three small drawings: lantern over a dark map, ticking a sum, map in morning sun | small strip | brief |
-| 1.7 | 1 | Illustration | School van, delivery rider in a bazaar, truck with truck art on the GT Road | full width strip | brief |
-| 1.8 | 1 | Illustration | Rooftop at night, charpai, stars, notebook with a route sketched | half page | brief |
-| 1.9 | 1 | Illustration | Lahore (P) inside Punjab (NP), Faisalabad with a question mark | small | brief |
+| 1.5 | 1 | Illustration | Finding (crumpled paper, crossed-out map) vs checking (adding a column) | half width | sketch |
+| 1.6 | 1 | Illustration | Three small drawings: lantern over a dark map, ticking a sum, map in morning sun | small strip | sketch |
+| 1.7 | 1 | Illustration | School van, delivery rider in a bazaar, truck with truck art on the GT Road | full width strip | sketch |
+| 1.8 | 1 | Illustration | Rooftop at night, charpai, stars, notebook with a route sketched | half page | sketch |
+| 1.9 | 1 | Illustration | Lahore (P) inside Punjab (NP), Faisalabad with a question mark | small | sketch |
+
+## Review of the chapter 1 sketches
+
+Made with Claude Design from `notes/prompts/ch1-claude-design.md` (PNG,
+RGB). Files in `en/illustrations/ch1/`. Checked against the briefs and
+`notes/design.md`. Round 1 was reviewed first; round 2 applied the
+revision prompts and replaced the round 1 files.
+
+| ID | Round 2 result | Still open |
+| --- | --- | --- |
+| 1.1 | Fixed: woman in chador, faces on background people, truck-art trim on the coach | The man by the chai stall still has his arm across his face; minor |
+| 1.2 | Unchanged (not revised). Layout reference; the SVG stays the source | None |
+| 1.3 | Unchanged (not revised). All 28 distances match `tools/ch1_route.py` | None |
+| 1.4 | Not fixed: the new arrows sit under the distance labels, so only one shows | Resolved in the source instead: `ch1-friends-route.svg` now has an arrow on every leg, clear of the labels. Use the SVG |
+| 1.5 | Fixed: crumpled paper, comic puzzled face, dupatta worn as school uniform | None |
+| 1.6 | Fixed: panels 1 and 3 show the same map and route | The hand in panel 1 is still stiff; acceptable at icon size |
+| 1.7 | Fixed: motorbike, five children, rich truck art with crown, flowers and chains | All five children look like girls; the brief asks for boys and girls. The van's open door is a dark grey outside the palette |
+| 1.8 | Fixed: looking up at the sky, saffron light, kite snagged on the wire | None |
+| 1.9 | Fixed: plain cream disc behind the question mark | None |
+
+For print: ask for SVG or PDF exports where possible (these are flat,
+vector-style drawings), or PNG at 300 dpi at the final printed size.
