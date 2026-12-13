@@ -22,13 +22,14 @@ the illustration appears.
   `notes/design.md`. Finding, checking and what is true always use their
   colour and icon (terracotta lantern, green tick, saffron sun).
 - Diagrams (`Figure`) are drawn in `en/figures/` as SVG by scripts in
-  `tools/` (chapter 1: `tools/ch1_figures.py`). Their English
+  `tools/` (chapter 1: `tools/ch1_figures.py`; chapter 2: `tools/ch2_figures.py`). Their English
   labels are replaced with Urdu for the printed edition.
 
 ## Prompts for Claude Design
 
 Ready-to-paste prompts, one file per chapter, in `notes/prompts/`
-(chapter 1: `notes/prompts/ch1-claude-design.md`). Each file starts with a
+(chapter 1: `notes/prompts/ch1-claude-design.md`; chapter 2:
+`notes/prompts/ch2-claude-design.md`). Each file starts with a
 shared style block that carries the rules above.
 
 ## Status values
@@ -50,6 +51,12 @@ at `draft`.
 | 1.7 | 1 | Illustration | School van, delivery rider in a bazaar, truck with truck art on the GT Road | full width strip | sketch |
 | 1.8 | 1 | Illustration | Rooftop at night, charpai, stars, notebook with a route sketched | half page | sketch |
 | 1.9 | 1 | Illustration | Lahore (P) inside Punjab (NP), Faisalabad with a question mark | small | sketch |
+| 2.1 | 2 | Illustration | College classroom, ceiling fans, teacher stepping back from one line on the blackboard, students leaning in | full width | sketch |
+| 2.2 | 2 | Illustration | Printing press in a book bazaar: a ticked stack of proofs, and behind it a far larger saffron hillside of truth | half page | sketch |
+| 2.3 | 2 | Illustration | Truck art tailboard carrying "This sentence is false"; puzzled boy on a motorbike behind | half width | sketch |
+| 2.4 | 2 | Figure | The two cases of "This statement cannot be proved" (`ch2-two-cases.svg`) | half page | draft |
+| 2.5 | 2 | Illustration | Patching a leaking rooftop water tank; a new drip starts below each patch | half width | sketch |
+| 2.6 | 2 | Figure | Three nested layers: found, checked (proved), true; "unknown" and "proven gap" (`ch2-three-layers.svg`) | half page | draft |
 
 ## Review of the chapter 1 sketches
 
@@ -69,6 +76,21 @@ revision prompts and replaced the round 1 files.
 | 1.7 | Fixed: motorbike, five children, rich truck art with crown, flowers and chains | All five children look like girls; the brief asks for boys and girls. The van's open door is a dark grey outside the palette |
 | 1.8 | Fixed: looking up at the sky, saffron light, kite snagged on the wire | None |
 | 1.9 | Fixed: plain cream disc behind the question mark | None |
+
+## Review of the chapter 2 sketches
+
+Round 1, made with Claude Design from `notes/prompts/ch2-claude-design.md`
+(PNG, RGB). Files in `en/illustrations/ch2/`. The chapter 1 lessons held:
+text panels stayed blank, faces are visible, icons match 1.6.
+
+| ID | Verdict | Fix in the next round |
+| --- | --- | --- |
+| 2.1 | Keep | Board panel blank, teacher and reactions good. Minor: fan blades are a neutral grey; no student is whispering |
+| 2.2 | Keep | The size contrast between the ticked stack and the sunlit hillside reads at a glance. Minor: shelf sides are neutral grey |
+| 2.3 | Redo detail | A stray curved mark floats above the truck. The "thinking" loop sits beside the truck's wheel instead of above the boy. The boy looks sideways, not up at the panel |
+| 2.4 | Redo detail (meaning) | A green tick was added to "Then what it says is true". Green tick means checked or proved, and the point is that this statement is true but NOT proved. Remove it, and make the box outline ink. The SVG source had the same slip in a green outline; fixed in `tools/ch2_figures.py` |
+| 2.5 | Redo pose and colour | The kneeling pose is awkward: one leg stretches back into the bucket. Shalwar, bucket, pipe, pigeons and walls are neutral grey; use ink tints |
+| 2.6 | Keep | Matches the SVG; icons match 1.6 |
 
 For print: ask for SVG or PDF exports where possible (these are flat,
 vector-style drawings), or PNG at 300 dpi at the final printed size.
