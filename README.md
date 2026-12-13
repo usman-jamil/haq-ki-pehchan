@@ -56,7 +56,7 @@ places from Pakistan.
 | --- | --- | --- | --- | --- | --- |
 | 0 | Preface | draft | no | no | no |
 | 1 | A puzzle and a question | draft | no | no | no |
-| 2 | The shock | outline | no | no | no |
+| 2 | The shock | draft | no | no | no |
 | 3 | Seeing from outside | outline | no | no | no |
 | 4 | Can AI escape? | outline | no | no | no |
 | 5 | What cannot be measured | outline | no | no | no |

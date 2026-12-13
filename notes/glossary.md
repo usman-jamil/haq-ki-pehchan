@@ -22,7 +22,7 @@ confirm.
 | subset | ذیلی سیٹ (?) | |
 | infinity | لامتناہی (?) | |
 | theorem | مسئلۂ اثباتی (?) | Many texts simply use تھیورم |
-| consistent (of a system) | (?) | Needs a proofreader's choice |
+| consistent (of a system) | (?) | Needs a proofreader's choice. Ch2 says "free of contradiction", which may suggest تضاد سے پاک (?) |
 | verify | تصدیق کرنا | |
 | the unseen | غیب | |
 | innate nature | فطرت | |
@@ -30,6 +30,11 @@ confirm.
 | Quran reference | (قرآن 10:6) (?) | Reference only, no translation. Proofreaders to choose Western or Urdu digits |
 | route | راستہ (?) | Chapter 1 puzzle |
 | travelling salesman problem | (?) | Named in ch1 only if needed |
+| axiom | اصولِ موضوعہ (?) | Ch2 introduces it as "a rule everyone accepts"; بنیادی اصول is the plainer alternative |
+| proof (mathematical) | ثبوت | Same word as the title, deliberately: ch2 is where the title's question gets its sharp form |
+| beyond proof | ثبوت سے ماورا (?) | Ch2 to ch4 only. Keep distinct from "beyond measurement" and "beyond comprehension" |
+| this sentence is false | یہ جملہ جھوٹا ہے (?) | Ch2 riddle, painted on a truck in illustration 2.3 |
+| this statement cannot be proved | اس بیان کو ثابت نہیں کیا جا سکتا (?) | Ch2 puzzle |
 
 ## Key sentences
 

@@ -39,8 +39,8 @@ deleted.
 | F14 | 1 | Most complexity researchers believe P ≠ NP | unverified |  | Gasarch polls are the usual source |
 | F15 | - | Primality testing is in P (AKS, 2002) | dropped |  | Not used |
 | F30 | - | Generalised chess (n x n boards) is proven to need exponential time; no fast check of a winning strategy is known | dropped |  | Chess aside cut when P vs NP moved into ch1 (single subject) |
-| F16 | 2 | Gödel published the incompleteness theorems in 1931 | unverified |  | Do not state his age unless checked (born April 1906). Preface says "young logician" |
-| F17 | 2 | Statement of the first incompleteness theorem as worded in ch2 | unverified |  | Must include "consistent" and "sufficiently rich" conditions |
+| F16 | 2 | Gödel published the incompleteness theorems in 1931 | unverified |  | Ch2 calls him "a quiet young logician from Vienna" and does not state his age (born April 1906) |
+| F17 | 2 | Statement of the first incompleteness theorem as worded in ch2: any system of rules that is free of contradiction and rich enough for ordinary arithmetic contains true statements it cannot prove | unverified |  | Must include "free of contradiction" and "rich enough for arithmetic". The ch2 case argument assumes the rules never prove anything false (soundness) and says so; the text notes that Gödel's theorem needs only consistency (with Rosser's 1936 refinement for plain consistency). The rules must also be a fixed list that can be checked mechanically; ch2 does not say this, which is acceptable at this level |
 | F18 | - | Gödel's 1956 letter to von Neumann anticipated P vs NP | dropped |  | Not used |
 | F19 | 3 | Second incompleteness theorem: a consistent system cannot prove its own consistency | unverified |  |  |
 | F20 | 3 | Cantor's theorem: every set is smaller than its power set | unverified |  |  |
@@ -50,3 +50,7 @@ deleted.
 | F24 | 6 | Iblis's refusal is attributed to pride in the Quranic account | unverified |  |  |
 | F37 | 5 | Any statistic or study cited about loneliness, injustice or wellbeing | unverified | | None cited yet. Add one row per figure if any is used; otherwise keep the chapter free of numbers |
 | F38 | 1 | Every map of Pakistan in the booklet follows the official map issued by the Survey of Pakistan, including its depiction of Jammu and Kashmir | unverified | | Check the illustrator's artwork for 1.1, 1.2, 1.4 and any later map against the current official map before printing. The SVGs in `en/figures/` carry city dots only, no border |
+| F39 | 2 | Hilbert said "We must know. We will know." at a meeting in Königsberg in September 1930 | unverified | | Address of 8 September 1930 to the Society of German Scientists and Physicians; the words are also on his gravestone in Göttingen |
+| F40 | 2 | Gödel announced his incompleteness result at the same Königsberg meeting, a day before Hilbert's address | unverified | | Round-table discussion of 7 September 1930 at the conference on the epistemology of the exact sciences, held alongside the larger meeting |
+| F41 | 2 | Adding the unprovable statement as a new rule produces a new system with its own unprovable true statement, without end | unverified | | Follows from the theorem applying to any consistent, effectively listed extension rich enough for arithmetic |
+| F42 | 2 | Gödel gave every statement and proof a number (Gödel numbering), so that arithmetic statements can speak about provability, including their own | unverified | | Standard account; any textbook on the incompleteness theorems |
