@@ -13,8 +13,11 @@ the illustration appears.
 - Humour is warm, never mocking. No group, region, sect or family role is
   made a butt of the joke.
 - Show a mix of boys and girls, cities and towns.
-- Any map of Pakistan uses the outline from the official map of Pakistan
-  issued by the Survey of Pakistan.
+- Any map of Pakistan uses the outline from the current official map of
+  Pakistan issued by the Survey of Pakistan, including its depiction of
+  Jammu and Kashmir. The generated SVGs carry city dots only; the
+  illustrator adds the border, and the artwork is checked against the
+  official map before printing (fact-check F38).
 - Full colour, using only the four-colour palette and its tints in
   `notes/design.md`. Finding, checking and what is true always use their
   colour and icon (terracotta lantern, green tick, saffron sun).
