@@ -22,14 +22,16 @@ the illustration appears.
   `notes/design.md`. Finding, checking and what is true always use their
   colour and icon (terracotta lantern, green tick, saffron sun).
 - Diagrams (`Figure`) are drawn in `en/figures/` as SVG by scripts in
-  `tools/` (chapter 1: `tools/ch1_figures.py`; chapter 2: `tools/ch2_figures.py`). Their English
+  `tools/` (chapter 1: `tools/ch1_figures.py`; chapter 2: `tools/ch2_figures.py`;
+  chapter 3: `tools/ch3_figures.py`). Their English
   labels are replaced with Urdu for the printed edition.
 
 ## Prompts for Claude Design
 
 Ready-to-paste prompts, one file per chapter, in `notes/prompts/`
 (chapter 1: `notes/prompts/ch1-claude-design.md`; chapter 2:
-`notes/prompts/ch2-claude-design.md`). Each file starts with a
+`notes/prompts/ch2-claude-design.md`; chapter 3:
+`notes/prompts/ch3-claude-design.md`). Each file starts with a
 shared style block that carries the rules above.
 
 ## Status values
@@ -57,6 +59,12 @@ at `draft`.
 | 2.4 | 2 | Figure | The two cases of "This statement cannot be proved" (`ch2-two-cases.svg`) | half page | draft |
 | 2.5 | 2 | Illustration | Patching a leaking rooftop water tank; a new drip starts below each patch | half width | sketch |
 | 2.6 | 2 | Figure | Three nested layers: found, checked (proved), true; "unknown" and "proven gap" (`ch2-three-layers.svg`) | half page | draft |
+| 3.1 | 3 | Illustration | Clock tower in an old bazaar: a watch repairer sets a wristwatch by the tower, while the caretaker up in the tower sets the great clock by the radio | full width | brief |
+| 3.2 | 3 | Illustration | Old city at dusk from above: a handcart man lost at a fork, a girl on a rooftop seeing the lanes, a boy on a taller rooftop seeing what she cannot | half page | brief |
+| 3.3 | 3 | Figure | The eight subsets of {Lahore, Quetta, Gwadar} as small bags, empty to full (`ch3-subsets.svg`) | half page | draft |
+| 3.4 | 3 | Illustration | Classroom: students pass slips forward; the teacher fans them out and writes one new slip | half width | brief |
+| 3.5 | 3 | Figure | The slips as a grid: own-name squares shaded corner to corner, the teacher's slip flipping each one (`ch3-slips.svg`) | half page | draft |
+| 3.6 | 3 | Figure | The three layers with the bridge "Whatever checks out is true", which cannot be proved from inside; an eye outside marks "assumed from outside" (`ch3-bridge.svg`) | half page | draft |
 
 ## Review of the chapter 1 sketches
 
