@@ -183,7 +183,7 @@ and it is far more surprising.
 
 - Try it yourself. Only one route is under 3,400 km (in either direction):
   Lahore → Islamabad → Peshawar → Quetta → Gwadar → Karachi → Sukkur →
-  Multan → Lahore, 3,280 km. It is also the shortest of all 2,520 routes.
+  Multan → Lahore, 3,270 km. It is also the shortest of all 2,520 routes.
 - Now check this one. Your friend is right: 310 + 380 + 370 + 470 + 730 +
   690 + 140 + 380 = 3,470 km, which is under 3,500 km. But it is not the
   shortest route.

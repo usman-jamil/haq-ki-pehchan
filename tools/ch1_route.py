@@ -7,15 +7,16 @@ import itertools
 import math
 
 # Approximate city-centre coordinates (latitude, longitude), degrees.
-# Source to be recorded in notes/fact-check.md.
+# Source: English Wikipedia city articles, coordinates line (read 2026-12-13),
+# rounded to 2 decimals. See notes/fact-check.md row F32.
 CITIES = {
     "Lahore": (31.55, 74.34),
-    "Islamabad": (33.69, 73.05),
-    "Peshawar": (34.01, 71.58),
-    "Quetta": (30.18, 67.00),
+    "Islamabad": (33.69, 73.06),
+    "Peshawar": (34.01, 71.57),
+    "Quetta": (30.20, 67.02),
     "Gwadar": (25.13, 62.32),
     "Karachi": (24.86, 67.01),
-    "Sukkur": (27.70, 68.86),
+    "Sukkur": (27.71, 68.85),
     "Multan": (30.20, 71.47),
 }
 HOME = "Lahore"
