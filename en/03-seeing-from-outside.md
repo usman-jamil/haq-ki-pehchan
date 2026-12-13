@@ -45,7 +45,8 @@ shown that the rules of arithmetic can speak about their own proofs.
 Surely they can also prove one simple thing about themselves: "we never
 contradict ourselves."
 
-In the same paper of 1931, Gödel showed that they cannot. This is his
+In the same paper of 1931, Gödel stated that they cannot, with an outline
+of the proof. This is his
 **second theorem**: if a system of rules is free of contradiction and rich
 enough for ordinary arithmetic, it cannot prove that it is free of
 contradiction.
@@ -82,8 +83,8 @@ have a new, larger system, and Gödel's second theorem applies to it too.
 To be sure of it, we would have to step outside again.
 
 This holds for anyone or anything that reasons by fixed rules, whether a
-person working with pencil and paper or a machine. This booklet does not claim
-that people can always step outside, or that machines never can. It
+person working with pencil and paper or a machine. This booklet does not
+claim that people can always step outside, or that machines never can. It
 claims only this: from inside, no such system can fully certify itself.
 
 > **Illustration 3.2 (half page).** An old city neighbourhood at dusk,
@@ -171,8 +172,8 @@ the picture complete from inside, and something is always left outside.
 None of this says mathematics is unreliable. Arithmetic works, and
 mathematicians have strong reasons to trust it. Its freedom from
 contradiction can even be proved, but only by stepping outside it, with
-other rules, which then face the same question. The point is narrower: the trust never comes
-from the rules vouching for themselves.
+other rules, which then face the same question. The point is narrower: the
+trust never comes from the rules vouching for themselves.
 
 ## Back to the three layers
 
@@ -187,10 +188,14 @@ That is a limit of proof, not of understanding: you have just followed
 every step.
 
 > **Figure 3.6 (diagram, half page).** The three layers from chapter 2,
-> with the bridge added: `en/figures/ch3-bridge.svg`. An arrow runs from
-> "Checked (proved)" out to "True", labelled "Whatever checks out is
-> true". Beside it: "Cannot be proved from inside the rules". A small eye
-> outside all three layers marks "assumed from outside".
+> with the bridge added: `en/figures/ch3-bridge.svg`. The bridge is the
+> border of "Checked (proved)" itself, drawn thick in ink and labelled
+> "Whatever checks out is true"; beside it, "This border cannot be proved
+> from inside the rules". A small eye outside all three layers looks at the
+> same border and marks "assumed from outside". As in figure 2.6, a "?"
+> marked "unknown" sits on the border between "Found" and "Checked". No
+> arrow runs out into the outer ring: that would suggest that proved
+> things turn into unproved truths.
 
 Today many people hope that AI, given enough speed and data, will one day
 settle every question. But a computer also works by rules, only very fast.
