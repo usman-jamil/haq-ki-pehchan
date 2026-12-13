@@ -3,22 +3,27 @@ from lib import *
 
 W, H = 800, 1000
 o = []
-WALLC = tint(SAFF, .1)
+# Round 2 colour: cream walls, a light saffron floor, desks in terracotta
+# tints (not brown); boys in white with a dark sleeveless school sweater.
+WALLC = tint(SAFF, .06)
+FLOOR = tint(SAFF, .2)
 BOARD = blend((GREEN, .55), (INK, .35), (PAPER, .1))
-LIGHT = tint(SAFF, .22)
-BOY = tint(INK, .14)
+LIGHT = tint(SAFF, .34)
+BOY = PAPER
+SWEATER = INK75
+WOOD, WOOD_D = tint(TERRA, .3), tint(TERRA, .46)
 
 o.append(rect(0, 0, W, 560, WALLC, stroke='none', sw=0))
-o.append(rect(0, 560, W, H - 560, blend((SAFF, .12), (INK, .1), (PAPER, .78)), stroke='none', sw=0))
+o.append(rect(0, 560, W, H - 560, FLOOR, stroke='none', sw=0))
 o.append(line(0, 560, W, 560, sw=2.5))
 # light from the window falling on the floor
-o.append(poly([(600, 300), (760, 300), (700, 1000), (300, 1000)], LIGHT, stroke='none', sw=0, extra='opacity=".7"'))
+o.append(poly([(600, 300), (760, 300), (700, 1000), (300, 1000)], LIGHT, stroke='none', sw=0))
 
 # window
 o.append(rect(590, 70, 180, 230, tint(SAFF, .3), sw=SW))
 o.append(line(680, 70, 680, 300, sw=SW))
 o.append(line(590, 185, 770, 185, sw=SW))
-o.append(rect(580, 296, 200, 12, STONE_D, sw=2.5))
+o.append(rect(580, 296, 200, 12, tint(TERRA, .35), sw=2.5))
 for x in (612, 702):
     o.append(line(x, 88, x + 20, 88, stroke=PAPER, sw=4))
 
@@ -54,6 +59,11 @@ def student(x, y, r, girl, look=(-1, 0), expr='smile', top=None, cap=False, brai
     top = top or (PAPER if girl else BOY)
     sh = y + r * 1.35
     out = kameez(x, sh, r * 2.5, r * 2.8, sh + r * 2.6, top, sw=max(2, r * .11))
+    if not girl:
+        # dark sleeveless school sweater over the white kameez, V neck
+        out += kameez(x, sh + r * .1, r * 1.9, r * 2.5, sh + r * 2.6, SWEATER, sw=max(2, r * .11), neck=False)
+        out += poly([(x - r * .42, sh + r * .1), (x + r * .42, sh + r * .1), (x, sh + r * 1.05)], PAPER, sw=max(1.6, r * .08))
+        out += path(f'M{x - r * .2:.1f},{sh + r * .1:.1f} L{x:.1f},{sh + r * .45:.1f} L{x + r * .2:.1f},{sh + r * .1:.1f}', fill=SKIN2, sw=max(1.4, r * .07))
     if girl:
         # white dupatta over the shoulders, crossing at the chest
         out += limbq(f'M{x - r * 1.15},{sh + r * .25} Q{x},{sh + r * 1.55} {x + r * 1.15},{sh + r * .25}',
@@ -132,19 +142,20 @@ for i, a in enumerate(range(-40, 41, 16)):
              slip(0, -26, 22, 34, 0, sw=1.8).replace(f'translate(0.0,-26.0)', 'translate(0,-26)') + '</g>')
 o.append(hand(fx - 4, fy + 20, 10))
 # table
-o.append(poly([(40, 626), (360, 626), (390, 660), (14, 660)], WOOD))
-o.append(rect(24, 660, 356, 150, WOOD_D))
-o.append(rect(70, 810, 20, 120, WOOD_D))
-o.append(rect(314, 810, 20, 120, WOOD_D))
-# her new slip on the table, and the pen
-o.append(slip(178, 642, 46, 22, -4, sw=2))
-o.append(limbq(f'M{tx - 42},{478} Q{tx - 68},{580} {tx - 6},{630}', tint(GREEN, .2), 20))
-o.append(hand(tx - 2, 630, 10))
-o.append(line(tx + 4, 634, tx + 20, 608, sw=4))
-o.append(line(tx + 4, 634, tx + 20, 608, stroke=SAFF, sw=1.5))
+o.append(poly([(40, 586), (360, 586), (390, 620), (14, 620)], WOOD))
+o.append(rect(24, 620, 356, 150, WOOD_D))
+o.append(rect(70, 770, 20, 160, WOOD_D))
+o.append(rect(314, 770, 20, 160, WOOD_D))
+# her new slip on the table; round 2: the writing arm is shorter, elbow bent,
+# hand resting on the slip
+o.append(slip(184, 602, 46, 22, -4, sw=2))
+o.append(limbq(f'M{tx - 40},{478} Q{tx - 70},{548} {tx - 14},{596}', tint(GREEN, .2), 20))
+o.append(hand(tx - 10, 598, 10))
+o.append(line(tx - 4, 602, tx + 12, 576, sw=4))
+o.append(line(tx - 4, 602, tx + 12, 576, stroke=SAFF, sw=1.5))
 # books on the table
-o.append(rect(270, 612, 64, 14, TERRA25, sw=2.2, rx=2))
-o.append(rect(276, 600, 54, 12, PAPER, sw=2.2, rx=2))
+o.append(rect(270, 572, 64, 14, TERRA25, sw=2.2, rx=2))
+o.append(rect(276, 560, 54, 12, PAPER, sw=2.2, rx=2))
 
 open(OUT + '/3.4-teachers-slip.svg', 'w').write(svg(W, H, ''.join(o)))
 print('ok')

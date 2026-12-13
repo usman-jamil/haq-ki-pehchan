@@ -122,3 +122,23 @@ unchanged, and the dots in 3.5 were checked against `ch3-slips.svg`.
 | 3.5 | Grid unchanged; each row drawn as a paper slip; teacher's slip outlined heavily | None |
 | 3.6 | Matches 2.6: ink labels, icons as in 1.6. Arrow crosses from checked into true; label box and eye outside all regions; the eye's line of sight meets the arrow | None |
 
+Round 2 is prepared in `notes/prompts/ch3-claude-design.md` ("Round 2:
+revision prompts") for 3.1, 3.2 and 3.4. Its main subject is colour: all
+round 1 colours are mixes of the palette, but blending ink into terracotta
+and saffron for large areas gives muddy browns, and large light-ink areas
+read as grey on cream. Chapters 1 and 2 mostly use clean single-colour
+tints. The shared style blocks of all three chapters now say so.
+
+### Round 2 result
+
+Built from the round 2 prompts by changing the scene scripts in
+`tools/ch3_illustrations/` (`clock_tower.py`, `rooftops.py`,
+`teachers_slip.py`); SVG and PNG (2x) in `en/illustrations/ch3/`
+regenerated, and the same three artboards replaced on the chapter 3 canvas.
+No change to 3.3, 3.5 or 3.6.
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 3.1 | Walls and tower in cream and light saffron tints; balconies, shutters and table in terracotta tints; shop interiors pale green or saffron; street light saffron; window glass a small ink tint. Door and caretaker drawn at twice the size (head now twice as high), radio and sound marks with him. Customer: one hand holds the chador edge at the chest, the other hangs relaxed from a white cuff | Grey beards (light ink tint) kept as hair colour |
+| 3.2 | Dusk sky from saffron at the horizon to pale terracotta; roofs and walls in cream, saffron and terracotta tints; lit windows in saffron; long soft shadows in a light ink tint. Lanes redrawn as winding saffron paths: the man's fork, a left lane to a dead end, a lane that doubles back to him, and one way out round two bends to the road, where the rickshaw now passes. The boy is in profile, head tilted down towards the girl | The lower town is seen from almost straight above while the buildings behind are seen from the front; check it reads |
+| 3.4 | Boys in white kameez with a dark sleeveless school sweater, one in a cap; girls unchanged. Teacher's table raised to waist height so her writing arm bends at the elbow with the hand on the slip. Desks and benches in terracotta tints, walls cream, floor light saffron | None |
