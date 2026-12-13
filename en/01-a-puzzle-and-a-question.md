@@ -146,7 +146,7 @@ pointed to a "Faisalabad": a problem that can be checked quickly but,
 provably, cannot be solved quickly. Perhaps there is one. Perhaps there is
 not. That is the whole question: **is P equal to NP?**
 
-> **Illustration 1.9 (small).** Two circles, one inside the other, drawn
+> **Illustration 1.8 (small).** Two circles, one inside the other, drawn
 > as a simple map: a small circle labelled Lahore (P) inside a large one
 > labelled Punjab (NP), with a dot for Faisalabad and a question mark over
 > it. Green for NP (checking), terracotta for P (finding).
@@ -158,21 +158,24 @@ unclaimed. AI has begun to help with other problems that stood open for
 decades. It has not solved this one.
 
 Most researchers believe the answer is no: that finding really is harder
-than checking. But belief is not proof.
+than checking. It certainly feels that way: you felt it yourself a few
+minutes ago. Yet nobody, not the best mathematicians and not the fastest computers, has
+been able to prove it. Belief is not proof.
 
-> **Illustration 1.8 (closing, half page).** Night on a flat rooftop in an
+> **Illustration 1.9 (closing, half page).** Night on a flat rooftop in an
 > old city neighbourhood, water tanks and a kite caught on a wire. A young
 > person in shalwar kameez sits on a charpai looking up at the stars, a
 > notebook open on their lap with the map of Pakistan sketched in it and a
 > route drawn through the cities.
 
-So here is the question that runs through this booklet:
+So the question stays open, and nothing later in this booklet rests on it.
+It is a doorway, not a foundation. But it opens onto a larger question.
+Finding a route was slow and checking one was quick. Behind both stood a
+third thing: what is true, whether or not anyone has found it or checked
+it. How do we come to know what is true? That is the question that runs
+through this booklet:
 
-**Is recognising a correct answer fundamentally easier than finding one?**
-
-It feels obvious that it is. You felt it yourself a few minutes ago. Yet
-nobody, not the best mathematicians and not the fastest computers, has been
-able to prove it.
+**Does the recognition of truth depend on proof?**
 
 Hold that thought. The next chapter is about something that *was* proved,
 and it is far more surprising.
