@@ -126,7 +126,11 @@ the radio.
 
 The idea, shown without words: each clock is set by something outside
 itself. Make the chain readable at a glance: wristwatch, then tower clock,
-then radio. No lantern, tick or sun. No words anywhere.
+then radio. A faint dotted line of sight runs from the wristwatch up to the
+tower clock, and two or three small curved sound marks come from the radio.
+Shop signs and boards are blank. Hang no lamps or lanterns in the shops:
+they would read as the finding icon. No lantern, tick or sun. No words
+anywhere.
 ```
 
 ## 3.2 Seeing from outside
@@ -195,8 +199,10 @@ Half-width illustration, portrait (4:5).
 
 A school classroom in Pakistan in the morning: a green blackboard, wooden
 benches, light from a window. Students in school uniform, clearly a mix of
-boys and girls (girls in white dupatta, one boy in a cap), pass small
-folded paper slips forward along the benches, hand to hand.
+boys and girls (girls in white with a white dupatta, boys in pale
+blue-grey, one boy in a cap), pass small folded paper slips along each
+bench towards the teacher's side, hand to hand at chest height, so that no
+arm crosses a face.
 
 At the front, a woman teacher in her thirties in shalwar kameez and
 dupatta holds the collected slips fanned out in one hand like playing
@@ -265,3 +271,21 @@ outside" under it.
 The eye is not a lantern, tick or sun and must not look like one. No other
 icons. Labels never sit on a boundary line. Cream background.
 ```
+
+---
+
+## Changes made while building round 1
+
+Round 1 was built on a Claude Design canvas, drawn as SVG by the scripts in
+`tools/ch3_illustrations/` (see `notes/illustrations.md`). These changes
+came out of that build and are now in the prompts above:
+
+- 3.1: added the dotted line of sight from the wristwatch to the tower
+  clock and the radio's sound marks, so the chain reads without words.
+  Added "no lamps or lanterns in the shops": hanging bazaar goods drawn as
+  small lamps looked like the finding icon.
+- 3.4: slips now pass along each bench at chest height rather than forward
+  over the desks. Passing them over the desks put arms across faces. Boys'
+  uniforms are pale blue-grey so that boys and girls are easy to tell
+  apart.
+- No change to 3.2, 3.3, 3.5 or 3.6.
