@@ -1,7 +1,7 @@
 # Urdu text
 
 Urdu chapters go here, one file per chapter, with the same file names as
-`en/` (for example `01-a-puzzle.md`).
+`en/` (for example `01-a-puzzle-and-a-question.md`).
 
 Rules:
 

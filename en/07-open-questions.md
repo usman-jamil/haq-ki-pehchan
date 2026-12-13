@@ -1,23 +1,23 @@
-# 8. Open questions
+# 7. Open questions
 
 Status: outline
 
-## Purpose
+## Role in the argument
 
-Leave the reader thinking. No verdict.
+Leaves the reader thinking. No verdict.
 
 ## Candidate questions
 
 - If truth is larger than proof, how do you decide what to trust?
 - When you recognise something as true before you can explain why, where
   does that recognition come from?
-- Is creating really harder than recognising? What would it mean if it
-  were not?
+- Which things in your own life do you hold to be true without proof?
 - Machines are tools we build to pursue our own goals. Do the limits in
   this booklet belong to the tools, to the people who build them, or to
   both?
+- If measurable progress has not answered our deepest struggles, what might
+  be missing?
 - What would you need to see to change your mind, in either direction?
-- Which unsolved problem will someone from this region solve next?
 
 ## Closing
 

@@ -28,7 +28,8 @@ confirm.
 | innate nature | فطرت | |
 | faith | ایمان | |
 | Quran reference | (قرآن 10:6) (?) | Reference only, no translation. Proofreaders to choose Western or Urdu digits |
-| seating plan | (?) | Chapter 1 puzzle |
+| route | راستہ (?) | Chapter 1 puzzle |
+| travelling salesman problem | (?) | Named in ch1 only if needed |
 
 ## Key sentences
 

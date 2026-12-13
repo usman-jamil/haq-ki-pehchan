@@ -1,11 +1,11 @@
-# 5. Seeing from outside
+# 3. Seeing from outside
 
 Status: outline
 
-## Purpose
+## Role in the argument
 
-Show that a system cannot fully account for itself, and that there is
-always something larger.
+The second pillar. A system cannot fully account for itself; completeness
+always points beyond.
 
 ## Points to cover
 
@@ -16,18 +16,17 @@ always something larger.
 - Seeing that Gödel's unprovable statement is true means standing outside
   the system and assuming it is sound. That holds for anyone or anything
   that reasons from rules, human or machine. Make no claim about which of
-  the two can step outside.
+  the two can step outside (rule 10).
 - Cantor: infinities come in sizes, and above every infinity there is a
   larger one. There is no "set of everything".
-- The pattern: from inside, the picture is never complete. Completeness
-  always points beyond.
+- The pattern: from inside, the picture is never complete.
 
 ## Puzzle
 
-Can there be a set that contains everything, including itself and all its
-own subsets?
+Can there be a set that contains everything, including all of its own
+subsets?
 
 ## Claims to verify
 
-See `notes/fact-check.md` rows tagged ch5. This chapter is the most
+See `notes/fact-check.md` rows tagged ch3. This chapter is the most
 delicate mathematically; statements must be exact.

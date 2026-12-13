@@ -13,11 +13,16 @@ booklet is more likely to be picked up and finished.
 
 ## What the booklet does
 
-It starts from a famous unsolved question in mathematics (P vs NP: is
-recognising a correct solution fundamentally easier than finding one?), moves
-through the proven limits of proof (Gödel, Turing), and invites the reader to
-ask whether "I only believe what can be verified" is a sound rule. It ends
-with questions, not a verdict.
+It has one subject: truth beyond what can be verified. It starts from a
+famous unsolved question in mathematics (P vs NP: is recognising a correct
+answer fundamentally easier than finding one?), moves through the proven
+limits of proof (Gödel, Turing), asks whether the same pattern holds in
+human life, and invites the reader to consider that a truth beyond our
+comprehension could point to a Creator. It ends with questions, not a
+verdict. See `OUTLINE.md` for how the argument is built.
+
+It is printed in full colour and illustrated throughout, with people and
+places from Pakistan.
 
 ## How we work
 
@@ -34,11 +39,15 @@ with questions, not a verdict.
 
 | Path | Contents |
 | --- | --- |
-| `OUTLINE.md` | The chapter arc and page budget |
+| `OUTLINE.md` | The single direction, the chapter arc, how the argument is built, the page budget |
 | `en/` | English chapters (source of truth until translation) |
 | `ur/` | Urdu chapters and the proofreading log |
 | `notes/fact-check.md` | Claims, sources and verification status |
 | `notes/glossary.md` | English to Urdu terms, kept consistent |
+| `notes/illustrations.md` | Illustration and figure list for the illustrator |
+| `notes/design.md` | Colour palette, type and print notes |
+| `en/figures/` | Diagrams drawn as SVG |
+| `tools/` | Scripts that draw figures and check puzzle answers |
 | `CLAUDE.md` | Instructions for Claude when working in this repo |
 
 ## Chapter status
@@ -46,11 +55,10 @@ with questions, not a verdict.
 | # | Chapter | English | Verified | Urdu | Proofread |
 | --- | --- | --- | --- | --- | --- |
 | 0 | Preface | draft | no | no | no |
-| 1 | A puzzle | outline | no | no | no |
-| 2 | This is your inheritance | outline | no | no | no |
-| 3 | The question itself | outline | no | no | no |
-| 4 | The shock | outline | no | no | no |
-| 5 | Seeing from outside | outline | no | no | no |
-| 6 | Can AI escape? | outline | no | no | no |
-| 7 | The turn | outline | no | no | no |
-| 8 | Open questions | outline | no | no | no |
+| 1 | A puzzle and a question | draft | no | no | no |
+| 2 | The shock | outline | no | no | no |
+| 3 | Seeing from outside | outline | no | no | no |
+| 4 | Can AI escape? | outline | no | no | no |
+| 5 | What cannot be measured | outline | no | no | no |
+| 6 | The turn | outline | no | no | no |
+| 7 | Open questions | outline | no | no | no |
