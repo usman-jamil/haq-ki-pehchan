@@ -46,11 +46,11 @@ know. We will know."
 > sheets glows in saffron light, untouched by the press. The press is
 > proof; the hillside is truth. No words on the sheets.
 
-He spoke those words at a meeting in Königsberg in September 1930. At the
-same meeting, a day earlier, a quiet young logician from Vienna, Kurt
-Gödel, had already announced the result that would end the dream. Few
-people in the room understood it yet. He published it the next year, in
-1931.
+He spoke those words at a meeting in Königsberg in September 1930. In the
+same city, a day earlier, at a smaller conference held alongside that
+meeting, a quiet young logician from Vienna, Kurt Gödel, had already
+announced the result that would end the dream. Few people in the room
+understood it yet. He published it the next year, in 1931.
 
 ## An old riddle
 
