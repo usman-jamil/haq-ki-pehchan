@@ -126,7 +126,7 @@ def eye(x, y):
 
 
 def bridge():
-    """Figure 3.6: the three layers, with the bridge from checked to true."""
+    """Figure 3.6: the three layers; the bridge is the border of "checked"."""
     b = []
     cx = 300
     b.append(f'<ellipse cx="{cx}" cy="250" rx="280" ry="210" '
@@ -141,32 +141,40 @@ def bridge():
              f'fill="{TERRACOTTA_TINT}" stroke="{TERRACOTTA}" stroke-width="3"/>')
     b.append(lantern(cx - 30, 328))
     b.append(text(cx - 12, 336, "Found", 19, TERRACOTTA, "start", True))
-    # The bridge: an ink arrow from inside "checked" out into "true".
-    x1, y1, x2, y2 = cx + 120, 250, cx + 228, 172
-    qx, qy = x1 + 70, y1 - 10
-    dx, dy = x2 - qx, y2 - qy
-    d = math.hypot(dx, dy)
-    ux, uy = dx / d, dy / d
-    bx, by = x2 - 16 * ux, y2 - 16 * uy  # base of the arrowhead
-    b.append(f'<path d="M{x1},{y1} Q{qx},{qy} {bx:.1f},{by:.1f}" '
-             f'fill="none" stroke="{INK}" stroke-width="3"/>')
-    b.append(f'<polygon points="{x2},{y2} {bx - 7 * uy:.1f},{by + 7 * ux:.1f} '
-             f'{bx + 7 * uy:.1f},{by - 7 * ux:.1f}" fill="{INK}"/>')
+    # "?" on the border between found and checked, as in figure 2.6.
+    b.append(f'<circle cx="{cx + 87}" cy="295" r="16" fill="{PAPER}" '
+             f'stroke="{INK}" stroke-width="2"/>')
+    b.append(text(cx + 87, 302, "?", 20, bold=True))
+    b.append(text(cx + 109, 301, "unknown", 15, anchor="start"))
+    # The bridge is the green border itself: everything checked lies inside
+    # what is true. No arrow into the outer ring, which would suggest that
+    # proved things become unproved truths. Mark a stretch of the border.
+    def on_green(deg):
+        t = math.radians(deg)
+        return cx + 200 * math.cos(t), 285 - 150 * math.sin(t)
+    (ax, ay), (bx, by) = on_green(8), on_green(62)
+    b.append(f'<path d="M{ax:.1f},{ay:.1f} A200 150 0 0 0 {bx:.1f},{by:.1f}" '
+             f'fill="none" stroke="{INK}" stroke-width="6" '
+             f'stroke-linecap="round"/>')
     # Labels for the bridge, set outside the layers so they sit on no line.
     lx = 610
+    px, py = on_green(52)
     b.append(f'<rect x="{lx - 6}" y="60" width="216" height="58" rx="10" '
              f'fill="{PAPER}" stroke="{INK}" stroke-width="2"/>')
     b.append(text(lx + 102, 84, "Whatever checks out", 15, bold=True))
     b.append(text(lx + 102, 106, "is true", 15, bold=True))
-    b.append(f'<line x1="{lx - 6}" y1="100" x2="{x2 + 6}" y2="{y2 - 4}" '
+    b.append(f'<line x1="{lx - 6}" y1="100" x2="{px:.1f}" y2="{py:.1f}" '
              f'stroke="{INK}" stroke-width="1.5"/>')
-    b.append(text(lx + 102, 150, "Cannot be proved from", 14, GREY))
-    b.append(text(lx + 102, 170, "inside the rules", 14, GREY))
-    # The eye, outside every layer.
+    b.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="4" fill="{INK}"/>')
+    b.append(text(lx + 102, 150, "This border cannot be", 14, GREY))
+    b.append(text(lx + 102, 170, "proved from inside the rules", 14, GREY))
+    # The eye, outside every layer, looking at the same border.
     ex, ey = lx + 102, 300
+    qx, qy = on_green(18)
     b.append(eye(ex, ey))
-    b.append(f'<line x1="{ex - 30}" y1="{ey - 6}" x2="{x1 + 80}" y2="{y1 - 14}" '
+    b.append(f'<line x1="{ex - 30}" y1="{ey - 6}" x2="{qx:.1f}" y2="{qy:.1f}" '
              f'stroke="{INK}" stroke-width="1.5" stroke-dasharray="5 5"/>')
+    b.append(f'<circle cx="{qx:.1f}" cy="{qy:.1f}" r="4" fill="{INK}"/>')
     b.append(text(ex, ey + 46, "Assumed", 15, bold=True))
     b.append(text(ex, ey + 66, "from outside", 15, bold=True))
     return svg(840, 480, b)

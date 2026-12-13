@@ -117,19 +117,31 @@ def bridge():
     o.append(f'<ellipse cx="300" cy="330" rx="100" ry="70" fill="{TERRA15}" stroke="{TERRA}" stroke-width="3.5"/>')
     o.append(lantern_icon(262, 326, 1.1))
     o.append(text(280, 334, 'Found', 20, bold=True, anchor='start'))
-    # the bridge: from inside "checked" out into "true"
-    o.append(path('M412,262 Q482,246 516,190', sw=4))
-    o.append(poly([(526, 172), (524.5, 192.5), (508.5, 184)], INK, sw=1.5))
-    # label box outside all three regions, with a leader line
-    o.append(line(604, 104, 532, 170, sw=1.6))
+    # "?" on the border between found and checked, as in figure 2.6
+    o.append(circle(387, 295, 17, PAPER, sw=2.2))
+    o.append(text(387, 302, '?', 21, bold=True))
+    o.append(text(410, 301, 'unknown', 15, anchor='start'))
+    # the bridge is the green border itself (no arrow into the outer ring)
+    import math
+    def on_green(deg):
+        t = math.radians(deg)
+        return 300 + 200 * math.cos(t), 285 - 150 * math.sin(t)
+    (ax, ay), (bx, by) = on_green(8), on_green(62)
+    o.append(path(f'M{ax:.1f},{ay:.1f} A200 150 0 0 0 {bx:.1f},{by:.1f}', sw=6.5))
+    # label box outside all three regions, with a leader line to the border
+    px, py = on_green(52)
+    o.append(line(604, 104, px, py, sw=1.6))
+    o.append(circle(px, py, 4.5, INK, stroke='none', sw=0))
     o.append(rect(604, 62, 216, 58, PAPER, sw=2, rx=10))
     o.append(text(712, 86, 'Whatever checks out', 15, bold=True))
     o.append(text(712, 108, 'is true', 15, bold=True))
-    o.append(text(712, 150, 'Cannot be proved from', 14, NOTE))
-    o.append(text(712, 170, 'inside the rules', 14, NOTE))
-    # the eye outside, with a line of sight to the arrow
+    o.append(text(712, 150, 'This border cannot be', 14, NOTE))
+    o.append(text(712, 170, 'proved from inside the rules', 14, NOTE))
+    # the eye outside, with a line of sight to the same border
     ex, ey = 712, 300
-    o.append(line(ex - 34, ey - 6, 492, 228, sw=1.6, extra='stroke-dasharray="5 6"'))
+    qx, qy = on_green(18)
+    o.append(line(ex - 34, ey - 6, qx, qy, sw=1.6, extra='stroke-dasharray="5 6"'))
+    o.append(circle(qx, qy, 4.5, INK, stroke='none', sw=0))
     o.append(path(f'M{ex - 28},{ey} Q{ex},{ey - 24} {ex + 28},{ey} Q{ex},{ey + 24} {ex - 28},{ey} Z', fill=PAPER, sw=2.6))
     o.append(circle(ex, ey, 9, INK, stroke='none', sw=0))
     o.append(circle(ex + 3, ey - 3, 2.5, PAPER, stroke='none', sw=0))
