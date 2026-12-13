@@ -59,10 +59,10 @@ at `draft`.
 | 2.4 | 2 | Figure | The two cases of "This statement cannot be proved" (`ch2-two-cases.svg`) | half page | draft |
 | 2.5 | 2 | Illustration | Patching a leaking rooftop water tank; a new drip starts below each patch | half width | sketch |
 | 2.6 | 2 | Figure | Three nested layers: found, checked (proved), true; "unknown" and "proven gap" (`ch2-three-layers.svg`) | half page | draft |
-| 3.1 | 3 | Illustration | Clock tower in an old bazaar: a watch repairer sets a wristwatch by the tower, while the caretaker up in the tower sets the great clock by the radio | full width | brief |
-| 3.2 | 3 | Illustration | Old city at dusk from above: a handcart man lost at a fork, a girl on a rooftop seeing the lanes, a boy on a taller rooftop seeing what she cannot | half page | brief |
+| 3.1 | 3 | Illustration | Clock tower in an old bazaar: a watch repairer sets a wristwatch by the tower, while the caretaker up in the tower sets the great clock by the radio | full width | sketch |
+| 3.2 | 3 | Illustration | Old city at dusk from above: a handcart man lost at a fork, a girl on a rooftop seeing the lanes, a boy on a taller rooftop seeing what she cannot | half page | sketch |
 | 3.3 | 3 | Figure | The eight subsets of {Lahore, Quetta, Gwadar} as small bags, empty to full (`ch3-subsets.svg`) | half page | draft |
-| 3.4 | 3 | Illustration | Classroom: students pass slips forward; the teacher fans them out and writes one new slip | half width | brief |
+| 3.4 | 3 | Illustration | Classroom: students pass slips forward; the teacher fans them out and writes one new slip | half width | sketch |
 | 3.5 | 3 | Figure | The slips as a grid: own-name squares shaded corner to corner, the teacher's slip flipping each one (`ch3-slips.svg`) | half page | draft |
 | 3.6 | 3 | Figure | The three layers with the bridge "Whatever checks out is true", which cannot be proved from inside; an eye outside marks "assumed from outside" (`ch3-bridge.svg`) | half page | draft |
 
@@ -102,3 +102,23 @@ text panels stayed blank, faces are visible, icons match 1.6.
 
 For print: ask for SVG or PDF exports where possible (these are flat,
 vector-style drawings), or PNG at 300 dpi at the final printed size.
+
+## Review of the chapter 3 sketches
+
+Round 1, built on a Claude Design canvas ("Haq ki Pehchan, chapter 3
+illustrations") from `notes/prompts/ch3-claude-design.md` and the Urdu
+Booklet design system. Unlike chapters 1 and 2, the artwork is drawn as
+SVG by scripts in `tools/ch3_illustrations/`, so each file in
+`en/illustrations/ch3/` comes as SVG (vector, for print) and PNG (2x).
+Figures 3.3, 3.5 and 3.6 are restyles; the sources in `en/figures/` are
+unchanged, and the dots in 3.5 were checked against `ch3-slips.svg`.
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 3.1 | Chain reads at a glance: a dotted line of sight runs from the wristwatch to the tower clock, and the caretaker holds the radio to his ear with sound marks, one hand on the mechanism. No lantern, tick or sun; shop signs blank | At full width the caretaker's head is about 3 mm high; check on a printed proof. The customer's hands on her chador are stiff |
+| 3.2 | Three levels: man with fruit cart at a fork, girl on the parapet, boy on a taller roof behind, stairway hut behind the girl. The way out is a lane that opens onto a wider road with a rickshaw | The high view is schematic: the lanes read more as a grid than as winding lanes |
+| 3.3 | Eight drawstring bags, ink tints only; the empty bag is slumped and labelled "(empty)" | None |
+| 3.4 | Slips pass along each bench toward the teacher at chest height, so no arm crosses a face. Girls in white with white dupatta and braid; boys in pale blue-grey, one in a cap. Board and slips blank | The teacher's writing arm is long; minor |
+| 3.5 | Grid unchanged; each row drawn as a paper slip; teacher's slip outlined heavily | None |
+| 3.6 | Matches 2.6: ink labels, icons as in 1.6. Arrow crosses from checked into true; label box and eye outside all regions; the eye's line of sight meets the arrow | None |
+
