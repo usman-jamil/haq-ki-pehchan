@@ -51,9 +51,12 @@ page; do not add new hues):
   fills and light only, never for text
 - Paper #FBF6EC: background
 Skin tones, fabric, sky and shadow are made from tints of these colours.
-No neutral greys or browns outside the palette, anywhere (roads, metal,
-walls, clothing, birds, buckets): use tints of ink instead. Shadows and
-glows are tints of ink or saffron.
+No neutral greys or browns, anywhere (roads, metal, walls, clothing,
+birds, buckets). Large areas use clean tints of ONE palette colour over
+the cream paper (saffron, terracotta, green or cream); do not mix ink into
+terracotta or saffron for large areas, which turns them brown. Ink tints
+read as grey on cream, so keep them for small things (window glass,
+shadows, distant outlines). Glows are saffron tints.
 Never add a lantern, tick or sun that the prompt does not ask for: each
 icon carries a meaning (finding, checked or proved, true), and an extra one
 can say the opposite of the text.
@@ -259,14 +262,22 @@ Three nested rounded regions, as in 2.6:
 - Outer: "True", saffron outline and pale saffron fill, sun icon. The word
   itself is in ink, never in saffron.
 
-New in this chapter: a firm ink arrow starts inside the middle region and
-crosses out into the outer region. It is the bridge "Whatever checks out
-is true". Its label sits in a box OUTSIDE all three regions, to the right,
-joined to the arrow by a thin leader line, with the grey note "Cannot be
-proved from inside the rules" under it.
+As in 2.6, a small ink "?" in a cream disc, with the word "unknown",
+sits on the border between Found and Checked.
+
+New in this chapter: the bridge "Whatever checks out is true" is the
+border of the middle region itself. Draw a stretch of that green border
+(upper right) thick in ink. Its label sits in a box OUTSIDE all three
+regions, to the right, joined to the thick stretch by a thin leader line
+ending in a small dot, with the grey note "This border cannot be proved
+from inside the rules" under it.
 Further right, also outside all three regions, a simple open eye in ink,
-with a dashed line of sight to the arrow and the label "Assumed from
-outside" under it.
+with a dashed line of sight to the same thick stretch and the label
+"Assumed from outside" under it.
+
+Do NOT draw an arrow from the middle region out into the outer ring: the
+outer ring means "true but not proved", so such an arrow would say that
+proved things turn into unproved truths.
 
 The eye is not a lantern, tick or sun and must not look like one. No other
 icons. Labels never sit on a boundary line. Cream background.
@@ -289,3 +300,123 @@ came out of that build and are now in the prompts above:
   uniforms are pale blue-grey so that boys and girls are easy to tell
   apart.
 - No change to 3.2, 3.3, 3.5 or 3.6.
+
+---
+
+## Round 2: revision prompts
+
+Use these in the same Claude Design project, with the round 1 file open
+(`en/illustrations/ch3/`, SVG preferred), to change only what the review
+found (`notes/illustrations.md`). Paste the shared style block first.
+
+**What round 2 is mainly about: colour.** Every round 1 colour is built
+from the palette, but the scene scripts blend ink into terracotta and
+saffron for large areas (walls, wood, skin), which gives muddy browns, and
+use light ink tints for big surfaces (shutters, lanes, uniforms), which
+read as neutral grey on cream. Chapters 1 and 2 mostly use clean tints of
+ONE palette colour over paper. Add this note to every round 2 prompt:
+
+```text
+Colour for this revision: large areas (walls, sky, ground, wood, clothing)
+use clean tints of ONE palette colour over the cream paper: saffron tints,
+terracotta tints, green tints, or cream itself. Do not mix ink into
+terracotta or saffron for large areas: that is what made round 1 brown and
+muddy. Ink tints are for small things only (window glass, shadows,
+outlines of distant shapes); a large ink-tint area reads as dull grey.
+Match the warmth and lightness of the attached chapter 1 and 2 images.
+Skin keeps its present warm tone.
+```
+
+### 3.1 revision
+
+```text
+Keep the composition: the bazaar street, the watch repairer at his stall,
+the customer, the clock tower, the caretaker with the radio, and the
+dotted line of sight from wristwatch to tower clock.
+1. Colour (see the note above): walls and tower in cream and light saffron
+   tints; balconies and wood in terracotta tints, not brown; shop
+   shutters in pale green or pale saffron tints, not grey; the street in a
+   light saffron tint; window glass a small ink tint is fine.
+2. Make the caretaker larger: widen the tower door so his head and the
+   radio read clearly at full page width (his head should be at least
+   twice its present size).
+3. Give the customer natural hands: one hand holding the edge of her
+   chador at the chest, the other relaxed, not two stiff circles.
+```
+
+### 3.2 revision
+
+```text
+Keep the three levels: the man with the fruit cart at a fork in the lane,
+the girl on the parapet, the boy on the taller roof behind her with the
+stairway hut, and the way out to the wider road with the rickshaw.
+1. Dusk, not overcast: the sky a gradient from saffron near the horizon
+   to a pale terracotta tint higher up; a few windows glowing saffron;
+   long soft shadows in a light ink tint.
+2. Lanes and rooftops in warm tints (cream, saffron, terracotta), not
+   grey. The lanes themselves a slightly deeper saffron tint so they read
+   as paths.
+3. Make the lanes wind: bends, a dead end, one lane that doubles back,
+   so the man's confusion makes sense. Keep exactly one way out to the
+   road, visible from the girl's roof but not from the lane.
+4. Turn the boy so he clearly looks across and down at the girl and the
+   roof under her, not at the viewer.
+```
+
+### 3.4 revision
+
+```text
+Keep the classroom, the board (blank), the window light, the teacher
+fanning the slips and writing a new one, and the slips passing along the
+benches at chest height.
+1. Boys' uniform: their pale grey kameez reads as dull grey. Dress the
+   boys in white shalwar kameez with a dark ink sleeveless school sweater
+   or waistcoat, one boy in a cap; girls stay in white with white dupatta
+   and braid. The difference must be clear at a glance.
+2. Shorten the teacher's writing arm to a natural length: elbow bent,
+   hand resting on the slip on her desk.
+3. Desks and benches in terracotta tints rather than deep brown; walls
+   cream; floor a light saffron tint.
+```
+
+### 3.6 revision
+
+```text
+Not needed if you use the redrawn files: `en/figures/ch3-bridge.svg` and
+`en/illustrations/ch3/3.6-bridge.svg` already follow the revised 3.6
+prompt above (bridge drawn on the green border, no arrow into the outer
+ring, "? unknown" restored). If Claude Design redraws 3.6, attach
+`en/illustrations/ch3/3.6-bridge.svg` and keep it exactly.
+```
+
+No round 2 for 3.3 or 3.5: both were correct and clear.
+
+
+---
+
+## Round 3: 3.2 only
+
+Round 2 fixed the colour of 3.2 but turned the lanes into a wide ribbon on
+a flat tiled surface, with no walls along them (`notes/illustrations.md`,
+"Review of round 2"). Paste the shared style block, then:
+
+```text
+Keep the dusk sky, the colours, the background buildings, the girl on the
+parapet, the boy on the taller roof looking down towards her, the road on
+the right with the rickshaw, and exactly one way out to that road.
+
+Redraw only the lower town:
+1. Blocks of houses seen from above, each with its flat roof (cream and
+   saffron tints, a water tank or washing line here and there) and a
+   visible wall edge, packed close together as in an old city.
+2. The lanes are the narrow gaps BETWEEN these blocks, a lane slightly
+   wider than the fruit cart, in a deeper saffron tint. They wind: the
+   man's fork, a lane to a dead end, a lane that doubles back, and one
+   lane that reaches the road round two bends.
+3. The man with the fruit cart stands at the fork, between house walls,
+   so it is clear he cannot see over them. The girl on her roof can see
+   the whole pattern, the way out included.
+4. Use one viewpoint for the whole picture: looking down at an angle, so
+   roofs show their tops and one wall each. The town further back is the
+   same view, only smaller.
+```

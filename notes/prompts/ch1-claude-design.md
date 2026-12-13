@@ -32,9 +32,12 @@ page; do not add new hues):
   fills and light only, never for text
 - Paper #FBF6EC: background
 Skin tones, fabric, sky and shadow are made from tints of these colours.
-No neutral greys or browns outside the palette, anywhere (roads, metal,
-walls, clothing, birds, buckets): use tints of ink instead. Shadows and
-glows are tints of ink or saffron.
+No neutral greys or browns, anywhere (roads, metal, walls, clothing,
+birds, buckets). Large areas use clean tints of ONE palette colour over
+the cream paper (saffron, terracotta, green or cream); do not mix ink into
+terracotta or saffron for large areas, which turns them brown. Ink tints
+read as grey on cream, so keep them for small things (window glass,
+shadows, distant outlines). Glows are saffron tints.
 Never add a lantern, tick or sun that the prompt does not ask for: each
 icon carries a meaning (finding, checked or proved, true), and an extra one
 can say the opposite of the text.

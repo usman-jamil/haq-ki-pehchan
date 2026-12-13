@@ -64,7 +64,7 @@ at `draft`.
 | 3.3 | 3 | Figure | The eight subsets of {Lahore, Quetta, Gwadar} as small bags, empty to full (`ch3-subsets.svg`) | half page | draft |
 | 3.4 | 3 | Illustration | Classroom: students pass slips forward; the teacher fans them out and writes one new slip | half width | sketch |
 | 3.5 | 3 | Figure | The slips as a grid: own-name squares shaded corner to corner, the teacher's slip flipping each one (`ch3-slips.svg`) | half page | draft |
-| 3.6 | 3 | Figure | The three layers with the bridge "Whatever checks out is true", which cannot be proved from inside; an eye outside marks "assumed from outside" (`ch3-bridge.svg`) | half page | draft |
+| 3.6 | 3 | Figure | The three layers; the bridge "Whatever checks out is true" is the border of "checked" itself, which cannot be proved from inside; an eye outside marks "assumed from outside"; "? unknown" between found and checked (`ch3-bridge.svg`) | half page | draft |
 
 ## Review of the chapter 1 sketches
 
@@ -120,7 +120,7 @@ unchanged, and the dots in 3.5 were checked against `ch3-slips.svg`.
 | 3.3 | Eight drawstring bags, ink tints only; the empty bag is slumped and labelled "(empty)" | None |
 | 3.4 | Slips pass along each bench toward the teacher at chest height, so no arm crosses a face. Girls in white with white dupatta and braid; boys in pale blue-grey, one in a cap. Board and slips blank | The teacher's writing arm is long; minor |
 | 3.5 | Grid unchanged; each row drawn as a paper slip; teacher's slip outlined heavily | None |
-| 3.6 | Matches 2.6: ink labels, icons as in 1.6. Arrow crosses from checked into true; label box and eye outside all regions; the eye's line of sight meets the arrow | None |
+| 3.6 | Redrawn after review. The first version ran an arrow from "Checked" out into the outer ring, which could read as "proved things become unproved truths". The bridge is now the green border itself, drawn thick in ink, with the label and the eye both pointing at it. The "? unknown" marker from 2.6 is restored. Both `tools/ch3_figures.py` and `tools/ch3_illustrations/figures.py` changed; PNG re-rendered at 2x | None |
 
 Round 2 is prepared in `notes/prompts/ch3-claude-design.md` ("Round 2:
 revision prompts") for 3.1, 3.2 and 3.4. Its main subject is colour: all
@@ -142,3 +142,14 @@ No change to 3.3, 3.5 or 3.6.
 | 3.1 | Walls and tower in cream and light saffron tints; balconies, shutters and table in terracotta tints; shop interiors pale green or saffron; street light saffron; window glass a small ink tint. Door and caretaker drawn at twice the size (head now twice as high), radio and sound marks with him. Customer: one hand holds the chador edge at the chest, the other hangs relaxed from a white cuff | Grey beards (light ink tint) kept as hair colour |
 | 3.2 | Dusk sky from saffron at the horizon to pale terracotta; roofs and walls in cream, saffron and terracotta tints; lit windows in saffron; long soft shadows in a light ink tint. Lanes redrawn as winding saffron paths: the man's fork, a left lane to a dead end, a lane that doubles back to him, and one way out round two bends to the road, where the rickshaw now passes. The boy is in profile, head tilted down towards the girl | The lower town is seen from almost straight above while the buildings behind are seen from the front; check it reads |
 | 3.4 | Boys in white kameez with a dark sleeveless school sweater, one in a cap; girls unchanged. Teacher's table raised to waist height so her writing arm bends at the elbow with the hand on the slip. Desks and benches in terracotta tints, walls cream, floor light saffron | None |
+
+### Review of round 2
+
+The colour goal is met in all three: warm, light, and in step with
+chapters 1 and 2.
+
+| ID | Verdict | Still open |
+| --- | --- | --- |
+| 3.1 | Keep | Caretaker and radio now read clearly. Minor: the upper-floor windows and the tower's arched door are fairly large light-ink areas and still read as grey; a pale green or saffron tint would sit better. The relaxed hand reads as a separate hand poking out of the chador; tuck it in or let the chador cover it |
+| 3.2 | Redo the lower town | Sky and colour are right, but the lanes are now a wide saffron ribbon laid over a flat tiled surface. There are no house walls along them, so nothing blocks the man's view and the point of the picture (from the lane you cannot see the way, from the roof you can) is lost. Keep the colours and the one way out; draw the lanes as narrow gaps between blocks of houses, as in round 1, but winding. This also resolves the mixed viewpoint noted above |
+| 3.4 | Keep | Boys and girls are now easy to tell apart, the teacher's arm is natural, desks and floor are warm. None |
