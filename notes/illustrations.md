@@ -49,8 +49,8 @@ at `draft`.
 | 1.5 | 1 | Illustration | Finding (crumpled paper, crossed-out map) vs checking (adding a column) | half width | sketch |
 | 1.6 | 1 | Illustration | Three small drawings: lantern over a dark map, ticking a sum, map in morning sun | small strip | sketch |
 | 1.7 | 1 | Illustration | School van, delivery rider in a bazaar, truck with truck art on the GT Road | full width strip | sketch |
-| 1.8 | 1 | Illustration | Rooftop at night, charpai, stars, notebook with a route sketched | half page | sketch |
-| 1.9 | 1 | Illustration | Lahore (P) inside Punjab (NP), Faisalabad with a question mark | small | sketch |
+| 1.8 | 1 | Illustration | Lahore (P) inside Punjab (NP), Faisalabad with a question mark | small | sketch |
+| 1.9 | 1 | Illustration | Rooftop at night, charpai, stars, notebook with a route sketched | half page | sketch |
 | 2.1 | 2 | Illustration | College classroom, ceiling fans, teacher stepping back from one line on the blackboard, students leaning in | full width | sketch |
 | 2.2 | 2 | Illustration | Printing press in a book bazaar: a ticked stack of proofs, and behind it a far larger saffron hillside of truth | half page | sketch |
 | 2.3 | 2 | Illustration | Truck art tailboard carrying "This sentence is false"; puzzled boy on a motorbike behind | half width | sketch |
@@ -74,8 +74,8 @@ revision prompts and replaced the round 1 files.
 | 1.5 | Fixed: crumpled paper, comic puzzled face, dupatta worn as school uniform | None |
 | 1.6 | Fixed: panels 1 and 3 show the same map and route | The hand in panel 1 is still stiff; acceptable at icon size |
 | 1.7 | Fixed: motorbike, five children, rich truck art with crown, flowers and chains | All five children look like girls; the brief asks for boys and girls. The van's open door is a dark grey outside the palette |
-| 1.8 | Fixed: looking up at the sky, saffron light, kite snagged on the wire | None |
-| 1.9 | Fixed: plain cream disc behind the question mark | None |
+| 1.8 | Fixed: plain cream disc behind the question mark | None |
+| 1.9 | Fixed: looking up at the sky, saffron light, kite snagged on the wire | None |
 
 ## Review of the chapter 2 sketches
 

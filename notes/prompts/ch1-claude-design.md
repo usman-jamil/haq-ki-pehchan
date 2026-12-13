@@ -240,7 +240,29 @@ Each panel has a faint dotted terracotta line hinting at a route through
 the scene. Consistent style and light across all three. No words.
 ```
 
-## 1.8 Closing: the rooftop at night
+## 1.8 Lahore (P) inside Punjab (NP)
+
+Small diagram.
+
+```text
+Small, simple diagram that looks like a playful map rather than a maths
+textbook figure.
+
+A large rounded region (green fill tint, green outline, with a small green
+tick icon) standing for NP, labelled later as Punjab (NP). Inside it, a
+smaller rounded region (terracotta tint, terracotta outline, with a small
+lantern icon) standing for P, labelled later as Lahore (P).
+
+Inside the large region but outside the small one: a single small dot
+for Faisalabad with a big, friendly question mark floating over it, drawn
+in ink on a plain cream disc (not saffron: saffron means "true").
+
+Do not draw the real shapes of Punjab or Lahore: these are soft schematic
+blobs. Leave space beside each region and the dot for Urdu labels. No
+words in the image.
+```
+
+## 1.9 Closing: the rooftop at night
 
 Half page, chapter close. Portrait, about 4:5.
 
@@ -262,28 +284,6 @@ glow from a stairwell door gives warm light to the scene; the glow and the
 light on the floor are soft saffron tints, never grey or brown.
 
 Mood: quiet wonder, an open question, not an answer. No words.
-```
-
-## 1.9 Lahore (P) inside Punjab (NP)
-
-Small diagram.
-
-```text
-Small, simple diagram that looks like a playful map rather than a maths
-textbook figure.
-
-A large rounded region (green fill tint, green outline, with a small green
-tick icon) standing for NP, labelled later as Punjab (NP). Inside it, a
-smaller rounded region (terracotta tint, terracotta outline, with a small
-lantern icon) standing for P, labelled later as Lahore (P).
-
-Inside the large region but outside the small one: a single small dot
-for Faisalabad with a big, friendly question mark floating over it, drawn
-in ink on a plain cream disc (not saffron: saffron means "true").
-
-Do not draw the real shapes of Punjab or Lahore: these are soft schematic
-blobs. Leave space beside each region and the dot for Urdu labels. No
-words in the image.
 ```
 
 ---
@@ -352,6 +352,13 @@ bells hanging at the bumper.
 ### 1.8 revision
 
 ```text
+Keep everything. Change only the disc behind the question mark from
+saffron to plain cream with an ink outline.
+```
+
+### 1.9 revision
+
+```text
 Keep the night sky, rooftops, charpai, water tanks and doorway.
 1. Turn the young person to a side or three-quarter back view, head tilted
    up, face towards the stars; the notebook with the route stays on
@@ -359,11 +366,4 @@ Keep the night sky, rooftops, charpai, water tanks and doorway.
 2. Replace the grey halo round the door and the brown light on the floor
    with soft saffron tints.
 3. Make the kite hang from the overhead wire, its string snagged on it.
-```
-
-### 1.9 revision
-
-```text
-Keep everything. Change only the disc behind the question mark from
-saffron to plain cream with an ink outline.
 ```
