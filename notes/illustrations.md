@@ -72,10 +72,10 @@ at `draft`.
 | 4.3 | 4 | Figure | Two kinds of limit: a long but finite list of routes, and a road ending at a barrier (`ch4-two-limits.svg`) | half page | draft |
 | 4.4 | 4 | Illustration | Village courtyard at night: a small oil lamp and a lantern held high; the larger circle of light has a longer edge | half width | sketch |
 | 4.5 | 4 | Figure | The three layers: "found" grown by AI, the proven gap unchanged (`ch4-ai-layers.svg`) | half page | draft |
-| 5.1 | 5 | Illustration | Hospital ward at night: a bedside monitor measuring an old man's pulse, and a young woman holding his hand | full width | brief |
+| 5.1 | 5 | Illustration | Hospital ward at night: a bedside monitor measuring an old man's pulse, and a young woman holding his hand | full width | sketch |
 | 5.2 | 5 | Figure | Two columns: measured readings, and things lived by with no instrument (`ch5-measured.svg`) | half page | draft |
-| 5.3 | 5 | Illustration | A student's desk of measuring instruments around a blank card ("Cruelty is wrong") | half width | brief |
-| 5.4 | 5 | Illustration | Young man on a new motorbike at a fast road junction, looking up at a signpost with blank arms | half page | brief |
+| 5.3 | 5 | Illustration | A student's desk of measuring instruments around a blank card ("Cruelty is wrong") | half width | sketch |
+| 5.4 | 5 | Illustration | Young man on a new motorbike at a fast road junction, looking up at a signpost with blank arms | half page | sketch |
 | 5.5 | 5 | Figure | A parallel, not a proof: proved inside true (mathematics) beside measured inside what we live by (life) (`ch5-parallel.svg`) | half page | draft |
 
 ## Review of the chapter 1 sketches
@@ -231,3 +231,22 @@ canvas artboards updated. No change to 4.2, 4.3 or 4.5.
 | --- | --- | --- |
 | 4.1 | Keep. The phone is real size and the inset bubble makes the loading circle read at once; both men now match in size, with faces clear. Leaving the customer at the end of the counter is fine | One small fix: the background shopper stands just under the repairer's raised elbow and, at that size, looks like a doll standing on the counter. Move him to the far end of the passage or remove him |
 | 4.4 | Keep. The pole is clear of the boy's face, the shawl is terracotta, and the glow fades softly. The two pools and their rims carry the idea | The boy's arm on the pole is long (noted above); minor |
+
+## Review of the chapter 5 sketches
+
+Round 1, built on a new Claude Design canvas ("Haq ki Pehchan, chapter 5
+illustrations") from `notes/prompts/ch5-claude-design.md` and the Urdu
+Booklet design system. As in chapters 3 and 4, the art is drawn as SVG by
+scripts in `tools/ch5_illustrations/` (reusing the chapter 3 drawing
+helpers); each file in `en/illustrations/ch5/` comes as SVG and PNG (2x).
+Figures 5.2 and 5.5 are restyles; the sources in `en/figures/` are
+unchanged, and their wording is kept word for word. Only 5.5 carries
+meaning icons, on its mathematics side.
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 5.1 | Night ward: window with the night outside, ceiling fan, curtained beds behind, the nurse in white with dupatta writing under the desk lamp's saffron glow. The old man with a white beard propped on pillows, calm; on his left the monitor on its stand with an ink pulse line and four plain bars for readings, and a drip line to his arm; on his right the young woman in a terracotta dupatta on a stool, holding his hand in both of hers. Floor and curtains pale green tints, walls cream, blanket terracotta tint | The joined hands are small for the idea they carry; a printed proof will show whether they hold their own against the monitor. The monitor frame is a light ink tint |
+| 5.2 | Two equal panels; ink tints only; instruments redrawn (thermometer with scale marks, pulse, dial scale, ruler); dashed tiles empty | None |
+| 5.3 | Desk seen from above at an angle under a daylight window: ruler, thermometer, kitchen scale with a dial, stopwatch (ticks only), rolled tape and pencil round a blank white card. The girl in white uniform and dupatta at the near edge, chin on her fist, puzzled | The stopwatch and pencil sit close to the card's edge; fine at half width |
+| 5.4 | Evening junction: terracotta-to-saffron sky with no sun disc, city towers with lit windows, a flyover with light streaks, a wide road with lane dashes and soft traffic streaks, streetlights coming on. The young man on a new terracotta motorbike, helmet on his knee, phone with a simple map line, looking up at a tall post with five blank arms | The motorbike is simple and a little toy-like; the rider sits high on it. His look up to the signpost relies on the eyes alone |
+| 5.5 | Same ellipses and pills as the source. Mathematics side with the sun and tick of 2.6; life side in ink only, light ink fill outside, cream inside, dashed pill. "Similar shape, not a proof" box on the dashed line | None |
