@@ -272,3 +272,11 @@ three canvas artboards updated. No change to 5.2 or 5.5.
 | 5.1 | The round saffron glow behind the nurse is gone; a soft cone of pale saffron light falls from the lamp onto the desk. The joined hands are now larger, at the front edge of the bed: his darker hand lies across her lower hand, and her other hand closes over it, thumb along the top and three fingers curled over the back of his hand. Her arms reach naturally from the stool | The hands are still small against the whole frame (about a twelfth of its width); check on a proof that they read as the centre |
 | 5.3 | Her left forearm now rests along the near edge of the desk, hand relaxed in front of her | None |
 | 5.4 | Rider and bike redrawn: a street bike at real size with spoked wheels, engine, exhaust, tank, saddle and headlamp; the young man seated on the saddle, both feet on the ground, helmet on his knee, phone with a map line in his hand. His head is turned up towards the signpost in three-quarter view, chin raised, nose and eyes towards the blank arms | The bike frame is simplified; the far foot shows just behind the near one |
+
+### Review of chapter 5 round 2
+
+| ID | Verdict | Still open |
+| --- | --- | --- |
+| 5.1 | Keep. The round glow is gone; the lamp throws a soft cone onto the desk. The joined hands now read as hands holding hands | Agree with the note above: check on a printed proof that the hands carry the picture at full width |
+| 5.3 | Keep. Her arm rests naturally | None |
+| 5.4 | Keep. A real street bike, the rider seated on it, his head turned up towards the blank signpost | Minor: two rounded blobs hang in the scene, a solid terracotta one in the air beside his head and a pale green one at the foot of the signpost. If they are meant as passing cars, draw them as cars, smaller and further down the road; otherwise remove them |
