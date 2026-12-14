@@ -66,10 +66,10 @@ at `draft`.
 | 3.4 | 3 | Illustration | Classroom: students pass slips forward; the teacher fans them out and writes one new slip | half width | sketch |
 | 3.5 | 3 | Figure | The slips as a grid: own-name squares shaded corner to corner, the teacher's slip flipping each one (`ch3-slips.svg`) | half page | draft |
 | 3.6 | 3 | Figure | The three layers; the bridge "Whatever checks out is true" is the border of "checked" itself, which cannot be proved from inside; an eye outside marks "assumed from outside"; "? unknown" between found and checked (`ch3-bridge.svg`) | half page | draft |
-| 4.1 | 4 | Illustration | Mobile-phone market: a repairer and a young man studying a phone stuck on a loading circle | full width | brief |
+| 4.1 | 4 | Illustration | Mobile-phone market: a repairer and a young man studying a phone stuck on a loading circle | full width | sketch |
 | 4.2 | 4 | Figure | How Ulta works: asks the checker about a program reading itself, then does the opposite (`ch4-ulta.svg`) | half page | draft |
 | 4.3 | 4 | Figure | Two kinds of limit: a long but finite list of routes, and a road ending at a barrier (`ch4-two-limits.svg`) | half page | draft |
-| 4.4 | 4 | Illustration | Village courtyard at night: a small oil lamp and a lantern held high; the larger circle of light has a longer edge | half width | brief |
+| 4.4 | 4 | Illustration | Village courtyard at night: a small oil lamp and a lantern held high; the larger circle of light has a longer edge | half width | sketch |
 | 4.5 | 4 | Figure | The three layers: "found" grown by AI, the proven gap unchanged (`ch4-ai-layers.svg`) | half page | draft |
 
 ## Review of the chapter 1 sketches
@@ -159,6 +159,7 @@ chapters 1 and 2.
 | 3.1 | Keep | Caretaker and radio now read clearly. Minor: the upper-floor windows and the tower's arched door are fairly large light-ink areas and still read as grey; a pale green or saffron tint would sit better. The relaxed hand reads as a separate hand poking out of the chador; tuck it in or let the chador cover it |
 | 3.2 | Redo the lower town | Sky and colour are right, but the lanes are now a wide saffron ribbon laid over a flat tiled surface. There are no house walls along them, so nothing blocks the man's view and the point of the picture (from the lane you cannot see the way, from the roof you can) is lost. Keep the colours and the one way out; draw the lanes as narrow gaps between blocks of houses, as in round 1, but winding. This also resolves the mixed viewpoint noted above |
 | 3.4 | Keep | Boys and girls are now easy to tell apart, the teacher's arm is natural, desks and floor are warm. None |
+
 ### Round 3 result (3.2)
 
 Only the lower town of 3.2 was redrawn (`rooftops.py`); sky, colours,
@@ -177,3 +178,21 @@ him. SVG, PNG and the canvas artboard updated.
 | ID | Open |
 | --- | --- |
 | 3.2 | The man and cart are small (head about 2 mm at half page); check on a proof. The blocks are a regular grid; a few skewed blocks would look more like an old city |
+
+## Review of the chapter 4 sketches
+
+Round 1, built on a new Claude Design canvas ("Haq ki Pehchan, chapter 4
+illustrations") from `notes/prompts/ch4-claude-design.md` and the Urdu
+Booklet design system. As in chapter 3, the art is drawn as SVG by
+scripts in `tools/ch4_illustrations/` (which reuse the chapter 3 drawing
+helpers); each file in `en/illustrations/ch4/` comes as SVG and PNG (2x).
+Figures 4.2, 4.3 and 4.5 are restyles; the sources in `en/figures/` are
+unchanged, and their wording is kept word for word.
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 4.1 | Covered phone market in perspective: small shops with shelves of covers and boxes, hanging cables, blank signboards, tube lights, a few shoppers, the late-afternoon street at the far end. Repairer in waistcoat with a loupe pushed up, holding the phone at eye level; the customer, in pale green, leans in with a hand on the glass counter. The screen shows only a ring of ink dots, one darker. No lantern, tick or sun | The waistcoat is a dark ink area, which is allowed for clothing but heavy; the tools on the counter are small |
+| 4.2 | Same boxes, arrows and words; light ink tint for the first, outcome and final boxes. The two outcome boxes match, with a loop arrow and a stop sign in ink | None |
+| 4.3 | Two equal panels; alternating paper and light-ink cards shrinking to "…", a last card and a firm stop line; a road in light ink tint runs into a striped barrier | None |
+| 4.4 | Night courtyard: mud wall and wooden door, charpai, hand pump, buffalo dozing by its trough. The woman on a stool in a green shawl with a clay diya (open saucer) and its small pool; the boy lifting the lantern (the 1.6 icon, larger) on a bamboo pole, its pool climbing the wall and touching the door, the trough and the buffalo's shadow. Inside each pool the scene is in daylight colours, outside in night ink, so the rims are crisp. Stars are tiny dots | Night ground and wall are large ink tints, as the brief asks for a deep ink-blue night. Faces are small at half width |
+| 4.5 | Same frame, sizes, sun and tick as 3.6. Found grown: old border dashed inside, four terracotta arrows, label in terracotta with a leader ending in a dot. "? unknown" on the Found/Checked border; "proven gap" pill joined to the Checked/True border, with "No machine closes this gap" outside | None |
