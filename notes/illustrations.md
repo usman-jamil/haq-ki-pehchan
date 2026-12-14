@@ -336,3 +336,17 @@ three canvas artboards updated. No change to 6.2.
 | 6.4 | Keep. The poet's sherwani is now deep ink, and the dusk sky runs from ink to pale terracotta, so the bulbs glow. The mauve band where the two meet reads as dusk | None |
 
 All four chapter 6 visuals are accepted.
+
+### Chapter 7 sketches, round 1
+
+Built from `notes/prompts/ch7-claude-design.md` by `tools/ch7_illustrations/`
+(`lawn.py`, `figures.py`, `coach.py`); SVG and PNG (2x) in
+`en/illustrations/ch7/`, and a chapter 7 Design canvas with one artboard
+each. The source figures in `en/figures/ch7-*.svg` are unchanged.
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 7.1 | Late afternoon on a college lawn: a long red-brick building with upper windows and a row of arches, a banyan with aerial roots to the right, long shadows on the grass. Five students in a loose open circle: front left, a young man with his chin on his hand; a young man leaning forward with open hands, asking; at the back, a young woman in a dupatta turning to look at him; opposite him, a young woman with her head tilted and one hand raised, disagreeing with a smile; front right, a young woman in a headscarf, smiling. Notebooks with plain covers, a bag, cups of chai. No words or symbols | The circle is open towards the viewer so every face shows; the students are small against the building, so check on a proof that the asking and disagreeing gestures read |
+| 7.2 | The green common ground with the tick and its three results; one ink line rising and splitting into two mirror-image paths to two identical cream boxes; "You decide" between the paths. Both readings the same size, weight, height and colour. Wording as in the source | None |
+| 7.3 | The bookmark card with a punched hole, "Questions to carry" with a short rule, and the six questions on two lines each, numbers in a lighter ink tint. Ink on cream only | None |
+| 7.4 | Evening in a coach, seen across the aisle: three seats facing the way the coach is going. An older man in a cap dozing with his head against the seat; the young man in the middle, a closed plain booklet on his knee, turned to look out of the window at a distant village with a few lit windows; a woman in a chadar asleep. Curtains tied back, a luggage rack, a small reading light. Through the window: flat fields, a canal catching the last light, a line of trees, the sky from pale terracotta at the horizon to deep ink, a few faint stars. No sun, words or numbers | The young man is seen side-on, so his gaze reads from his head turn; check on a proof that he reads as thoughtful. The few faint stars are an addition the prompt did not ask for; remove them if unwanted |
