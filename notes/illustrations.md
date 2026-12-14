@@ -447,3 +447,9 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 | ID | Result | Open |
 | --- | --- | --- |
 | Cover | The review's fixes. K2's foot: moraine humps of uneven height now overlap its base, and the shadow at its foot comes on gradually, so the mountain no longer ends in a straight edge. The glacier: it comes out narrow from a gap between the humps and widens towards the viewer, its edges under the feet of the side ridges; its surface has bands that crowd together with distance and eight dark moraine stripes that converge on K2, so it reads as ice, not a lake. The corner: an ink ground now lies under the whole picture, so no paper shows. The explorer is one and a half times larger (about 45 px, some 4.5 mm at A5) | Check the explorer's size on a printed proof |
+
+### Front cover, round 7
+
+| ID | Result | Open |
+| --- | --- | --- |
+| Cover | K2 a little lower, as the author asked: the mountain is squeezed towards its foot by 14%, so the summit drops from y 343 to about y 404 and its shape, ridges and light keep their proportions. More sky between the subtitle and the summit | None |

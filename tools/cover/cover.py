@@ -217,7 +217,11 @@ def k2(x, y):
     return mix(c, tint(INK, .62), smooth(600, 800, y) * .45)  # the foot of the mountain, deep in shadow
 
 
-o.append(mosaic(K2, 6, k2, seed=4, var=.02))
+# Round 7: K2 a little lower. The mountain is modelled at full height and squeezed towards its foot, so its
+# shape, ridges and light all keep their proportions.
+KB, KF = 790, .86                                          # the line it is squeezed towards, and by how much
+K2_LOW = [(x, KB - (KB - y) * KF) for x, y in K2]
+o.append(mosaic(K2_LOW, 6, lambda x, y: k2(x, KB - (KB - y) / KF), seed=4, var=.02))
 
 def ridge(pts, seed, amp=12):
     """a jagged skyline through the given points, with rock teeth"""
