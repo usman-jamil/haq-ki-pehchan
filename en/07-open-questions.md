@@ -50,8 +50,10 @@ that you could see each step for yourself. The next step is yours.
 
 Before the questions, it is worth sorting what you now have.
 
-**Proven.** Truth is larger than proof: any consistent system of rules
-rich enough for arithmetic has true statements it cannot prove. No such
+**Proven.** Truth is larger than proof: any set of rules that can be
+checked step by step, is free of contradiction and is rich enough for
+arithmetic has true statements it cannot prove. Each can be proved from
+larger rules, but no one set proves them all. No such
 system can fully vouch for itself. No machine escapes these limits,
 however fast it runs. These are theorems, as firm as anything in
 mathematics.
@@ -93,11 +95,11 @@ question is not whether you trust, but what, and why. Would you accept
 your reasons if someone else gave them to you?
 
 **2. When you recognise something as true before you can explain why,
-where does that recognition come from?** You checked a route in chapter
-1, saw that Gödel's statement was true in chapter 2, and felt that
-cruelty is wrong in chapter 5. Some will say upbringing and the way our
-minds were shaped. Some will say fitra. Some will say both. Whatever your
-answer, notice that it happens.
+where does that recognition come from?** In chapter 5 you were sure that
+cruelty is wrong before anyone gave you a reason. You have been sure a
+face was familiar before you could say whose it was. Some will say
+upbringing and the way our minds were shaped. Some will say fitra. Some
+will say both. Whatever your answer, notice that it happens.
 
 **3. Which things in your own life do you hold to be true without
 proof?** That your memory of yesterday is real. That a friend means what
@@ -117,8 +119,9 @@ it is, what else could explain it?
 **6. What would you need to see to change your mind, in either
 direction?** This question is for the believer and the sceptic alike. If
 the honest answer is "nothing", ask whether you are holding a conclusion
-or being held by one. Chapter 6 noted that what stands between a person
-and the truth is not always missing information.
+or being held by one. What stands between a person and a true conclusion
+is not always missing information. Sometimes it is what we want to be
+true.
 
 > **Figure 7.3 (small, a bookmark).** The six questions, short, on a tall
 > card that can be copied and kept: `en/figures/ch7-bookmark.svg`.
@@ -137,13 +140,13 @@ itself asks its readers, again and again, to reflect on what they see
 around them (Quran 3:190, Quran 3:191). Reflection does not tell you
 where to end up. It only asks you to keep going.
 
-> **Illustration 7.4 (closing, half page).** Evening, after sunset. Inside
-> a long-distance coach on a highway in Pakistan, a young man of about
+> **Illustration 7.4 (closing, half page).** Evening, after sunset. Inside a
+> long-distance coach on a highway in Pakistan, a young man of about
 > eighteen in shalwar kameez sits by the window, a closed booklet on his
-> knee, eyes open, looking ahead the way the coach is going. Outside, fields and a canal pass in the last light,
-> a line of trees, a distant village with a few lit windows. Other
-> passengers doze. Quiet and thoughtful, the journey still going. No sun
-> in the sky, no words, no logos.
+> knee, eyes open, looking ahead the way the coach is going. Outside, fields
+> and a canal pass in the last light, a line of trees, a distant village
+> with a few lit windows. Other passengers doze. Quiet and thoughtful, the
+> journey still going. No sun in the sky, no words, no logos.
 
 This booklet began with a question I could not answer, and I have not
 answered it for you. Does the recognition of truth depend on proof? You

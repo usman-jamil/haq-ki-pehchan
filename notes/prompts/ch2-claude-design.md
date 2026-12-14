@@ -291,3 +291,20 @@ puddle, the washing line and the pigeons.
    the neighbouring houses, puddle) with tints of ink or of the palette.
 ```
 
+---
+
+## After review: figure 2.6 label
+
+After the review of the full draft (M6 in
+`notes/reviews/fable-review-en-draft.md`), the source figure
+`en/figures/ch2-three-layers.svg` has a new label. Use this in the
+chapter 2 Claude Design project with the current 2.6 file open.
+
+```text
+Keep everything in figure 2.6 exactly as it is except one label. The ink
+pill that reads "proven gap" now reads, on two lines, "No one set of
+rules" / "reaches all of it". Make the pill wide enough for both lines,
+keep its leader line to the border between "Checked (proved)" and
+"True", and keep it clear of every boundary line.
+```
+

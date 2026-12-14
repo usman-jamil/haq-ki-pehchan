@@ -133,11 +133,12 @@ def three_layers():
              f'font-weight="bold" fill="{INK}">?</text>')
     b.append(f'<text x="{cx + 132}" y="326" font-size="15" fill="{INK}">'
              f'unknown</text>')
-    b.append(f'<rect x="{cx + 150}" y="120" width="112" height="26" rx="13" '
-             f'fill="{INK}"/>'
-             f'<text x="{cx + 206}" y="138" text-anchor="middle" font-size="14" '
-             f'font-weight="bold" fill="{PAPER}">proven gap</text>')
-    b.append(f'<line x1="{cx + 175}" y1="146" x2="{cx + 158}" y2="197" '
+    b.append(f'<rect x="{cx + 128}" y="104" width="166" height="46" rx="12" '
+             f'fill="{INK}"/>')
+    for i, line in enumerate(["No one set of rules", "reaches all of it"]):
+        b.append(f'<text x="{cx + 211}" y="{123 + i * 18}" text-anchor="middle" '
+                 f'font-size="13" font-weight="bold" fill="{PAPER}">{line}</text>')
+    b.append(f'<line x1="{cx + 175}" y1="150" x2="{cx + 158}" y2="197" '
              f'stroke="{INK}" stroke-width="2"/>')
     return svg(600, 480, b)
 

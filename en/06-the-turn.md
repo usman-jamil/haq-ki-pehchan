@@ -93,10 +93,13 @@ There is a further step: that some truth lies beyond our comprehension
 altogether. Mathematics does not take this step. It is a step of faith,
 and here it is marked as one.
 
-Why would anyone take it? Because of the pattern. Each time we tried to
-make the picture complete from inside, something was left outside. Most
-of us would agree that our understanding is finite. If it is, it would
-not be strange if some truth lay beyond it.
+Why would anyone take it? Not because the mathematics leads there. In
+chapters 2 to 4, whatever lay outside one set of rules could be reached
+from a larger one, and we understood it. The pattern is only a picture
+that makes the next question natural: is there anything that no
+enlargement reaches? Mathematics is silent on that. But most of us would
+agree that our understanding is finite. If it is, it would not be strange
+if some truth lay beyond it.
 
 > **Figure 6.3 (diagram, half page).** Beyond proof and beyond
 > comprehension: `en/figures/ch6-step.svg`. A circle "What we can
@@ -133,16 +136,6 @@ given in measure (Quran 17:85, Quran 2:255).
 > listeners, a young woman in dupatta has closed her eyes, moved; a young
 > man beside her leans forward. None of them could have written the poem;
 > all of them recognise it. No words, no religious symbols.
-
-## Knowing, and still refusing
-
-There is a gap that mathematics cannot describe at all. In the Quranic
-account, Iblis knew the truth and still refused it, out of pride
-(Quran 7:12). His trouble was not a lack of information.
-
-This matters for our age. If the obstacle to truth were only missing
-information, faster searching would remove it. Sometimes the obstacle is
-in us.
 
 ## What this does not claim
 

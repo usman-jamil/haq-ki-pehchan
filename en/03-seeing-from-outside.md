@@ -47,9 +47,9 @@ contradict ourselves."
 
 In the same paper of 1931, Gödel stated that they cannot, with an outline
 of the proof. This is his
-**second theorem**: if a system of rules is free of contradiction and rich
-enough for ordinary arithmetic, it cannot prove that it is free of
-contradiction.
+**second theorem**: if a system of rules can be checked step by step, is
+free of contradiction and is rich enough for ordinary arithmetic, it
+cannot prove that it is free of contradiction.
 
 There is a twist. A system that does contain a contradiction can prove
 anything at all, including that it has no contradiction. So among systems

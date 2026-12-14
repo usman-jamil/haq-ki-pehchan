@@ -105,9 +105,10 @@ Gödel's statement has a clear one: true, and beyond proof.
 > is true". The second branch ends in the saffron sun.
 
 Gödel's actual theorem asks even less of the rules: it is enough that they
-never contradict themselves. In his words, any system of rules that is
-free of contradiction and rich enough for ordinary arithmetic contains true
-statements it cannot prove.
+never contradict themselves. In plain terms, any set of rules that can be
+written down and checked step by step, that is free of contradiction, and
+that is rich enough for ordinary arithmetic contains true statements it
+cannot prove.
 
 ## Can we patch the hole?
 
@@ -116,7 +117,11 @@ The natural reply is: then add that statement as a new rule.
 You can. But the new, larger set of rules is again free of contradiction
 and rich enough for arithmetic, so Gödel's method builds a new statement
 that *it* cannot prove. Patch that one, and another appears. However many
-rules you add, there is always a true statement left over.
+rules you add, as long as the list can still be checked step by step,
+there is always a true statement left over.
+
+Each such statement can be proved from a larger set of rules. What Gödel
+showed is that no one set of rules proves them all.
 
 > **Illustration 2.5 (half width).** A rooftop water tank with a small leak.
 > A man in a vest and shalwar, sleeves rolled up, has wrapped one patch
@@ -150,7 +155,8 @@ same, nobody knows. That the last two are not the same is proven.
 > `en/figures/ch2-three-layers.svg`. Inside, "found" (terracotta,
 > lantern); around it, "checked / proved" (green, tick); around that,
 > "true" (saffron, sun). A question mark sits on the border between the
-> inner two; a firm line, marked "proven gap", sits between the outer two.
+> inner two; a firm line, marked "No one set of rules reaches all of it",
+> sits between the outer two.
 
 ## What Gödel did not say
 
@@ -161,7 +167,8 @@ Results this surprising are easy to stretch. Three warnings:
 - It does **not** say these truths are beyond our understanding. You have
   just understood why one of them is true.
 - It does **not** prove anything about God. It says one precise thing:
-  in mathematics, truth is larger than proof.
+  in mathematics, truth is larger than what any one set of rules can
+  prove.
 
 Still, that one thing is worth a moment's thought outside mathematics.
 Many of us now trust only what can be checked. Yet in the most exact
@@ -177,11 +184,11 @@ That is the next chapter.
 
 ## Answers (for the answers page)
 
-- The puzzle. Within a given set of rules that is free of contradiction and
-  rich enough for arithmetic, the statement cannot be proved by those
-  rules, and so it is true. Unlike "this sentence is false", it is not a
-  paradox: "cannot be proved" and "false" are different things, and the
-  gap between them is the whole point.
+- The puzzle. Within a given set of rules that can be checked step by step,
+  is free of contradiction and is rich enough for arithmetic, the statement
+  cannot be proved by those rules, and so it is true. Unlike "this sentence
+  is false", it is not a paradox: "cannot be proved" and "false" are
+  different things, and the gap between them is the whole point.
 
 ## Claims to verify
 

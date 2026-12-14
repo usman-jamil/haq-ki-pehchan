@@ -1,5 +1,10 @@
 # Review of the English draft
 
+**Applied (14 December 2026):** M3, M5, M6, M7, M9, M10. For M10 the
+author added: never be critical or dismissive of the West or of people
+who do not believe (now in `CLAUDE.md`, rule 3). Not yet decided: M1, M2,
+M4, M8, the S and C items, and the cut list.
+
 Reviewer: Claude (Fable 5.2), 14 December 2026.
 Read: `build/en/book.html`, the 54-page PDF (page images and the
 illustration files), `en/00` to `en/07` with their writers' notes,

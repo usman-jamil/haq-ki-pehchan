@@ -128,8 +128,8 @@ for.
 
 Our age has more means than any before it. Yet loneliness, injustice and
 restlessness have not gone away. Look at what these struggles are made
-of: trust, fairness, care, a sense of purpose. They are struggles in
-exactly the things no instrument measures.
+of: trust, fairness, care, a sense of purpose. We can count some of their
+effects. What no instrument reads is why they matter.
 
 Here is a possibility, offered as a possibility. If we train ourselves to
 count as real only what can be verified, we may come to neglect the very
@@ -137,11 +137,12 @@ things these struggles are made of.
 
 ## What this does not show
 
-This does not show that science caused these struggles. It does not show
-that they would vanish if people believed something. It does not show
-that whatever cannot be measured is true: people are sure of many things
-that are false. It suggests only this: measurement alone was never going
-to be enough, because what most needs mending lies beyond measurement.
+This does not show that science caused these struggles. Nor does it show
+that belief by itself mends them: our own society is full of faith, and
+it has loneliness and injustice too. It does not show that whatever
+cannot be measured is true: people are sure of many things that are
+false. It suggests only that measuring, however good, may not be enough
+by itself.
 
 ## A parallel, not a proof
 

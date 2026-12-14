@@ -13,22 +13,23 @@ easier than finding one?
 
 That question led to another discovery, one that surprised me more. In 1931
 a young logician named Kurt Gödel proved, with full mathematical rigour,
-that any system of mathematical rules, if it is free of contradiction and
-rich enough for ordinary arithmetic, contains true statements it cannot
-prove. Truth, it turns out, is larger than proof.
+that any system of mathematical rules that can be written down and
+checked step by step, if it is free of contradiction and rich enough for
+ordinary arithmetic, contains true statements it cannot prove. Truth, it
+turns out, is larger than proof.
 
 This matters far beyond mathematics. We live in an age of extraordinary
 progress. We can measure more, build more and own more than any generation
 before us. And yet the struggles within our societies have not gone away:
 loneliness, injustice, restlessness, the feeling that something is missing
-even when nothing is lacking. If measurable progress were enough, these
-should have been solved by now.
+even when nothing is lacking. Measurable progress alone has not solved
+them.
 
-This booklet considers one possible reason. Perhaps we are missing
-something very fundamental. We have come to trust only what can be
-verified, and to dismiss whatever cannot be. But if the most rigorous
-science we have has shown that truth reaches further than proof, then that
-habit of mind deserves to be examined.
+Why not? There are many possible reasons, and this booklet looks at only
+one. Perhaps we are missing something very fundamental. We have come to
+trust only what can be verified, and to dismiss whatever cannot be. But if
+the most rigorous science we have has shown that truth reaches further
+than proof, then that habit of mind deserves to be examined.
 
 As a Muslim, I could not help placing this beside what I already believe:
 that we are born able to recognise truth, that we are asked to believe in

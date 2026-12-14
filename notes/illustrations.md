@@ -62,7 +62,7 @@ at `draft`.
 | 2.3 | 2 | Illustration | Truck art tailboard carrying "This sentence is false"; puzzled boy on a motorbike behind | half width | sketch |
 | 2.4 | 2 | Figure | The two cases of "This statement cannot be proved" (`ch2-two-cases.svg`) | half page | draft |
 | 2.5 | 2 | Illustration | Patching a leaking rooftop water tank; a new drip starts below each patch | half width | sketch |
-| 2.6 | 2 | Figure | Three nested layers: found, checked (proved), true; "unknown" and "proven gap" (`ch2-three-layers.svg`) | half page | draft |
+| 2.6 | 2 | Figure | Three nested layers: found, checked (proved), true; "unknown" and "No one set of rules reaches all of it" (`ch2-three-layers.svg`; relabelled after review, Claude Design to update, see `notes/prompts/ch2-claude-design.md`) | half page | draft |
 | 3.1 | 3 | Illustration | Clock tower in an old bazaar: a watch repairer sets a wristwatch by the tower, while the caretaker up in the tower sets the great clock by the radio | full width | sketch |
 | 3.2 | 3 | Illustration | Old city at dusk from above: a handcart man lost at a fork, a girl on a rooftop seeing the lanes, a boy on a taller rooftop seeing what she cannot | half page | sketch |
 | 3.3 | 3 | Figure | The eight subsets of {Lahore, Quetta, Gwadar} as small bags, empty to full (`ch3-subsets.svg`) | half page | draft |

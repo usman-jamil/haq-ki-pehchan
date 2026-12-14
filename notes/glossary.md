@@ -41,7 +41,7 @@ confirm.
 | fitra | فطرت | |
 | revelation | وحی | |
 | iman bil-ghayb | ایمان بالغیب | |
-| Iblis | ابلیس | |
+| Iblis | ابلیس | No longer used in the English (ch6 passage cut) |
 | Creator | خالق | |
 | mushaira | مشاعرہ | Illustration 6.4 only |
 | common ground | مشترک بنیاد (?) | Figure 7.2 |
