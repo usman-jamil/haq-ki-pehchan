@@ -21,16 +21,18 @@ def fig_svg(w, h, body):
 
 # ---- 6.2 the path so far ---------------------------------------------------------
 def path_so_far():
-    W, H = 1020, 300
+    W, H = 1180, 300            # round 3: seven stones, after the review
     o = []
-    steps = [(95, '1', ['Finding may be', 'harder than checking'], 'Unproven', 'outline'),
-             (255, '2', ['Truth is larger', 'than proof'], 'Proven', 'solid'),
-             (415, '3', ['No system vouches', 'for itself'], 'Proven', 'solid'),
-             (575, '4', ['No machine', 'escapes this'], 'Proven', 'solid'),
-             (735, '5', ['What matters most', 'is not measured'], 'A parallel', 'dashed'),
-             (935, '6', ['Some truth is beyond', 'comprehension'], 'A step of faith', 'dotted')]
+    steps = [(90, '1', ['Finding may be', 'harder than checking'], 'Unproven', 'outline'),
+             (250, '2', ['Truth is larger', 'than proof'], 'Proven', 'solid'),
+             (410, '3', ['No system vouches', 'for itself'], 'Proven', 'solid'),
+             (570, '4', ['No machine', 'escapes this'], 'Proven', 'solid'),
+             (730, '5', ['What matters most', 'is not measured'], 'A parallel', 'dashed'),
+             (890, '6', ['Some truth is beyond', 'comprehension'], 'Widely agreed', 'dashdot'),
+             (1090, '7', ['This could point', 'to a Creator'], 'A step of faith', 'dotted')]
+    GAP = 990
     for cx, n, lines, pill, kind in steps:
-        last = n == '6'
+        last = n == '7'
         # a flat stone seen slightly from above: its side, then its top
         dash = ' stroke-dasharray="7 5"' if last else ''
         if not last:
@@ -45,12 +47,14 @@ def path_so_far():
             o.append(rect(x0, 210, 150, 28, INK, stroke='none', sw=0, rx=14))
             o.append(text(cx, 229, pill, 14, PAPER, bold=True))
         else:
-            extra = {'outline': '', 'dashed': 'stroke-dasharray="7 5"', 'dotted': 'stroke-dasharray="1 5"'}[kind]
+            extra = {'outline': '', 'dashed': 'stroke-dasharray="7 5"', 'dashdot': 'stroke-dasharray="11 4 2 4"',
+                     'dotted': 'stroke-dasharray="1 5"'}[kind]
             o.append(rect(x0, 210, 150, 28, PAPER, sw=2.2, rx=14, extra=extra))
             o.append(text(cx, 229, pill, 14, bold=True))
-    o.append(line(835, 50, 835, 244, sw=1.6, extra='stroke-dasharray="4 6"'))
-    o.append(text(835, 36, 'a gap', 14, NOTE))
-    o.append(text(510, 282, 'Steps 2 to 4 are mathematics. Step 5 leaves it. Step 6 is not a result.', 14, NOTE))
+    o.append(line(GAP, 50, GAP, 244, sw=1.6, extra='stroke-dasharray="4 6"'))
+    o.append(text(GAP, 36, 'a gap', 14, NOTE))
+    o.append(text(W / 2, 282, 'Steps 2 to 4 are mathematics. Step 5 leaves it. Step 6 is widely agreed. '
+                              'Step 7 is not a result.', 14, NOTE))
     return fig_svg(W, H, ''.join(o))
 
 
@@ -92,9 +96,9 @@ def step():
     dx, dy = TX + TRX * math.cos(t), TY - TRY * math.sin(t)
     o.append(line(752, 128, dx, dy, sw=1.6))
     o.append(circle(dx, dy, 4.5, INK, stroke='none', sw=0))
-    o.append(text(758, 92, 'Beyond comprehension?', 15, anchor='start', bold=True))
-    o.append(text(758, 114, 'A step of faith,', 15, anchor='start'))
-    o.append(text(758, 134, 'not a theorem', 15, anchor='start'))
+    o.append(text(758, 92, 'Beyond comprehension:', 15, anchor='start', bold=True))   # round 3, after the review
+    o.append(text(758, 114, 'not a theorem,', 15, anchor='start'))
+    o.append(text(758, 134, 'but hard to deny', 15, anchor='start'))
     return fig_svg(W, H, ''.join(o))
 
 

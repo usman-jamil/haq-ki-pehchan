@@ -459,3 +459,11 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 | Point | Verdict | Open |
 | --- | --- | --- |
 | Cover | Accept. K2's foot now sits behind uneven moraine humps, so the mountain stands on the ground instead of floating; the glacier comes out narrow between the humps and widens towards the viewer, and reads as ice; no paper shows in the corner; the explorer is larger and reads clearly, poles and pack and all. Lowering K2 gives the subtitle room and puts the summit nearer the middle of the page, which steadies the whole cover | Minor: a thin pale horizontal line sits just left of the explorer's head and reads like a stick held out; remove it if it is not meant. Check the explorer and the Urdu note on a printed proof |
+
+### After the review: figures 2.6, 6.2 and 6.3
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 2.6 | The ink pill that read "proven gap" now reads, on two lines, "No one set of rules" / "reaches all of it", as in `en/figures/ch2-three-layers.svg`. It is wider (156 x 46) and sits higher in the cream corner, its lower-left corner 15 px clear of the True ellipse; the leader still runs to the dot on the border between Checked and True. Everything else is unchanged. The figure now has an SVG, `en/illustrations/ch2/2.6-three-layers.svg`, drawn by `tools/ch2_illustrations/three_layers.py` from the Chapter 2 canvas artboard (also updated); it loads Noto Sans from Google Fonts, as the canvas did | None |
+| 6.2 | Seven stones, as in `en/figures/ch6-path.svg`: 1 "Unproven" (ink outline); 2 to 4 "Proven" (solid ink); 5 "A parallel" (dashed); 6 "Some truth is beyond comprehension", "Widely agreed" (dash-dot), on an ordinary ink-tint stone before the gap; 7 "This could point to a Creator", "A step of faith" (dotted), on the cream stone with a dashed outline after the gap. Ink only; the five kinds of standing differ by outline. Stone 7 is plain, no glow. The figure is wider (1180) to hold seven stones at the same size; new caption | None |
+| 6.3 | Only the label on the right: "Beyond comprehension:" (bold), "not a theorem,", "but hard to deny". Same leader and dot on the dashed edge of True | None |
