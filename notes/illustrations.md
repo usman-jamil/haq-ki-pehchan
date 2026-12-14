@@ -412,3 +412,19 @@ proportion (800 x 1132).
 | ID | Result | Open |
 | --- | --- | --- |
 | Cover | The mosque is redrawn from a second photograph and made smaller, so its proportions stay true: a long low façade of five arches a side, the taller central iwan, three pale pinkish marble domes, slim turrets with chhatris, and a minaret at each end. Rainwater on the courtyard mirrors it, as in the photograph. The night sky, title and subtitle are unchanged. The note at the foot is shortened to two sentences and names only AI: اس کتابچے کے الفاظ AI نے لکھے ہیں۔ ان الفاظ کے پیچھے فکر محمد عثمان جمیل بھٹی کی ہے۔ | The proofreaders check the Urdu note. `en/front-matter.md` still names Claude and Anthropic inside the booklet; only the cover is shortened |
+
+### Review of the front cover, round 4
+
+| Point | Verdict | Open |
+| --- | --- | --- |
+| Craft | Strong. The title is large, clear and well set in Nastaliq; the subtitle on one line reads at once; the palette (ink sky, terracotta, saffron rules, cream type) matches the booklet. The mosque's proportions are true, and the reflection gives the lower half a calm weight | None |
+| Subtitle | Right to shorten. Only chapter 4 is about AI, and the shorter line promises what the whole booklet delivers | None |
+| Note on authorship | Clear and honest, and it agrees with `en/front-matter.md` (the cover says AI, the inside page names Claude) | Proofreaders to check the Urdu |
+| The mosque | The one real question. The booklet is written for sceptical young readers and promises an invitation with no verdict; chapter 6 marks faith as a step the reader may or may not take. A mosque on the front tells the reader the destination before they open the book, and the readers most likely to put it down are the sceptics it is written for. It also sits against the illustration rule "no religious symbols", which the cover was never asked to keep but which every inside picture keeps. Round 1 (a figure with a lantern under a sky far larger than its light) carried the booklet's own idea: a small search under a truth larger than it can reach. Recommend the author decide this deliberately: keep the mosque if the cover is meant to reach readers who already believe; otherwise return to a sky-led cover with no building, or an everyday Pakistani scene under the night sky | Author's decision |
+| Minor | The terracotta horizon line is the strongest line on the page and cuts the picture in two; a thinner or softer line would let the reflection join the building. The large empty band between subtitle and domes is fine on a print cover, where it gives the title room | For a later pass |
+
+### Front cover, round 5
+
+| ID | Result | Open |
+| --- | --- | --- |
+| Cover | The mosque is replaced, so the cover suggests no direction to a sceptical reader. K2 as seen from Concordia, at first light, made as a fine mosaic of small triangles whose colours follow the light and the rock, so the mountain reads as real and the mosaic stays in the background. The south face is a near-symmetrical pyramid: the long west ridge on the left, the Abruzzi spur and its shoulder on the right, rocky ribs and snow gullies between them, alpenglow on the summit pyramid and blue shadow below. Dark ridges frame it on either side, low moraine humps hide its foot, and the Godwin-Austen glacier with dark medial moraines runs towards the viewer. A lone explorer, about 30 px tall, stands on a rise of the foreground moraine with trekking poles and a pack, seen from behind, looking up. Title, subtitle and the two-line note are unchanged. Drawn by `tools/cover/cover.py`, which computes each layer's colours and cuts it into tesserae | The SVG is large (about 2.6 MB, some 30,000 tesserae); for print, export a high-resolution raster or PDF from it. The K2 silhouette follows photographs from Concordia but is drawn, not traced; check it against a reference photo before print |
