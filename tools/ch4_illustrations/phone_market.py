@@ -1,5 +1,8 @@
 """4.1 Opening: still working, or stuck?
 
+Round 2: phone at real size with its screen in an inset bubble; natural
+arms; the customer at the counter's end, facing the repairer.
+
 A mobile-phone market passage, late afternoon. The repairer holds a phone up
 at eye level; the customer leans in. The screen shows only a loading circle
 (ink dots, one darker). No lantern, tick or sun; signboards blank.
@@ -101,68 +104,79 @@ o.append(small_person(716, 494, .8, None, PAPER, cover=tint(TERRA, .35), look=(-
 o.append(small_person(752, 500, .82, tint(SAFF, .35), PAPER, hair='jinnah', look=(-1, 0)))
 
 # ---- the repairer, behind the counter --------------------------------------------
-rx, ry = 410, 268                 # head centre
-o.append(kameez(rx, 322, 150, 172, 640, tint(SAFF, .28)))
-o.append(poly([(rx - 72, 330), (rx - 26, 326), (rx - 20, 640), (rx - 84, 640)], INK75))     # waistcoat
-o.append(poly([(rx + 72, 330), (rx + 26, 326), (rx + 20, 640), (rx + 84, 640)], INK75))
-o.append(circle(rx + 40, 372, 3.5, PAPER, sw=1))
-o.append(circle(rx + 42, 404, 3.5, PAPER, sw=1))
-o.append(head(rx, ry, 42, SKIN2, hair='grey', expr='flat', look=(1, 0)))
+# Round 2: natural proportions (arms reach mid-thigh at most), the phone at
+# its real size in one hand, its screen enlarged in an inset bubble.
+COAT = tint(SAFF, .28)
+rx, ry = 370, 262                 # head centre
+o.append(kameez(rx, 312, 140, 160, 640, COAT))
+o.append(poly([(rx - 68, 320), (rx - 24, 316), (rx - 18, 640), (rx - 80, 640)], INK75))     # waistcoat
+o.append(poly([(rx + 68, 320), (rx + 24, 316), (rx + 18, 640), (rx + 80, 640)], INK75))
+o.append(circle(rx + 38, 362, 3.5, PAPER, sw=1))
+o.append(circle(rx + 40, 394, 3.5, PAPER, sw=1))
+o.append(head(rx, ry, 40, SKIN2, hair='grey', expr='flat', look=(1, 0)))
 # raised, curious eyebrows and a grey moustache
-o.append(path(f'M{rx - 16},{ry - 15} q9,-9 18,0 M{rx + 14},{ry - 15} q9,-9 18,0', sw=2.6))
-o.append(path(f'M{rx - 8},{ry + 14} q14,-6 28,0 q-14,6 -28,0 Z', fill=INK20, sw=2))
+o.append(path(f'M{rx - 12},{ry - 19} q7,-6 14,-1 M{rx + 16},{ry - 20} q7,-6 14,-1', sw=2.4))
+o.append(path(f'M{rx - 8},{ry + 13} q14,-6 28,0 q-14,6 -28,0 Z', fill=INK20, sw=2))
 # jeweller's loupe pushed up on the forehead, on a band
-o.append(path(f'M{rx - 41},{ry - 24} Q{rx},{ry - 40} {rx + 41},{ry - 24}', stroke=INK, sw=3))
-o.append(poly([(rx - 4, ry - 30), (rx + 18, ry - 32), (rx + 19, ry - 46), (rx - 5, ry - 44)], INK75, sw=2.2))
-o.append(f'<ellipse cx="{rx + 7}" cy="{ry - 45}" rx="13" ry="4" fill="{tint(INK, .3)}" stroke="{INK}" stroke-width="2"/>')
+o.append(path(f'M{rx - 39},{ry - 23} Q{rx},{ry - 38} {rx + 39},{ry - 23}', stroke=INK, sw=3))
+o.append(poly([(rx - 4, ry - 29), (rx + 17, ry - 31), (rx + 18, ry - 44), (rx - 5, ry - 42)], INK75, sw=2.2))
+o.append(f'<ellipse cx="{rx + 7}" cy="{ry - 43}" rx="12" ry="4" fill="{tint(INK, .3)}" stroke="{INK}" stroke-width="2"/>')
 
 # ---- the counter: glass top, a few tiny tools and an opened phone back ---------------------
-o.append(poly([(70, 528), (800, 528), (780, 566), (92, 566)], GLASS, sw=2.6))
-o.append(rect(92, 566, 688, 234, WOOD, sw=2.6))
-o.append(line(92, 600, 780, 600, stroke=WOOD_D, sw=2))
-for x in (300, 540):
+CX1 = 690
+o.append(poly([(70, 528), (CX1, 528), (CX1 - 18, 566), (92, 566)], GLASS, sw=2.6))
+o.append(rect(92, 566, CX1 - 110, 234, WOOD, sw=2.6))
+o.append(line(92, 600, CX1 - 18, 600, stroke=WOOD_D, sw=2))
+for x in (290, 480):
     o.append(line(x, 600, x, 800, stroke=WOOD_D, sw=2))
 # phones on display under the glass
-for i, x in enumerate(range(130, 760, 74)):
+for i, x in enumerate(range(130, CX1 - 40, 74)):
     o.append(poly([(x, 536), (x + 30, 536), (x + 28, 552), (x - 2, 552)], [tint(INK, .3), PAPER, tint(TERRA, .3)][i % 3], sw=1.2))
 # tools on the glass: two tiny screwdrivers, a tweezer, the opened phone back
 for (x, y, a, col) in [(160, 546, -8, tint(TERRA, .5)), (204, 552, 6, tint(GREEN, .4))]:
     o.append(f'<g transform="rotate({a} {x} {y})">' + rect(x - 18, y - 3, 18, 6, col, sw=1.2, rx=2)
              + line(x, y, x + 26, y, sw=1.6) + '</g>')
-o.append(path('M250,548 l40,-6 M250,550 l40,-2', sw=1.4))
-o.append(f'<g transform="rotate(-6 680 546)">' + rect(640, 536, 80, 20, tint(INK, .2), sw=2, rx=6)
-         + circle(708, 541, 4, PAPER, sw=1.2) + '</g>')
+o.append(path('M440,548 l40,-6 M440,550 l40,-2', sw=1.4))
+o.append(f'<g transform="rotate(-6 570 546)">' + rect(536, 538, 36, 18, tint(INK, .2), sw=2, rx=5)
+         + circle(564, 542, 3, PAPER, sw=1.2) + '</g>')
 
-# ---- the phone, held up at eye level; screen shows only a loading circle ------------------
-PX, PY, PW, PH = 556, 196, 108, 196
-o.append(f'<g transform="rotate(-4 {PX + PW / 2} {PY + PH / 2})">')
-o.append(rect(PX, PY, PW, PH, INK, sw=2.5, rx=16))
-o.append(rect(PX + 8, PY + 14, PW - 16, PH - 28, PAPER, stroke='none', sw=0, rx=6))
-cx, cy, rr = PX + PW / 2, PY + PH / 2, 24
+# his left arm: elbow bent, hand resting on the glass by the screwdrivers
+o.append(limb([(rx - 58, 330), (rx - 84, 430), (rx - 60, 520)], COAT, 22))
+o.append(hand(rx - 58, 524, 12, SKIN2))
+# his right arm: elbow down, forearm up, the phone held at eye level
+EX, EY = rx + 92, 420
+HX, HY = rx + 128, 296
+o.append(limb([(rx + 58, 330), (EX, EY), (HX, HY)], COAT, 22))
+PX, PY, PW, PH = HX - 16, HY - 62, 32, 60        # the phone, real size
+o.append(f'<g transform="rotate(-6 {PX + PW / 2} {PY + PH / 2})">')
+o.append(rect(PX, PY, PW, PH, INK, sw=2, rx=6))
+o.append(rect(PX + 3, PY + 5, PW - 6, PH - 10, PAPER, stroke='none', sw=0, rx=2))
+o.append('</g>')
+o.append(hand(HX, HY, 12, SKIN2))
+
+# ---- the inset bubble: the screen, enlarged -------------------------------------------------
+BX, BY, BR = 600, 168, 76
+o.append(line(PX + PW - 2, PY + 6, BX - BR * .78, BY + BR * .62, sw=1.6))
+o.append(circle(BX, BY, BR, PAPER, sw=2.6))
+o.append(rect(BX - 34, BY - 58, 68, 116, 'none', stroke=INK, sw=2.4, rx=10))
 for i in range(8):
-    a = math.radians(-90 + i * 45)
+    t = math.radians(-90 + i * 45)
     shade = INK if i == 0 else tint(INK, .62 - i * .06)
-    o.append(circle(cx + rr * math.cos(a), cy + rr * math.sin(a), 5.2 if i == 0 else 4.4, shade, stroke='none', sw=0))
-o.append('</g>')
-# his near hand holds the phone from below, the other rests on the glass with a screwdriver
-o.append(limbq(f'M{rx + 66},338 Q{rx + 120},420 {PX + 30},{PY + PH - 6}', tint(SAFF, .28), 22))
-o.append(hand(PX + 34, PY + PH - 8, 13, SKIN2))
-o.append(limbq(f'M{rx - 66},340 Q{rx - 96},470 {rx - 40},532', tint(SAFF, .28), 22))
-o.append(hand(rx - 36, 534, 12, SKIN2))
-o.append(line(rx - 26, 532, rx + 10, 520, sw=2.2))
+    o.append(circle(BX + 22 * math.cos(t), BY + 22 * math.sin(t), 5 if i == 0 else 4.2, shade, stroke='none', sw=0))
 
-# ---- the customer, about twenty, leaning in at the end of the counter --------------------
-qx = 880
-o.append(f'<g transform="rotate(-9 {qx} 790)">')
-o.append(shalwar(qx, 640, 792, 70, PAPER))
-o.append(kameez(qx, 352, 116, 132, 660, tint(GREEN, .22)))
-o.append(limbq(f'M{qx - 52},372 Q{qx - 92},460 {qx - 104},540', tint(GREEN, .22), 20))
-o.append(hand(qx - 104, 546, 11))
-o.append(limbq(f'M{qx + 52},372 Q{qx + 66},470 {qx + 52},560', tint(GREEN, .22), 20))
-o.append(hand(qx + 50, 566, 11))
-o.append(head(qx, 300, 38, SKIN, hair='short', expr='o', look=(-1, 0)))
-o.append(path(f'M{qx - 30},{286} q7,-6 14,-1 M{qx - 4},{285} q7,-6 14,-1', sw=2.4))
+# ---- the customer, about twenty, at the counter's end, facing the repairer -----------------
+qx, qy = 800, 262
+GRN = tint(GREEN, .22)
+o.append(f'<g transform="rotate(-5 {qx} 790)">')
+o.append(shalwar(qx, 600, 792, 64, PAPER))
+o.append(kameez(qx, 312, 130, 150, 620, GRN))
+o.append(limb([(qx + 56, 330), (qx + 72, 430), (qx + 62, 516)], GRN, 20))   # far arm, relaxed
+o.append(hand(qx + 62, 520, 11))
+o.append(head(qx, qy, 40, SKIN, hair='short', expr='o', look=(-1, 0)))
+o.append(path(f'M{qx - 32},{qy - 14} q8,-8 16,-1 M{qx - 4},{qy - 15} q8,-8 16,-1', sw=2.4))
+o.append(limb([(qx - 56, 330), (qx - 84, 428), (qx - 112, 506)], GRN, 20))  # near arm onto the counter
 o.append('</g>')
+o.append(hand(CX1 - 26, 528, 11))
 
 open(OUT + '/4.1-phone-market.svg', 'w').write(svg(W, H, ''.join(o)))
 print('ok')

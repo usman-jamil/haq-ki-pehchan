@@ -5,6 +5,8 @@ clay saucer, not a lantern) lighting a small circle; a boy lifting a lantern
 (the 1.6 icon, larger) on a bamboo pole, lighting a much wider circle. The
 scene is drawn twice, once dark and once lit, and the lit copy is clipped to
 the two pools of light so their rims are crisp. The lantern is the only icon.
+Round 2: pole on the boy's far side in both hands, clear of his face; the
+woman's shawl terracotta; a soft glow round the lantern instead of a disc.
 """
 import math
 from lib import *
@@ -91,14 +93,14 @@ o.append(f'<g clip-path="url(#wall)"><ellipse cx="{WALLPOOL[0]}" cy="{WALLPOOL[1
          f'fill="none" stroke="{RIM}" stroke-width="3"/></g>')
 
 # ---- the woman on a low stool, the diya at her feet --------------------------------
-SHAWL = tint(GREEN, .35)
+SHAWL = tint(TERRA, .4)
 wx, wy = 150, 790
 o.append(rect(124, 884, 56, 12, tint(TERRA, .45), sw=2.2))
 o.append(line(130, 896, 128, 920, sw=3))
 o.append(line(174, 896, 176, 920, sw=3))
 o.append(limbq(f'M{wx - 6},880 Q{wx + 40},872 {wx + 52},890 L{wx + 50},922', PAPER, 18))
 o.append(f'<ellipse cx="{wx + 54}" cy="926" rx="12" ry="5" fill="{INK}" stroke="{INK}" stroke-width="2"/>')
-o.append(kameez(wx, 812, 62, 74, 888, tint(TERRA, .3), sw=2.6))
+o.append(kameez(wx, 812, 62, 74, 888, PAPER, sw=2.6))
 # the shawl over head and shoulders, face open
 o.append(path(f'M{wx - 36},{820} Q{wx - 44},{860} {wx - 34},{892} L{wx + 34},{892} Q{wx + 44},{860} {wx + 36},{820} '
               f'Q{wx},{804} {wx - 36},{820} Z', fill=SHAWL, sw=2.6))
@@ -116,21 +118,23 @@ o.append(path(f'M{dx + 7},{dy - 8} q5,-8 0,-16 q-5,8 0,16 Z', fill=SAFF, sw=1.4)
 bx = 470
 o.append(shalwar(bx, 818, 932, 52, PAPER))
 o.append(kameez(bx, 718, 70, 80, 830, tint(SAFF, .3), sw=2.6))
-LX, LY = 560, 452                        # lantern centre
-P0, P1 = (476, 800), (LX, LY - 52)       # pole, bottom to top
+LX, LY = 596, 452                        # lantern centre
+P0, P1 = (530, 800), (LX, LY - 52)       # pole, bottom to top
 o.append(line(*P0, *P1, stroke=INK, sw=8))
 o.append(line(*P0, *P1, stroke=tint(SAFF, .5), sw=4))
 o.append(path(f'M{P1[0]},{P1[1]} q8,-4 6,8 L{LX},{LY - 40}', stroke=INK, sw=2.4))
 pt = lambda t: (P0[0] + (P1[0] - P0[0]) * t, P0[1] + (P1[1] - P0[1]) * t)
-h1, h2 = pt(.27), pt(.45)
+h1, h2 = pt(.2), pt(.4)
 o.append(limbq(f'M{bx + 22},730 Q{bx + 40},{(730 + h1[1]) / 2} {h1[0]:.1f},{h1[1]:.1f}', tint(SAFF, .3), 14))
-o.append(limbq(f'M{bx - 24},730 Q{bx - 10},{(730 + h2[1]) / 2 + 20} {h2[0]:.1f},{h2[1]:.1f}', tint(SAFF, .3), 14))
+o.append(limbq(f'M{bx + 26},726 Q{bx + 46},{(726 + h2[1]) / 2 + 10} {h2[0]:.1f},{h2[1]:.1f}', tint(SAFF, .3), 14))
 o.append(hand(*h1, 7.5))
 o.append(hand(*h2, 7.5))
 o.append(head(bx, 692, 24, SKIN2, hair='short', expr='smile', look=(1, -.6)))
 # the lantern, as the 1.6 icon, larger, with its glow
-o.append(circle(LX, LY, 58, tint(SAFF, .3), stroke='none', sw=0))
-o.append(circle(LX, LY, 36, tint(SAFF, .5), stroke='none', sw=0))
+o.append(f'<defs><radialGradient id="glow"><stop offset="0" stop-color="{tint(SAFF, .6)}" stop-opacity="1"/>'
+         f'<stop offset=".45" stop-color="{tint(SAFF, .45)}" stop-opacity=".55"/>'
+         f'<stop offset="1" stop-color="{tint(SAFF, .42)}" stop-opacity="0"/></radialGradient></defs>')
+o.append(f'<ellipse cx="{LX}" cy="{LY + 30}" rx="120" ry="150" fill="url(#glow)"/>')
 o.append(lantern_icon(LX, LY, 2.7))
 
 open(OUT + '/4.4-circle-and-edge.svg', 'w').write(svg(W, H, ''.join(o)))

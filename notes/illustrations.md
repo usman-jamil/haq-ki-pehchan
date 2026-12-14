@@ -207,3 +207,14 @@ unchanged, and their wording is kept word for word.
 | 4.3 | Keep. The list visibly ends; road and barrier calm | None |
 | 4.4 | Keep the idea; fix three things | (1) The lantern pole runs across the boy's face: move the pole to his far side so his face is clear. (2) The woman's shawl is green, the checking colour, set against the boy's lantern (finding); that could read as "checking is the small light". Use a terracotta or cream shawl. (3) The lantern sits in a large round disc, like a badge on a stick: keep the glow but soften it into the light, not a hard disc. The two pools and their rims work well |
 | 4.5 | Keep. Matches 3.6; only "Found" has grown; the proven gap and "No machine closes this gap" are clear | None |
+
+### Round 2 result (4.1, 4.4)
+
+Built from the round 2 prompts in `notes/prompts/ch4-claude-design.md` by
+changing `phone_market.py` and `courtyard.py`; SVG, PNG (2x) and the two
+canvas artboards updated. No change to 4.2, 4.3 or 4.5.
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 4.1 | Phone now real size in the repairer's raised hand, its screen shown enlarged in a round inset bubble joined by a thin ink line; inside, only the ring of ink dots. Both men at the same size and natural proportions: the repairer's other hand rests on the glass, the customer stands at the counter's end facing him, near hand on the counter, far arm relaxed. Counter shortened to make room | The customer stands at the end of the counter rather than behind it, so both faces stay visible. The repairer's eyebrows are hidden under the loupe band; his face reads calm rather than curious |
+| 4.4 | Pole moved to the boy's right, held in both hands, clear of his face. The woman's shawl is terracotta over a cream kameez. The disc behind the lantern is replaced by a soft saffron glow that fades out over the wall | The boy's upper arm on the pole is long; minor |
