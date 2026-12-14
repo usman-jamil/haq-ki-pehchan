@@ -23,21 +23,11 @@ show" sets out the limits.
 Picks up from chapter 4 ("What happens to truth there?") and hands over to
 chapter 6 (does "believe only what can be verified" pass its own test?).
 
-Illustration briefs are marked "Illustration 5.x" or "Figure 5.x". They
-are instructions for the illustrator, not text for the reader. Full list
-and status: notes/illustrations.md. Diagrams are drawn in en/figures/ by
-tools/ch5_figures.py.
+Illustrations were taken out of the chapters on 14 December 2026, at
+the author's request, until the text is complete; the files stay in
+en/illustrations/ and en/figures/ (see notes/illustrations.md). The
+booklet's seven summary diagrams are in the introduction.
 -->
-
-> **Illustration 5.1 (opening, full width).** A hospital ward in Pakistan
-> at night, calm and clean: a row of beds, a ceiling fan, a nurse in a
-> white uniform and dupatta writing on a chart at the far end. In the
-> foreground, an old man in a hospital gown lies propped up in bed. Beside
-> him, a bedside monitor shows a pulse line and a few readings drawn as
-> simple marks (no numbers). On the other side, a young woman in shalwar
-> kameez and dupatta sits on a stool, holding his hand in both of hers.
-> The monitor and the hands are equally clear: one is measured, one is
-> not. Both are cared for; neither is mocked.
 
 ## The monitor and the hand
 
@@ -55,15 +45,6 @@ Some things almost everyone treats as real, though no instrument measures
 them and no experiment proves them. That cruelty is wrong. That every
 person has worth, rich or poor. That a promise should be kept. That a
 life can have meaning, or can be wasted.
-
-> **Figure 5.2 (diagram, half page).** Two columns:
-> `en/figures/ch5-measured.svg`. Left, "Measured": a thermometer, a pulse
-> line, a weighing scale and a ruler, each with a reading (the distance
-> is the straight-line Lahore to Karachi figure from chapter 1). Right,
-> "Not measured, yet lived by": four short lines, "Cruelty is wrong",
-> "Every person has worth", "A promise should be kept", "A life can have
-> meaning", each with an empty space where an instrument would go. Ink
-> only: neither column is about finding, checking or truth.
 
 We act on these every day. A court of law takes some of them for granted.
 Every friendship rests on them. We do not wait for a measurement before
@@ -101,14 +82,6 @@ how far, how fast, how much. It cannot say where we ought to go, or why.
 That is not a failure of science. It is simply not what measurement is
 for.
 
-> **Illustration 5.4 (half page).** A busy road junction on the edge of a
-> Pakistani city at evening: a wide new road, streetlights coming on,
-> traffic moving fast. A young man in shalwar kameez sits on a new
-> motorbike at the junction, helmet on his knee, a phone with a map in
-> his hand: every means to travel fast and far. He looks up at a tall
-> signpost whose arms point in every direction and are all blank. His
-> face is thoughtful, not lost. No words on the signs.
-
 Our age has more means than any before it. Yet loneliness, injustice and
 restlessness have not gone away. Look at what these struggles are made
 of: trust, fairness, care, a sense of purpose. We can count some of their
@@ -128,14 +101,6 @@ false. It suggests only that measuring, however good, may not be enough
 by itself.
 
 ## A parallel, not a proof
-
-> **Figure 5.5 (diagram, half page).** Two small pictures side by side:
-> `en/figures/ch5-parallel.svg`. Left, "In mathematics": the green
-> "Checked (proved)" region inside the saffron "True" region, as in
-> figure 2.6, marked "Proven (Gödel)". Right, "In life": a region "Measured"
-> inside a larger region "What we live by", both in ink tints, marked "A
-> parallel". Between them, a dashed line and the words "Similar shape, not
-> a proof".
 
 Until now we stayed inside mathematics, where a statement can be written
 down exactly. Gödel's theorem is about systems of rules for arithmetic. By

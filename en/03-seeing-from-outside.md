@@ -22,21 +22,11 @@ Picks up exactly where chapter 2 ends ("Can the rules prove it about
 themselves?") and hands over to chapter 4 (can a machine get past these
 limits?).
 
-Illustration briefs are marked "Illustration 3.x" or "Figure 3.x". They
-are instructions for the illustrator, not text for the reader. Full list
-and status: notes/illustrations.md. Diagrams are drawn in en/figures/ by
-tools/ch3_figures.py.
+Illustrations were taken out of the chapters on 14 December 2026, at
+the author's request, until the text is complete; the files stay in
+en/illustrations/ and en/figures/ (see notes/illustrations.md). The
+booklet's seven summary diagrams are in the introduction.
 -->
-
-> **Illustration 3.1 (opening, full width).** An old city bazaar at
-> midday, with a tall clock tower at the end of the street. At the foot of
-> the tower, a watch repairer in a kurta and cap sits at a small wooden
-> stall, holding up a customer's wristwatch and setting it by the tower
-> clock. The customer, a young woman in a chador, waits beside the stall.
-> High up, a small door in the tower stands open, and the tower's
-> caretaker leans out with a transistor radio held to his ear, setting the
-> great clock by the time announced on the radio. Each clock is set by
-> something outside it.
 
 ## Who vouches for the rules?
 
@@ -95,12 +85,6 @@ claims only this: from inside, no such system can fully certify itself.
 
 > **Puzzle.** A notice on a wall says: "Every notice on this wall is
 > true." Does it give you any reason to trust the wall? What would?
-
-> **Illustration 3.7 (half width).** A notice board in a college
-> corridor, paper notices pinned up in rows. One notice in the middle has
-> a bold border. A student in shalwar kameez, a bag over his shoulder,
-> stands reading it with his head tilted, unconvinced. No readable words
-> on any notice.
 
 ## What this does not say
 

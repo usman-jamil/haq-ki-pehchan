@@ -7,16 +7,12 @@ Role in the argument: the doorway (step A in OUTLINE.md). The reader feels
 the gap between checking and finding with their own hands. P vs NP is
 unproven and the text says so; nothing later rests on it.
 
-Illustration briefs are marked "Illustration 1.x". They are instructions
-for the illustrator, not text for the reader. Full list and status:
-notes/illustrations.md. Diagrams are drawn in en/figures/ by tools/.
+Illustrations were taken out of the chapters on 14 December 2026, at
+the author's request, until the text is complete; the files stay in
+en/illustrations/ and en/figures/ (see notes/illustrations.md). The
+booklet's seven summary diagrams are in the introduction. Figures 1.2
+and 1.3 stay: the puzzle needs the map and the distance chart.
 -->
-
-> **Illustration 1.1 (opening, full width).** A bus terminal in the early
-> morning. A salesman in a cream shalwar kameez and brown waistcoat, a
-> leather bag over his shoulder, stands in front of a large wall map of
-> Pakistan, tracing a route with his finger. Around him, travellers with
-> bags and bedding rolls, a chai stall, a coach being loaded.
 
 A salesman lives in Lahore. His company wants him to visit seven other
 cities: Islamabad, Peshawar, Quetta, Gwadar, Karachi, Sukkur and Multan. He
@@ -101,12 +97,6 @@ Whatever you find, you can check. Whatever checks out is true. But they
 are not the same thing, and the distances between them are what this
 booklet is about.
 
-> **Illustration 1.6 (small, a strip of three).** Three simple drawings in
-> a row, each in its layer colour (see `notes/design.md`): a hand holding a
-> terracotta lantern over a dark map ("find"), a hand ticking a sum in
-> green ("check"), and the same map lit by a saffron morning sun, a route
-> already lying on it ("true"). These three icons return in later chapters.
-
 ## The question has a name
 
 Is the gap between finding and checking a permanent fact, or have we
@@ -126,11 +116,6 @@ can point to someone who lives in Faisalabad. For P and NP, nobody has ever
 pointed to a "Faisalabad": a problem that can be checked quickly but,
 provably, cannot be solved quickly. Perhaps there is one. Perhaps there is
 not. That is the whole question: **is P equal to NP?**
-
-> **Illustration 1.8 (small).** Two circles, one inside the other, drawn
-> as a simple map: a small circle labelled Lahore (P) inside a large one
-> labelled Punjab (NP), with a dot for Faisalabad and a question mark over
-> it. Green for NP (checking), terracotta for P (finding).
 
 It has been open since 1971. In the year 2000 a mathematics institute named
 seven famous unsolved problems in mathematics and offered one

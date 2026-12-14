@@ -25,20 +25,11 @@ Rules for this chapter:
 Picks up from chapter 5 ("Does that rule pass its own test?") and hands
 over to chapter 7 (open questions, no verdict).
 
-Illustration briefs are marked "Illustration 6.x" or "Figure 6.x". They
-are instructions for the illustrator, not text for the reader. Full list
-and status: notes/illustrations.md. Diagrams are drawn in en/figures/ by
-tools/ch6_figures.py.
+Illustrations were taken out of the chapters on 14 December 2026, at
+the author's request, until the text is complete; the files stay in
+en/illustrations/ and en/figures/ (see notes/illustrations.md). The
+booklet's seven summary diagrams are in the introduction.
 -->
-
-> **Illustration 6.1 (opening, full width).** The Cholistan desert at
-> night, far from any town. Low dunes, a few camels resting, a small fire
-> of thorn branches. An old camel herder in a turban and chadar sits by
-> the fire; beside him, a girl of about fourteen in shalwar kameez and
-> dupatta lies back on the sand, looking up. Above them the sky is
-> enormous: the Milky Way, more stars than anyone could count, fading
-> into darkness at the edges. No moon, no sun. Calm, not lonely. No
-> religious or other symbols. No words.
 
 ## The path so far
 
@@ -46,16 +37,6 @@ We have come a long way from a route through eight cities, and the steps
 were not all of one kind. Some are proven, one is open, one is a parallel,
 and the last two are different again: you should know that before you
 take them.
-
-> **Figure 6.2 (diagram, half page).** The path as seven stepping stones:
-> `en/figures/ch6-path.svg`. Each stone carries one line and its standing:
-> 1, "Finding may be harder than checking" (unproven); 2, "Truth is larger
-> than proof" (proven); 3, "No system vouches for itself" (proven); 4, "No
-> machine escapes this" (proven); 5, "What matters most is not measured"
-> (a parallel); 6, "Some truth is beyond comprehension" (widely agreed,
-> not a theorem); 7, "This could point to a Creator" (a step of faith).
-> The standings are set apart clearly; the seventh stone stands a little
-> apart, across a gap.
 
 ## A rule that fails its own test
 
@@ -104,17 +85,6 @@ enlargement reaches? Mathematics is silent on that. But most of us would
 agree that our understanding is finite. If it is, it would be strange if
 no truth lay beyond it. This is not a theorem, but it is hard to deny,
 and many people who do not believe would agree with it.
-
-> **Figure 6.3 (diagram, half page).** Beyond proof and beyond
-> comprehension: `en/figures/ch6-step.svg`. A circle "What we can
-> understand" in ink. Inside it, the green "Proved" region, and outside
-> that but still inside the circle, a small star for Gödel's statement,
-> labelled "Beyond proof, yet understood". The saffron "True" region
-> overlaps the circle but is not the same as it: a thin crescent of the
-> circle lies outside "True" (we can understand false things too), and a
-> large part of "True" lies outside the circle. Inside the circle its edge
-> is solid; outside, dashed and fading, labelled "Beyond comprehension:
-> not a theorem, but hard to deny".
 
 ## Where the step of faith lies
 

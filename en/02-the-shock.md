@@ -8,19 +8,11 @@ chapter 1, this is proven: truth is larger than proof. Wording rule: "beyond
 proof" only. Never "beyond comprehension". The chapter returns to the three
 layers from chapter 1 and keeps them distinct.
 
-Illustration briefs are marked "Illustration 2.x". They are instructions
-for the illustrator, not text for the reader. Full list and status:
-notes/illustrations.md. Diagrams are drawn in en/figures/ by tools/.
+Illustrations were taken out of the chapters on 14 December 2026, at
+the author's request, until the text is complete; the files stay in
+en/illustrations/ and en/figures/ (see notes/illustrations.md). The
+booklet's seven summary diagrams are in the introduction.
 -->
-
-> **Illustration 2.1 (opening, full width).** A college classroom in
-> Pakistan in the afternoon, ceiling fans turning, light coming through
-> tall windows. A teacher in a grey shalwar kameez and waistcoat has just
-> written one short line on the blackboard and stepped back. Students in
-> the front rows (boys and girls, some in dupatta, one in a cap) lean
-> forward; one has stopped writing mid-word; one is smiling as if she
-> has seen a trick. The words on the board are left blank for the Urdu
-> line set in layout.
 
 ## A dream of certainty
 
@@ -55,13 +47,6 @@ If it is true, then what it says holds, so it is false. If it is false,
 then what it says does not hold, so it is true. It goes round and round
 and never settles. It is a riddle, not mathematics.
 
-> **Illustration 2.3 (half width).** The back of a brightly painted
-> Pakistani truck on a highway, its tailboard decorated with flowers and
-> peacocks like real truck art. Where the usual line of poetry would be,
-> there is a single painted line (left blank for the Urdu "This sentence is
-> false"). A boy on a motorbike behind the truck reads it with his head
-> tilted, puzzled.
-
 Gödel changed one word. Instead of *false*, he used *cannot be proved*.
 
 ## The puzzle
@@ -91,11 +76,6 @@ The statement is **true**, and the rules **cannot prove it**.
 There is no going round in circles this time. The riddle had no answer.
 Gödel's statement has a clear one: true, and beyond proof.
 
-> **Figure 2.4 (diagram, half page).** The two cases as a simple flow:
-> `en/figures/ch2-two-cases.svg`. "Can it be proved?" splits into "Yes:
-> the rules prove something false (impossible)" and "No: then what it says
-> is true". The second branch ends in the saffron sun.
-
 The theorem in its full form, as sharpened by Barkley Rosser in 1936,
 asks even less of the rules: it is enough that they never contradict
 themselves. In plain terms, any set of rules that can be
@@ -115,11 +95,6 @@ there is always a true statement left over.
 
 Each such statement can be proved from a larger set of rules. What Gödel
 showed is that no one set of rules proves them all.
-
-> **Illustration 2.5 (half width).** A rooftop water tank with a small leak.
-> A man in a vest and shalwar, sleeves rolled up, has wrapped one patch
-> round it and is pressing a second patch on, while a new drip has already
-> started just below. His expression: amused patience, not despair.
 
 This is not a gap that more effort will close, the way a better method
 might one day close the gap in chapter 1. It is proven, and it is
@@ -144,13 +119,6 @@ So the layers really are different. What can be found quickly sits inside
 what can be checked, which sits inside what is true. Whether everything
 that can be checked quickly can also be found quickly, nobody knows. That
 what can be checked by proof falls short of what is true is proven.
-
-> **Figure 2.6 (diagram, half page).** Three nested regions:
-> `en/figures/ch2-three-layers.svg`. Inside, "found quickly"
-> (terracotta, lantern); around it, "checked / proved" (green, tick); around that,
-> "true" (saffron, sun). A question mark sits on the border between the
-> inner two; a firm line, marked "No one set of rules reaches all of it",
-> sits between the outer two.
 
 ## What Gödel did not say
 

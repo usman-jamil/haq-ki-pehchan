@@ -21,21 +21,11 @@ so in the text.
 Picks up from chapter 3 ("Can a machine get past these limits?") and
 hands over to chapter 5 (life outside mathematics).
 
-Illustration briefs are marked "Illustration 4.x" or "Figure 4.x". They
-are instructions for the illustrator, not text for the reader. Full list
-and status: notes/illustrations.md. Diagrams are drawn in en/figures/ by
-tools/ch4_figures.py.
+Illustrations were taken out of the chapters on 14 December 2026, at
+the author's request, until the text is complete; the files stay in
+en/illustrations/ and en/figures/ (see notes/illustrations.md). The
+booklet's seven summary diagrams are in the introduction.
 -->
-
-> **Illustration 4.1 (opening, full width).** A busy mobile-phone market
-> in a Pakistani city, late afternoon: narrow shopfronts stacked with
-> phone covers, chargers and boxes, signboards left blank for Urdu. At a
-> small repair counter, a young man in shalwar kameez has handed over his
-> phone. Its screen shows only a spinning loading circle. The repairer, an
-> older man in a waistcoat with a loupe pushed up on his forehead, holds
-> the phone up and studies it; the young man leans in. Both faces ask the
-> same thing: is it still working, or stuck for ever? No words on the
-> screen.
 
 ## Still working, or stuck?
 
@@ -82,14 +72,6 @@ Now give Ulta its own text. If the checker says Ulta finishes, Ulta loops
 for ever. If it says Ulta never finishes, Ulta stops at once. Whatever the
 checker says about Ulta, it is wrong. So a perfect checker cannot exist.
 
-> **Figure 4.2 (diagram, half page).** How Ulta works:
-> `en/figures/ch4-ulta.svg`. Ulta reads a program and asks the checker,
-> "Will this program finish if it reads its own text?" Two branches:
-> "Checker: it finishes" leads to "Ulta loops for ever" (a looping arrow);
-> "Checker: it never finishes" leads to "Ulta stops at once" (a stop bar).
-> Below: "Give Ulta its own text: it does the opposite of whatever the
-> checker says about it."
-
 Ulta is built to disagree with the checker about Ulta itself, just as
 Gödel's statement spoke about its own proof.
 
@@ -108,14 +90,6 @@ time.
 Turing's limit is not about time. Give the checker a faster machine, more
 memory, a thousand years: Ulta still defeats it. There is no method to
 wait for.
-
-> **Figure 4.3 (diagram, half page).** Two kinds of limit:
-> `en/figures/ch4-two-limits.svg`. Left, "Limits of time": a very
-> long but finite row of routes that ends in a stop line, with markers
-> showing that a faster machine gets further along it than a slow one.
-> Right, "Limits that time does not touch": a road that ends at a barrier, with
-> "No method exists, however fast the machine or long the wait". Ink
-> only: neither side is about finding, checking or truth.
 
 ## And AI?
 
