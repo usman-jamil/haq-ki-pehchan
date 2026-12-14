@@ -237,3 +237,44 @@ Warm, quiet evening light from the bulbs. No lantern, tick or sun. No
 words or letters anywhere, including on banners or walls. No religious or
 other symbols.
 ```
+
+---
+
+## Round 2: revision prompts
+
+Use these in the chapter 6 Claude Design project, with the round 1 file
+open (`en/illustrations/ch6/`, SVG preferred), to change only what the
+review found (`notes/illustrations.md`). Paste the shared style block
+first. No round 2 for 6.2.
+
+### 6.1 revision
+
+```text
+Keep the sky, the Milky Way, the stars, the dunes, the camels, the fire
+and the herder exactly as they are.
+Redraw only the girl, seen from the side rather than from above: lying
+back on the sand to the right of the fire, knees bent, hands folded
+behind her head, face in profile turned up to the sky, eyes open. Her
+dupatta lies clearly round her head and shoulders. She should read at
+once as a girl lying on her back looking up at the stars.
+```
+
+### 6.3 revision
+
+```text
+Keep everything. One change: move the label "Beyond proof, yet
+understood" a little to the left so that it sits clearly inside the
+circle, away from its edge.
+```
+
+### 6.4 revision
+
+```text
+Keep the courtyard, the bulbs, the tree, the chairs, the durries, the
+listeners and the poet's pose.
+1. The poet's sherwani: cream or a deep ink, not green (green means
+   checking in this booklet). Keep his black cap and white beard.
+2. The sky above the walls: a warm dusk gradient, from pale terracotta
+   just above the wall to deep ink higher up, so the string bulbs glow
+   against it. Not flat grey.
+```
