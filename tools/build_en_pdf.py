@@ -134,6 +134,9 @@ def split(path):
 
 CSS = """
 @page { size: A5; margin: 16mm 15mm 18mm 15mm; }
+@page front { margin: 0; }
+.frontcover { page: front; width: 150mm; height: 210mm; margin: 0 -1mm; overflow: hidden; }
+.frontcover img { width: 100%; height: 100%; object-fit: cover; display: block; }
 html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 body { font-family: Georgia, 'Times New Roman', serif; font-size: 10.5pt;
        line-height: 1.5; color: #1E2A44; background: #fff; }
@@ -169,9 +172,9 @@ COVER = """<div class="cover">
 <div class="sub">In the light of mathematics and modern research</div>
 <div>From the thinking of Muhammad Usman Jamil Bhatti</div>
 <div>Written by Claude</div>
-<div class="note">English working draft, for review only. The booklet is
-printed in Urdu; English titles are working translations. Picture IDs in
-small grey type are for reviewers and will not be printed.</div>
+<div class="note">English reading copy. The booklet is printed in Urdu;
+English titles are working translations. Picture IDs in small grey type
+are for reviewers and will not be printed.</div>
 </div>"""
 
 
@@ -193,7 +196,10 @@ def front_matter():
 
 def main():
     os.makedirs(os.path.join(OUT, "en"), exist_ok=True)
-    parts, answers, reading, back = [COVER, front_matter()], [], [], []
+    cover = os.path.relpath(os.path.join(ROOT, "en", "figures", "cover.png"),
+                            os.path.join(OUT, "en"))
+    front = f'<div class="frontcover"><img src="{cover}"></div>'
+    parts, answers, reading, back = [front, COVER, front_matter()], [], [], []
     for path in sorted(glob.glob(os.path.join(ROOT, "en", "0*.md"))):
         lines, ans, rd, bk = split(path)
         if any(l.strip() for l in bk):
