@@ -67,8 +67,9 @@ minimum for text):
 
 ## Page feel
 
-- Plenty of white space. Every chapter opens with a full-width
-  illustration.
+- Plenty of white space. Illustrations are on hold until the text is
+  complete (`CLAUDE.md`, rule 11); when they return, each chapter may
+  open with one.
 - One puzzle box per chapter, with a saffron fill and an ink border, so
   readers learn to look for it.
 - Figures follow the same palette as the illustrations.

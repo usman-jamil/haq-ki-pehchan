@@ -7,16 +7,12 @@ Role in the argument: the doorway (step A in OUTLINE.md). The reader feels
 the gap between checking and finding with their own hands. P vs NP is
 unproven and the text says so; nothing later rests on it.
 
-Illustration briefs are marked "Illustration 1.x". They are instructions
-for the illustrator, not text for the reader. Full list and status:
-notes/illustrations.md. Diagrams are drawn in en/figures/ by tools/.
+Illustrations were taken out of the chapters on 14 December 2026, at
+the author's request, until the text is complete; the files stay in
+en/illustrations/ and en/figures/ (see notes/illustrations.md). The
+booklet's seven summary diagrams are in the introduction. Figures 1.2
+and 1.3 stay: the puzzle needs the map and the distance chart.
 -->
-
-> **Illustration 1.1 (opening, full width).** A bus terminal in the early
-> morning. A salesman in a cream shalwar kameez and brown waistcoat, a
-> leather bag over his shoulder, stands in front of a large wall map of
-> Pakistan, tracing a route with his finger. Around him, travellers with
-> bags and bedding rolls, a chai stall, a coach being loaded.
 
 A salesman lives in Lahore. His company wants him to visit seven other
 cities: Islamabad, Peshawar, Quetta, Gwadar, Karachi, Sukkur and Multan. He
@@ -63,8 +59,38 @@ chart and added them up. A minute, perhaps less.
 
 ## The gap grows
 
-With eight cities there are 2,520 different routes. With patience you
+Why was finding so slow? Because the number of possible routes grows very
+fast.
+
+Start small. Suppose the salesman had only four cities: Lahore, Multan,
+Islamabad and Peshawar. Starting and ending in Lahore, there are only
+three different routes (a route and the same route driven backwards count
+as one):
+
+- Lahore → Multan → Islamabad → Peshawar → Lahore
+- Lahore → Multan → Peshawar → Islamabad → Lahore
+- Lahore → Islamabad → Multan → Peshawar → Lahore
+
+Now add a fifth city, Sukkur. Each of the three routes has four legs, and
+Sukkur can be slotted into any one of them. That makes 3 × 4 = 12 routes.
+Add a sixth city: each of the 12 routes has five legs to slot it into, so
+12 × 5 = 60. Each new city multiplies the count again:
+
+| Cities | Routes |
+| --- | --- |
+| 4 | 3 |
+| 5 | 12 |
+| 6 | 60 |
+| 7 | 360 |
+| 8 | 2,520 |
+
+So with eight cities there are 2,520 different routes. With patience you
 could try them all.
+
+Checking does not grow like this. To check your friend's eight-city route
+you added eight numbers. For twenty cities you would add twenty numbers,
+and for thirty cities, thirty. The work of checking grows gently, one
+addition for each city. The work of trying every route explodes.
 
 With twenty cities there are about sixty thousand million million. A
 computer that checks a billion routes every second would need about two
@@ -96,16 +122,19 @@ Now ask a different question about your friend's route: is it the
 not quick at all. Adding up eight numbers tells you nothing about the 2,519
 other routes.
 
+The same three things appear with plain numbers. Is 1,001 a prime number,
+or can it be split into smaller whole numbers multiplied together?
+
+- **Finding.** You start dividing: by 2, by 3, by 5, by 7. It takes some
+  trying before 7 works.
+- **Checking.** If someone tells you "1,001 = 7 × 11 × 13", you can check
+  it in a few seconds: 7 × 11 = 77, and 77 × 13 = 1,001.
+- **What is true.** 1,001 was 7 × 11 × 13 before anyone divided anything.
+
 So what we can find, what we can check and what is true are linked.
 Whatever you find, you can check. Whatever checks out is true. But they
 are not the same thing, and the distances between them are what this
 booklet is about.
-
-> **Illustration 1.6 (small, a strip of three).** Three simple drawings in
-> a row, each in its layer colour (see `notes/design.md`): a hand holding a
-> terracotta lantern over a dark map ("find"), a hand ticking a sum in
-> green ("check"), and the same map lit by a saffron morning sun, a route
-> already lying on it ("true"). These three icons return in later chapters.
 
 ## The question has a name
 
@@ -113,9 +142,12 @@ Is the gap between finding and checking a permanent fact, or have we
 simply not been clever enough yet? Perhaps there is a method, waiting to be
 discovered, that finds answers as quickly as we can check them.
 
-Mathematicians gave the question a name. They call **P** the problems
-whose answers can be *found* quickly, and **NP** the problems whose answers
-can be *checked* quickly. Anything you can find quickly, you can also check
+Mathematicians gave the question a name. Here "quickly" has a precise
+meaning: the work grows gently as the problem gets bigger, the way
+checking a route did, one addition per city, and not explosively, the
+way trying every route did. They call **P** the problems whose answers
+can be *found* quickly, and **NP** the problems whose answers can be
+*checked* quickly. Anything you can find quickly, you can also check
 quickly: if you can quickly find out whether a route under 3,400 km
 exists, you do not need your friend's route at all. So every P problem is
 also an NP problem. NP contains P.
@@ -126,11 +158,6 @@ can point to someone who lives in Faisalabad. For P and NP, nobody has ever
 pointed to a "Faisalabad": a problem that can be checked quickly but,
 provably, cannot be solved quickly. Perhaps there is one. Perhaps there is
 not. That is the whole question: **is P equal to NP?**
-
-> **Illustration 1.8 (small).** Two circles, one inside the other, drawn
-> as a simple map: a small circle labelled Lahore (P) inside a large one
-> labelled Punjab (NP), with a dot for Faisalabad and a question mark over
-> it. Green for NP (checking), terracotta for P (finding).
 
 It has been open since 1971. In the year 2000 a mathematics institute named
 seven famous unsolved problems in mathematics and offered one

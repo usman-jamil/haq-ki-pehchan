@@ -72,6 +72,24 @@ confirm.
 | from outside / from inside | باہر سے / اندر سے | Ch3 title idea |
 | set of everything | ہر چیز کا سیٹ (?) | Ch3 puzzle. Not used since Cantor was cut from ch3 |
 | slip (of paper) | پرچی | Ch3 classroom argument. Not used since Cantor was cut from ch3 |
+| al-Haqq (the Truth, a name of Allah) | الحق | Preface and introduction. The title word حق carries both senses; the text says so once, in the preface |
+| proof, evidence (Quranic sense) | برہان (?) | Ch6, Quran 27:64. Kept apart from ثبوت, the formal proof of ch2 |
+| sign | آیت / نشانی (?) | Ch6 and preface, "signs in the horizons and in themselves". نشانی is plainer where آیت could be read as a verse |
+| to recognise | پہچاننا | Same root as the title word |
+| to comprehend, to encompass | احاطہ کرنا / ادراک (?) | Ch6 and introduction: "recognised, but not comprehended". Never used for پہچان |
+| rule (of a game or system) | قاعدہ (?) | Ch2 little game: "start at 2, add 3" |
+| starting rule, axiom in the little game | ابتدائی اصول (?) | Ch2. Same choice as "axiom" above |
+| remainder | باقی (?) | Ch2 little game, ch4 |
+| prime number | مفرد عدد (?) | Ch2 (Euclid), ch1 (1,001). اول عدد is the alternative |
+| even number | جفت عدد | Ch2 |
+| odd number | طاق عدد | Ch2, ch4 |
+| proof by contradiction | برہانِ خلف (?) | Ch2. A plainer phrase may suit: تضاد کے ذریعے ثبوت (?) |
+| the liar sentence | جھوٹ والا جملہ (?) | Ch2 riddle |
+| the village barber | گاؤں کا نائی | Ch2 riddle, ch4 |
+| light switch (on/off) | بجلی کا بٹن (آن/آف) | Ch2, how a self-contradiction flips |
+| lock code | تالے کا کوڈ (?) | Introduction, four-digit lock |
+| moral truth | اخلاقی سچائی (?) | Introduction: one of three senses of "truth" |
+| true (of a statement) | سچ / درست (?) | Introduction. سچ for a true statement; درست is kept for "correct solution" |
 
 ## Key sentences
 

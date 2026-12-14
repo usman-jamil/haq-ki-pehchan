@@ -21,21 +21,11 @@ so in the text.
 Picks up from chapter 3 ("Can a machine get past these limits?") and
 hands over to chapter 5 (life outside mathematics).
 
-Illustration briefs are marked "Illustration 4.x" or "Figure 4.x". They
-are instructions for the illustrator, not text for the reader. Full list
-and status: notes/illustrations.md. Diagrams are drawn in en/figures/ by
-tools/ch4_figures.py.
+Illustrations were taken out of the chapters on 14 December 2026, at
+the author's request, until the text is complete; the files stay in
+en/illustrations/ and en/figures/ (see notes/illustrations.md). The
+booklet's seven summary diagrams are in the introduction.
 -->
-
-> **Illustration 4.1 (opening, full width).** A busy mobile-phone market
-> in a Pakistani city, late afternoon: narrow shopfronts stacked with
-> phone covers, chargers and boxes, signboards left blank for Urdu. At a
-> small repair counter, a young man in shalwar kameez has handed over his
-> phone. Its screen shows only a spinning loading circle. The repairer, an
-> older man in a waistcoat with a loupe pushed up on his forehead, holds
-> the phone up and studies it; the young man leans in. Both faces ask the
-> same thing: is it still working, or stuck for ever? No words on the
-> screen.
 
 ## Still working, or stuck?
 
@@ -44,13 +34,30 @@ still working, or will it never finish?
 
 A computer runs a **program**: a list of exact instructions, followed one
 step at a time. Some programs finish and give an answer. Others go round
-in a loop for ever. A program that says "start at 1 and keep adding 2
-until you reach an even number" will never stop: adding 2 to an odd
-number always gives another odd number.
+in a loop for ever. Here are three tiny programs.
 
-That one is easy to see through. Others are not. And waiting does not
-settle it: a program still running after an hour may finish in the next
-minute, or never.
+- **Program A.** "Start at 10. Take away 1 until you reach 0, then stop."
+  It stops after ten steps. Easy.
+- **Program B.** "Start at 1. Keep adding 2 until you reach an even
+  number, then stop." It never stops: 1, 3, 5, 7, and so on. Adding 2 to
+  an odd number always gives another odd number. Also easy, once you see
+  it.
+- **Program C.** "Start with a number. If it is even, halve it. If it is
+  odd, multiply it by 3 and add 1. Stop when you reach 1."
+
+Try program C with 6: 6, 3, 10, 5, 16, 8, 4, 2, 1. It stops after eight
+steps. Try it with 7: 7, 22, 11, 34, 17, 52, 26, 13, 40, 20, 10, 5, 16, 8,
+4, 2, 1. It stops too. Start at 27 and it wanders for 111 steps, climbing
+as high as 9,232, before it comes down to 1.
+
+Does program C stop for *every* starting number? Nobody knows.
+Computers have tried every starting number up to more than two thousand
+billion billion, and every one reached 1. Yet nobody has proved that
+every number will, and nobody has found one that does not.
+
+So some programs are easy to see through, and some are not. And waiting
+does not settle it: a program still running after an hour may finish in
+the next minute, or never.
 
 > **Puzzle.** Could someone write a perfect checker: a program that reads
 > any other program and says, correctly and in a finite time, whether
@@ -78,44 +85,40 @@ does the opposite:
 - If the checker says "it finishes", Ulta goes round in a loop for ever.
 - If the checker says "it never finishes", Ulta stops at once.
 
-Now give Ulta its own text. If the checker says Ulta finishes, Ulta loops
-for ever. If it says Ulta never finishes, Ulta stops at once. Whatever the
-checker says about Ulta, it is wrong. So a perfect checker cannot exist.
+Now give Ulta its own text, and follow the two cases slowly.
 
-> **Figure 4.2 (diagram, half page).** How Ulta works:
-> `en/figures/ch4-ulta.svg`. Ulta reads a program and asks the checker,
-> "Will this program finish if it reads its own text?" Two branches:
-> "Checker: it finishes" leads to "Ulta loops for ever" (a looping arrow);
-> "Checker: it never finishes" leads to "Ulta stops at once" (a stop bar).
-> Below: "Give Ulta its own text: it does the opposite of whatever the
-> checker says about it."
+| The checker says Ulta... | So Ulta, doing the opposite... | Was the checker right? |
+| --- | --- | --- |
+| finishes | loops for ever | No |
+| never finishes | stops at once | No |
+
+Whatever the checker says about Ulta, it is wrong. But we supposed the
+checker is never wrong. This is the barber of chapter 2 again: a
+description that contradicts itself, so nothing can fit it. Ulta is built
+from the checker in a few simple steps, so if the checker existed, Ulta
+would too. Ulta cannot exist, so a perfect checker cannot exist either.
 
 Ulta is built to disagree with the checker about Ulta itself, just as
 Gödel's statement spoke about its own proof.
 
 This does not mean we can never tell whether a program will finish. For
-the "keep adding 2" program we can, and programmers settle such questions
-every day. What Turing proved is that no single method settles them all.
+programs A and B we can, and programmers settle such questions every day.
+Program C may one day be settled too, by a clever proof. What Turing
+proved is that no single method settles them all.
 
 ## Two kinds of limit
 
 Chapter 1 met a different kind of limit. For thirty cities, trying every
 route would take a fast computer far longer than the age of the universe.
-But the list of routes is finite. A faster machine gets further down it,
-and a cleverer method might one day cut it short. That limit is about
+But the list of routes is finite. A faster machine gets further down it.
+For twenty cities, a computer that checks a billion routes a second needs
+about two years; one a thousand times faster needs less than a day. And a
+cleverer method might one day cut the list short. That limit is about
 time.
 
 Turing's limit is not about time. Give the checker a faster machine, more
 memory, a thousand years: Ulta still defeats it. There is no method to
 wait for.
-
-> **Figure 4.3 (diagram, half page).** Two kinds of limit:
-> `en/figures/ch4-two-limits.svg`. Left, "Limits of time": a very
-> long but finite row of routes that ends in a stop line, with markers
-> showing that a faster machine gets further along it than a slow one.
-> Right, "Limits that time does not touch": a road that ends at a barrier, with
-> "No method exists, however fast the machine or long the wait". Ink
-> only: neither side is about finding, checking or truth.
 
 ## And AI?
 
@@ -145,7 +148,7 @@ is growing quickly.
 
 ## Back to the three layers
 
-In the picture of the three layers, AI finds more of what can be found,
+In the picture of the three layers (figure I.1), AI finds more of what can be found,
 and faster. But what the rules can prove is fixed by the
 rules, not by the speed of whoever searches. AI can extend our search; it
 cannot close the gap between truth and proof.

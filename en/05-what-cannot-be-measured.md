@@ -23,21 +23,11 @@ show" sets out the limits.
 Picks up from chapter 4 ("What happens to truth there?") and hands over to
 chapter 6 (does "believe only what can be verified" pass its own test?).
 
-Illustration briefs are marked "Illustration 5.x" or "Figure 5.x". They
-are instructions for the illustrator, not text for the reader. Full list
-and status: notes/illustrations.md. Diagrams are drawn in en/figures/ by
-tools/ch5_figures.py.
+Illustrations were taken out of the chapters on 14 December 2026, at
+the author's request, until the text is complete; the files stay in
+en/illustrations/ and en/figures/ (see notes/illustrations.md). The
+booklet's seven summary diagrams are in the introduction.
 -->
-
-> **Illustration 5.1 (opening, full width).** A hospital ward in Pakistan
-> at night, calm and clean: a row of beds, a ceiling fan, a nurse in a
-> white uniform and dupatta writing on a chart at the far end. In the
-> foreground, an old man in a hospital gown lies propped up in bed. Beside
-> him, a bedside monitor shows a pulse line and a few readings drawn as
-> simple marks (no numbers). On the other side, a young woman in shalwar
-> kameez and dupatta sits on a stool, holding his hand in both of hers.
-> The monitor and the hands are equally clear: one is measured, one is
-> not. Both are cared for; neither is mocked.
 
 ## The monitor and the hand
 
@@ -56,15 +46,6 @@ them and no experiment proves them. That cruelty is wrong. That every
 person has worth, rich or poor. That a promise should be kept. That a
 life can have meaning, or can be wasted.
 
-> **Figure 5.2 (diagram, half page).** Two columns:
-> `en/figures/ch5-measured.svg`. Left, "Measured": a thermometer, a pulse
-> line, a weighing scale and a ruler, each with a reading (the distance
-> is the straight-line Lahore to Karachi figure from chapter 1). Right,
-> "Not measured, yet lived by": four short lines, "Cruelty is wrong",
-> "Every person has worth", "A promise should be kept", "A life can have
-> meaning", each with an empty space where an instrument would go. Ink
-> only: neither column is about finding, checking or truth.
-
 We act on these every day. A court of law takes some of them for granted.
 Every friendship rests on them. We do not wait for a measurement before
 we believe them, and none is coming.
@@ -80,8 +61,25 @@ reading on an instrument.
 You can measure a great deal about cruelty: the pain it causes, the fear
 it leaves behind, the harm it does over years. Every one of those
 measurements tells you what cruelty *does*. On a widely held view, none
-of them tells you that it is *wrong*. To get there, you need one more sentence, such as "causing
-needless suffering is wrong", and that sentence is not a measurement.
+of them tells you that it is *wrong*. To get there, you need one more
+sentence, such as "causing needless suffering is wrong", and that sentence
+is not a measurement.
+
+A plainer example shows the same gap. An inspector puts a standard
+one-kilogram weight on a shopkeeper's scale, and the scale shows 1,050
+grams. For months, every customer who paid for a kilogram has taken home
+about fifty grams less. Now sort what we can say into two lists.
+
+- **Settled by measuring:** the scale reads too high; each customer was
+  given about fifty grams too little; the shopkeeper gained so many rupees
+  from it this month.
+- **Not settled by measuring:** cheating is wrong; the customers deserved
+  the full kilogram; the shopkeeper ought to pay them back.
+
+Every sentence in the first list can be settled with a weight and a
+calculator. No sentence in the second list can. Yet it is the second list
+that makes the first one matter. Without it, the inspector has found a
+number, not a wrong.
 
 Some thinkers answer that "cruelty is wrong" is neither true nor false,
 only a strong feeling that most of us share. It is a serious view, and it
@@ -100,14 +98,6 @@ how far, how fast, how much. It cannot say where we ought to go, or why.
 
 That is not a failure of science. It is simply not what measurement is
 for.
-
-> **Illustration 5.4 (half page).** A busy road junction on the edge of a
-> Pakistani city at evening: a wide new road, streetlights coming on,
-> traffic moving fast. A young man in shalwar kameez sits on a new
-> motorbike at the junction, helmet on his knee, a phone with a map in
-> his hand: every means to travel fast and far. He looks up at a tall
-> signpost whose arms point in every direction and are all blank. His
-> face is thoughtful, not lost. No words on the signs.
 
 Our age has more means than any before it. Yet loneliness, injustice and
 restlessness have not gone away. Look at what these struggles are made
@@ -129,16 +119,9 @@ by itself.
 
 ## A parallel, not a proof
 
-> **Figure 5.5 (diagram, half page).** Two small pictures side by side:
-> `en/figures/ch5-parallel.svg`. Left, "In mathematics": the green
-> "Checked (proved)" region inside the saffron "True" region, as in
-> figure 2.6, marked "Proven (Gödel)". Right, "In life": a region "Measured"
-> inside a larger region "What we live by", both in ink tints, marked "A
-> parallel". Between them, a dashed line and the words "Similar shape, not
-> a proof".
-
 Until now we stayed inside mathematics, where a statement can be written
-down exactly. Gödel's theorem is about systems of rules for arithmetic. By
+down exactly. (Figures I.4 and I.5 in the introduction draw what follows.)
+Gödel's theorem is about systems of rules for arithmetic. By
 itself it says nothing about kindness or justice. What this chapter
 offers is a parallel: a similar shape, seen in a different place. Look at
 it, and judge for yourself whether it holds.
