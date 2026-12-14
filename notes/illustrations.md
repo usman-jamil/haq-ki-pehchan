@@ -526,4 +526,6 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 
 | ID | Result | Open |
 | --- | --- | --- |
-| 4.3 | The subtitles and "gets this far" notes, the shaded route cards and the road read as neutral grey: they were ink faded towards the warm paper with `tint()`. They are now ink lightened with its blue kept (`ink_light()` in `tools/ch4_illustrations/figures.py`, as in 3.7): notes #384F7F, cards and road #CDD6E9. Only 4.3 changes; 4.2 and 4.5 keep their colours | 4.2 and 4.5 use the same faded tints for their notes and boxes; check whether they read as grey too |
+| 4.3 | The subtitles and "gets this far" notes, the shaded route cards and the road read as neutral grey: they were ink faded towards the warm paper with `tint()`. They are now ink lightened with its blue kept (`ink_light()` in `tools/ch4_illustrations/figures.py`, as in 3.7): notes #384F7F, cards and road #CDD6E9. Only 4.3 changes; 4.2 and 4.5 keep their colours | Checked below |
+| 4.2 | Checked after 4.3: the four shaded boxes (top, the two outcomes, the bottom line) were `tint(INK, .1)`, #E5E2DB, and read as grey. They now use the same pale ink blue as 4.3, #CDD6E9. Nothing else changed | None |
+| 4.5 | Checked after 4.3: no faded ink; every fill is a green, terracotta or saffron tint. Unchanged | None |

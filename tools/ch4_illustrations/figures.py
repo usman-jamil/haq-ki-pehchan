@@ -5,7 +5,6 @@ from lib import *
 
 FONT = 'font-family="Noto Sans, Helvetica, Arial, sans-serif"'
 NOTE = tint(INK, .78)
-BOX = tint(INK, .1)
 
 
 def ink_light(l):
@@ -18,6 +17,7 @@ def ink_light(l):
 
 # 4.3 after review: its notes, cards and road in ink that keeps its blue
 NOTE43, BOX43 = ink_light(.36), ink_light(.86)
+BOX = BOX43   # 4.2's shaded boxes too: tint(INK, .1) read as grey
 
 
 def text(x, y, s, size=15, col=INK, anchor='middle', bold=False):
