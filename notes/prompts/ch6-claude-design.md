@@ -278,3 +278,44 @@ listeners and the poet's pose.
    just above the wall to deep ink higher up, so the string bulbs glow
    against it. Not flat grey.
 ```
+
+---
+
+## After review: figures 6.2 and 6.3
+
+After the review of the full draft (M2 in
+`notes/reviews/fable-review-en-draft.md`), the step of faith moved: "some
+truth is beyond comprehension" is now marked as widely agreed, and the
+step of faith is the next one, "this could point to a Creator". The source
+figures in `en/figures/` are redrawn. Use these in the chapter 6 Claude
+Design project with the current files open. Paste the shared style block
+first.
+
+### 6.2 update
+
+```text
+Keep the style of the current figure 6.2. It now has SEVEN stepping
+stones, in this order, using the attached source SVG
+(en/figures/ch6-path.svg) for wording and layout:
+1 "Finding may be harder than checking", pill "Unproven" (ink outline);
+2, 3, 4 as now, pills "Proven" (solid ink);
+5 "What matters most is not measured", pill "A parallel" (dashed);
+6 "Some truth is beyond comprehension", pill "Widely agreed" (dash-dot
+  outline), on an ordinary ink-tint stone BEFORE the gap;
+7 "This could point to a Creator", pill "A step of faith" (dotted), on
+  the cream stone with a dashed outline AFTER the gap.
+Caption: "Steps 2 to 4 are mathematics. Step 5 leaves it. Step 6 is
+widely agreed. Step 7 is not a result."
+Ink only. The five kinds of standing are told apart by shape, not
+colour. Stone 7 must not glow or look like a goal.
+```
+
+### 6.3 update
+
+```text
+Keep everything in figure 6.3 exactly as it is except the label on the
+right. It now reads "Beyond comprehension:" (bold) then "not a theorem,"
+then "but hard to deny", with the same leader line and dot on the dashed
+edge of "True".
+```
+

@@ -13,8 +13,9 @@ Rules for this chapter:
   The believer and the sceptic are each given something to ask of
   themselves.
 - Wording rule: the phrase "beyond comprehension" belongs to chapter 6
-  only. Here the sixth step is described in plain words and always
-  labelled "a step of faith", so it cannot be mistaken for a result.
+  only. Here step E is described in plain words and labelled "widely
+  agreed, not proven"; only step F, that it could point to a Creator, is
+  labelled "a step of faith".
 - Rule 10: the question about machines is asked, not answered.
 - Quran by reference only, in the form (Quran 3:190); the text states the
   idea it is cited for (F64).
@@ -65,9 +66,12 @@ and nothing in this booklet rests on it.
 is not a theorem. It is a pattern that looks like the one in mathematics,
 and chapter 5 showed where the likeness holds and where it breaks.
 
-**A step of faith.** That some truth may lie past the reach of human
-understanding, and that this could point to a Creator. Chapter 6 offered
-it as an invitation, never as a result.
+**Widely agreed, not proven.** That some truth lies past the reach of
+human understanding. It is not a theorem, but few would deny it.
+
+**A step of faith.** That this could point to a Creator. Chapter 6
+offered it as an invitation, never as a result, and set the other reading
+beside it.
 
 So if anyone tells you this booklet proved that Allah exists, they have
 misread it. If anyone tells you it proved that faith is unreasonable,

@@ -3,10 +3,13 @@
 Status: draft
 
 <!--
-Role in the argument: the step faith takes (steps E and F in OUTLINE.md).
-Everything before this chapter was argument; this chapter is marked, in
-the text, as an invitation. It is the ONLY chapter that uses "beyond
-comprehension", and each time it is marked as a step, not a result.
+Role in the argument: the turn (steps E and F in OUTLINE.md). Step E,
+that some truth is beyond our comprehension, is argued and marked as
+widely accepted but not a theorem. Step F, that this could point to a
+Creator, is the step of faith, and both readings of it (believer and
+naturalist) are given equal room. This is the ONLY chapter that uses
+"beyond comprehension". Everything before this chapter was argument; the
+step of faith is marked, in the text, as an invitation.
 
 Rules for this chapter:
 - Quran references by reference only, in the form (Quran 7:172). No
@@ -48,22 +51,23 @@ fully vouch for itself. In chapter 4, that no machine escapes these
 limits, however fast. In chapter 5 we left mathematics and saw a
 parallel: the things we live by most reach beyond measurement.
 
-> **Figure 6.2 (diagram, half page).** The path as six stepping stones:
+> **Figure 6.2 (diagram, half page).** The path as seven stepping stones:
 > `en/figures/ch6-path.svg`. Each stone carries one line and its standing:
 > 1, "Finding may be harder than checking" (unproven); 2, "Truth is larger
 > than proof" (proven); 3, "No system vouches for itself" (proven); 4, "No
 > machine escapes this" (proven); 5, "What matters most is not measured"
-> (a parallel); 6, "Some truth is beyond comprehension" (a step of faith).
-> The standings are set apart clearly; the sixth stone stands a little
+> (a parallel); 6, "Some truth is beyond comprehension" (widely agreed,
+> not a theorem); 7, "This could point to a Creator" (a step of faith).
+> The standings are set apart clearly; the seventh stone stands a little
 > apart, across a gap.
 
 Notice the labels. Some of these steps are proven. One is open. One is a
-parallel. The next one is different again, and you should know that
-before you take it.
+parallel. The last two are different again, and you should know that
+before you take them.
 
 ## A rule that fails its own test
 
-Many people today live by a simple rule: believe only what can be
+It is tempting to live by a simple rule: believe only what can be
 verified.
 
 > **Puzzle.** Can the rule "believe only what can be verified" itself be
@@ -83,6 +87,14 @@ harder to escape: nobody lives by verification alone. Everyone trusts
 something they cannot check. The real question is not whether to trust,
 but what to trust, and why.
 
+A careful sceptic will reply: my rule was never "only what is proved". It
+is "believe in proportion to the evidence", and that rule has earned its
+place by its results. That is a much better rule, and this booklet does
+not argue against it. Notice only two things. The rule itself is
+accepted because it works, not because it has been proved. And it leaves
+open what counts as evidence for things no instrument reads: that a
+person has worth, that cruelty is wrong.
+
 ## Beyond proof, and beyond comprehension
 
 Mathematics took us as far as *beyond proof*. Gödel's statement cannot be
@@ -90,16 +102,16 @@ proved by the rules, yet you understood why it is true. Beyond proof is
 not beyond understanding.
 
 There is a further step: that some truth lies beyond our comprehension
-altogether. Mathematics does not take this step. It is a step of faith,
-and here it is marked as one.
+altogether. Mathematics does not take this step.
 
 Why would anyone take it? Not because the mathematics leads there. In
 chapters 2 to 4, whatever lay outside one set of rules could be reached
 from a larger one, and we understood it. The pattern is only a picture
 that makes the next question natural: is there anything that no
 enlargement reaches? Mathematics is silent on that. But most of us would
-agree that our understanding is finite. If it is, it would not be strange
-if some truth lay beyond it.
+agree that our understanding is finite. If it is, it would be strange if
+no truth lay beyond it. This is not a theorem, but it is hard to deny,
+and many people who do not believe would agree with it.
 
 > **Figure 6.3 (diagram, half page).** Beyond proof and beyond
 > comprehension: `en/figures/ch6-step.svg`. A circle "What we can
@@ -109,8 +121,28 @@ if some truth lay beyond it.
 > overlaps the circle but is not the same as it: a thin crescent of the
 > circle lies outside "True" (we can understand false things too), and a
 > large part of "True" lies outside the circle. Inside the circle its edge
-> is solid; outside, dashed and fading, labelled "Beyond comprehension? A
-> step of faith, not a theorem".
+> is solid; outside, dashed and fading, labelled "Beyond comprehension:
+> not a theorem, but hard to deny".
+
+## Where the step of faith lies
+
+The step of faith is what comes next: that what lies beyond us is not
+just the far edge of a finite mind, but a sign of One who knows what we
+do not.
+
+Many who believe find that step reasonable. That the world can be
+understood at all, and that we recognise worth, meaning and obligation
+and feel them as binding rather than invented, seems to them to point
+beyond us. To them, the edge of our understanding looks less like an
+accident and more like a sign.
+
+Many who do not believe see it differently. Our minds, they say, were
+shaped to live in the world, not to grasp all of it, so it is no surprise
+that much lies beyond them. The edge needs no further explanation: it is
+where a finite mind runs out, in a world that simply is.
+
+Both readings start from the same facts. Mathematics does not choose
+between them.
 
 ## One answer from the Islamic tradition
 
@@ -145,10 +177,8 @@ past it.
 
 A truth beyond our comprehension could point to a Creator. It is not a
 mathematical proof of one. Mathematics does not prove the existence of
-Allah, and this booklet does not pretend that it does. Someone who
-believes the world has no maker can read the same limits differently: as
-the limits of finite minds in a world that simply is. That reading is
-open to you too.
+Allah, and this booklet does not pretend that it does. The other reading,
+set out above, is open to you too.
 
 The reader decides. You have seen every step, and you know which steps
 were proven and which were not.

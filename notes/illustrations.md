@@ -80,8 +80,8 @@ at `draft`.
 | 5.4 | 5 | Illustration | Young man on a new motorbike at a fast road junction, looking up at a signpost with blank arms | half page | sketch |
 | 5.5 | 5 | Figure | A parallel, not a proof: proved inside true (mathematics) beside measured inside what we live by (life) (`ch5-parallel.svg`) | half page | draft |
 | 6.1 | 6 | Illustration | Cholistan desert at night: an old camel herder by a thorn fire, a girl lying back looking at the Milky Way | full width | brief |
-| 6.2 | 6 | Figure | The path as six stepping stones, each with its standing: unproven, proven (three), a parallel, a step of faith (`ch6-path.svg`) | half page | draft |
-| 6.3 | 6 | Figure | Beyond proof (Gödel's statement, understood) and beyond comprehension (the part of "true" outside what we can understand) (`ch6-step.svg`) | half page | draft |
+| 6.2 | 6 | Figure | The path as seven stepping stones, each with its standing: unproven, proven (three), a parallel, widely agreed, a step of faith (`ch6-path.svg`; seventh stone added after review M2, Claude Design to update) | half page | draft |
+| 6.3 | 6 | Figure | Beyond proof (Gödel's statement, understood) and beyond comprehension (the part of "true" outside what we can understand) (`ch6-step.svg`; label changed after review M2, Claude Design to update) | half page | draft |
 | 6.4 | 6 | Illustration | An evening mushaira in a courtyard: listeners recognise a poem none of them could have written | half width | brief |
 | 7.1 | 7 | Illustration | A college lawn in late afternoon: five students in a loose circle, mid conversation, asking and disagreeing | full width | brief |
 | 7.2 | 7 | Figure | Common ground, two readings: the proven results as a shared base, two equal paths to two readings, "You decide" (`ch7-readings.svg`) | half page | draft |

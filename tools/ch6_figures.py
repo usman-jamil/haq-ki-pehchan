@@ -6,7 +6,7 @@ English labels are placeholders; the printed edition sets them in Urdu.
 Colour note: green, terracotta and saffron carry fixed meanings (checking,
 finding, true). Figure 6.2 is about the standing of each step, so it uses
 ink only, with the standings told apart by shape (solid, outlined,
-dashed), never by colour alone. Figure 6.3 uses green for "proved" and
+dashed, dash-dot, dotted), never by colour alone. Figure 6.3 uses green for "proved" and
 saffron for "true", as in figure 2.6.
 """
 import math
@@ -25,17 +25,19 @@ STEPS = [
     ("3", ["No system vouches", "for itself"], "Proven", "proven"),
     ("4", ["No machine", "escapes this"], "Proven", "proven"),
     ("5", ["What matters most", "is not measured"], "A parallel", "parallel"),
-    ("6", ["Some truth is beyond", "comprehension"], "A step of faith", "faith"),
+    ("6", ["Some truth is beyond", "comprehension"], "Widely agreed", "agreed"),
+    ("7", ["This could point", "to a Creator"], "A step of faith", "faith"),
 ]
 
 
 def pill(x, y, label, kind):
-    w = 150
+    w = 140
     if kind == "proven":
         return (f'<rect x="{x - w / 2}" y="{y}" width="{w}" height="28" '
                 f'rx="14" fill="{INK}"/>'
                 + text(x, y + 19, label, 14, PAPER, bold=True))
     dash = {"open": "", "parallel": ' stroke-dasharray="6 4"',
+            "agreed": ' stroke-dasharray="10 4 2 4"',
             "faith": ' stroke-dasharray="2 4"'}[kind]
     return (f'<rect x="{x - w / 2}" y="{y}" width="{w}" height="28" rx="14" '
             f'fill="{PAPER}" stroke="{INK}" stroke-width="2"{dash}/>'
@@ -43,15 +45,15 @@ def pill(x, y, label, kind):
 
 
 def path():
-    """Figure 6.2: the path as six stepping stones, each with its standing."""
+    """Figure 6.2: the path as seven stepping stones, each with its standing."""
     b = []
-    xs = [95, 255, 415, 575, 735, 935]
-    ys = [70] * 6
+    xs = [85, 235, 385, 535, 685, 835, 1035]
+    ys = [70] * 7
     for i, (n, lines, standing, kind) in enumerate(STEPS):
         x, y = xs[i], ys[i]
         fill = INK_TINT if kind != "faith" else PAPER
         dash = ' stroke-dasharray="7 5"' if kind == "faith" else ""
-        b.append(f'<ellipse cx="{x}" cy="{y + 52}" rx="74" ry="20" '
+        b.append(f'<ellipse cx="{x}" cy="{y + 52}" rx="66" ry="20" '
                  f'fill="{fill}" stroke="{INK}" stroke-width="2"{dash}/>')
         b.append(f'<circle cx="{x}" cy="{y}" r="17" fill="{PAPER}" '
                  f'stroke="{INK}" stroke-width="2"/>')
@@ -59,13 +61,14 @@ def path():
         for k, line in enumerate(lines):
             b.append(text(x, y + 98 + k * 20, line, 14))
         b.append(pill(x, y + 136, standing, kind))
-    # The gap before the sixth step.
-    b.append(f'<line x1="835" y1="50" x2="835" y2="240" stroke="{INK}" '
+    # The gap before the seventh step.
+    b.append(f'<line x1="935" y1="50" x2="935" y2="240" stroke="{INK}" '
              f'stroke-width="1.5" stroke-dasharray="4 6"/>')
-    b.append(text(835, 36, "a gap", 14, GREY))
-    b.append(text(510, 280, "Steps 2 to 4 are mathematics. Step 5 leaves it. "
-                  "Step 6 is not a result.", 14, GREY))
-    return svg(1020, 300, b)
+    b.append(text(935, 36, "a gap", 14, GREY))
+    b.append(text(560, 280, "Steps 2 to 4 are mathematics. Step 5 leaves it. "
+                  "Step 6 is widely agreed. Step 7 is not a result.", 14,
+                  GREY))
+    return svg(1120, 300, b)
 
 
 def star(x, y, r=11):
@@ -115,10 +118,10 @@ def step():
     b.append(f'<line x1="{lx - 8}" y1="120" x2="680" y2="200" stroke="{INK}" '
              f'stroke-width="1.5"/>'
              f'<circle cx="680" cy="200" r="4" fill="{INK}"/>')
-    b.append(text(lx, 96, "Beyond comprehension?", 15, anchor="start",
+    b.append(text(lx, 96, "Beyond comprehension:", 15, anchor="start",
                   bold=True))
-    b.append(text(lx, 118, "A step of faith,", 15, anchor="start"))
-    b.append(text(lx, 138, "not a theorem", 15, anchor="start"))
+    b.append(text(lx, 118, "not a theorem,", 15, anchor="start"))
+    b.append(text(lx, 138, "but hard to deny", 15, anchor="start"))
     return svg(960, 520, b)
 
 

@@ -26,9 +26,9 @@ even when nothing is lacking. Measurable progress alone has not solved
 them.
 
 Why not? There are many possible reasons, and this booklet looks at only
-one. Perhaps we are missing something very fundamental. We have come to
-trust only what can be verified, and to dismiss whatever cannot be. But if
-the most rigorous science we have has shown that truth reaches further
+one. Perhaps we are missing something very fundamental. It is easy to come
+to trust only what can be verified, and to dismiss whatever cannot be. But
+if the most rigorous science we have has shown that truth reaches further
 than proof, then that habit of mind deserves to be examined.
 
 As a Muslim, I could not help placing this beside what I already believe:
