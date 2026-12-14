@@ -384,3 +384,31 @@ All four chapter 7 visuals are accepted. Every chapter's illustrations
 have now been accepted at least once; the minor cleanups still listed are
 4.1 (background shopper), 5.4 (two stray blobs), 6.1 (the girl's elbows)
 and 7.4 (the older man's arms, the seat pair).
+
+### Front cover, round 1
+
+Drawn by `tools/cover/cover.py`; SVG and PNG (2x) in
+`en/illustrations/cover/`, and a cover Design canvas. Portrait, A5
+proportion (800 x 1132).
+
+| ID | Result | Open |
+| --- | --- | --- |
+| Cover | Title and subtitle exactly as in `README.md`, set in Nastaliq: the title large in cream at the top, a short saffron rule, the subtitle in two lines in pale saffron. Below, a night sky with a soft Milky Way band and many small stars; a young man in shalwar kameez stands on a city rooftop (parapet with round jaali openings, neighbouring roofs with water tanks and a few lit windows), holding a lantern low, its small pool of light on the roof, his face turned up to the sky. The lantern keeps its fixed meaning (finding): a small light searching under a sky far larger than it can reach. No other icons, no symbols | (1) The title is live text in Noto Nastaliq Urdu; the printer needs the chosen print font (Jameel Noori Nastaleeq or Noto Nastaliq Urdu, licence to confirm) or the text converted to outlines. (2) No author line; add one if wanted. (3) Check bleed and safe margins against the printer's cover template, and add a spine and back cover once the page count is fixed |
+
+### Front cover, round 2
+
+| ID | Result | Open |
+| --- | --- | --- |
+| Cover | The young man, his lantern and its pool of light are removed; the night sky, Milky Way, city roofs and rooftop are unchanged. The subtitle on the cover is now only its first line, ریاضی اور جدید تحقیق کی روشنی میں (colon dropped), slightly larger; the AI line is left off because only one chapter is about it | None. The shorter subtitle is now the booklet's subtitle everywhere: `README.md`, the settled decisions in `CLAUDE.md`, `notes/glossary.md`, the English draft's title page and the chapter 4 line that pointed to the cover's question |
+
+### Front cover, round 3
+
+| ID | Result | Open |
+| --- | --- | --- |
+| Cover | The city roofs are replaced by the Badshahi Mosque, Lahore, seen from the front across its courtyard: three white marble domes with finials, the central iwan with its great pointed arch and muqarnas niches, arcades on either side, corner turrets with chhatris, two front minarets, and a stretch of the enclosure wall. Red sandstone with white marble lines, and a light diamond mosaic over the stone and the courtyard paving. The courtyard has the ablution pool; no people. The night sky, Milky Way, title and subtitle are unchanged. At the foot, on an ink band, the note on who wrote the booklet, in Urdu, from "How this booklet was written" in `en/front-matter.md` | The Urdu note is a first translation and needs the proofreaders (`ur/review-log.md`). The front matter is still in draft, so the cover note follows it if it changes. The mosque is a recognisable building and a place of prayer: confirm the booklet's reviewers are content with it on the cover, given the rule against religious symbols inside the illustrations |
+
+### Front cover, round 4
+
+| ID | Result | Open |
+| --- | --- | --- |
+| Cover | The mosque is redrawn from a second photograph and made smaller, so its proportions stay true: a long low façade of five arches a side, the taller central iwan, three pale pinkish marble domes, slim turrets with chhatris, and a minaret at each end. Rainwater on the courtyard mirrors it, as in the photograph. The night sky, title and subtitle are unchanged. The note at the foot is shortened to two sentences and names only AI: اس کتابچے کے الفاظ AI نے لکھے ہیں۔ ان الفاظ کے پیچھے فکر محمد عثمان جمیل بھٹی کی ہے۔ | The proofreaders check the Urdu note. `en/front-matter.md` still names Claude and Anthropic inside the booklet; only the cover is shortened |
