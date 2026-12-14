@@ -56,17 +56,19 @@ minute, or never.
 > any other program and says, correctly and in a finite time, whether
 > that program will ever finish?
 >
-> Take a few minutes before you read on.
+> Hint: what if a program asked the checker about itself, and then did
+> the opposite?
 
 ## Turing's answer
 
 In 1936, before any modern computer had been built, the mathematician
-Alan Turing asked exactly this. First he described, very simply, what any
+Alan Turing asked a question that comes to the same thing. First he described, very simply, what any
 step-by-step procedure can do. Every computer since, and every AI that
 runs on one, works within his description. Then he showed that no
 perfect checker can exist.
 
-His argument uses the twist you met in chapter 2. Suppose someone
+His argument, in the form it is usually told today, uses the twist you
+met in chapter 2. Suppose someone
 had a perfect checker. Programs are written as text, so one program can
 be given another to read, even itself. Using the checker, build a
 contrary program. Call it *Ulta*. Ulta reads a program, asks the checker
@@ -108,10 +110,10 @@ memory, a thousand years: Ulta still defeats it. There is no method to
 wait for.
 
 > **Figure 4.3 (diagram, half page).** Two kinds of limit:
-> `en/figures/ch4-two-limits.svg`. Left, "Limits time can fix": a very
+> `en/figures/ch4-two-limits.svg`. Left, "Limits of time": a very
 > long but finite row of routes that ends in a stop line, with markers
 > showing that a faster machine gets further along it than a slow one.
-> Right, "Limits time cannot fix": a road that ends at a barrier, with
+> Right, "Limits that time does not touch": a road that ends at a barrier, with
 > "No method exists, however fast the machine or long the wait". Ink
 > only: neither side is about finding, checking or truth.
 
@@ -121,7 +123,8 @@ AI is a tool that people build to pursue their own goals. However it was
 trained, an AI runs as a program on a computer. Its instructions may be
 vast, they may have been shaped by learning from data, and they may even
 include chance, like the toss of a coin. It is still a step-by-step
-procedure of the kind Turing described.
+procedure of the kind Turing described, and even a program that tosses
+coins can be imitated by one that does not.
 
 So both kinds of limit bind it. Speed helps with the first kind. Nothing
 helps with the second. An AI may be right about a great many programs,
@@ -142,16 +145,14 @@ is growing quickly.
 
 ## Back to the three layers
 
-In the picture of the three layers, AI can widen what we find, the inner
-layer, and widen it fast. But what the rules can prove is fixed by the
+In the picture of the three layers, AI finds more of what can be found,
+and faster. But what the rules can prove is fixed by the
 rules, not by the speed of whoever searches. AI can extend our search; it
 cannot close the gap between truth and proof.
 
 So far every limit has been inside mathematics, where a statement can at
 least be written down exactly. Most of what matters in a life cannot be
 written down that way at all. What happens to truth there?
-
-That is the next chapter.
 
 *Answers are at the back of the booklet.*
 

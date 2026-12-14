@@ -44,9 +44,10 @@ to Lahore, and is shorter than **3,400 km** in total.
 Take a pencil. Draw on the map, add up the numbers, try again. Take your
 time.
 
-Done? Notice how you worked. You tried one order, added it up, changed two
-cities round, added it up again. Perhaps you spotted a pattern that helped.
-Even with eight cities it takes a while.
+Done? If you did not find one, do not worry: that is the point. Notice
+how you worked. You tried one order, added it up, changed two cities
+round, added it up again. Perhaps you spotted a pattern that helped. Even
+with eight cities it takes a while.
 
 ## Now check this one
 
@@ -108,14 +109,15 @@ booklet is about.
 
 ## The question has a name
 
-Is the gap between finding and checking a law of nature, or have we simply
-not been clever enough yet? Perhaps there is a method, waiting to be
+Is the gap between finding and checking a permanent fact, or have we
+simply not been clever enough yet? Perhaps there is a method, waiting to be
 discovered, that finds answers as quickly as we can check them.
 
 Mathematicians gave the question a name. They call **P** the problems
 whose answers can be *found* quickly, and **NP** the problems whose answers
 can be *checked* quickly. Anything you can find quickly, you can also check
-quickly: just find the answer again and compare. So every P problem is
+quickly: if you can quickly find out whether a route under 3,400 km
+exists, you do not need your friend's route at all. So every P problem is
 also an NP problem. NP contains P.
 
 But "contains" does not have to mean "is bigger than". Everyone who lives
@@ -131,7 +133,7 @@ not. That is the whole question: **is P equal to NP?**
 > it. Green for NP (checking), terracotta for P (finding).
 
 It has been open since 1971. In the year 2000 a mathematics institute named
-seven of the hardest unsolved problems in mathematics and offered one
+seven famous unsolved problems in mathematics and offered one
 million US dollars for each; this is one of them, and the prize is still
 unclaimed.
 

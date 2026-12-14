@@ -40,10 +40,9 @@ mathematician of the day, David Hilbert, gave the hope its motto: "We must
 know. We will know."
 
 He spoke those words at a meeting in Königsberg in September 1930. In the
-same city, a day earlier, at a smaller conference held alongside that
-meeting, a quiet young logician from Vienna, Kurt Gödel, had already
-announced the result that would end the dream. Few people in the room
-understood it yet. He published it the next year, in 1931.
+same city, a day earlier, at a smaller conference, a quiet young
+logician from Vienna, Kurt Gödel, had already announced the result that
+would end the dream. Almost no one present grasped it yet. He published it the next year, in 1931.
 
 ## An old riddle
 
@@ -97,8 +96,9 @@ Gödel's statement has a clear one: true, and beyond proof.
 > the rules prove something false (impossible)" and "No: then what it says
 > is true". The second branch ends in the saffron sun.
 
-Gödel's actual theorem asks even less of the rules: it is enough that they
-never contradict themselves. In plain terms, any set of rules that can be
+The theorem in its full form, as sharpened by Barkley Rosser in 1936,
+asks even less of the rules: it is enough that they never contradict
+themselves. In plain terms, any set of rules that can be
 written down and checked step by step, that is free of contradiction, and
 that is rich enough for ordinary arithmetic contains true statements it
 cannot prove.
@@ -127,8 +127,8 @@ permanent.
 
 ## Back to the three layers
 
-In chapter 1 you met three things: what we can find, what we can check,
-and what is true.
+In chapter 1 you met three things: what we can find quickly, what we can
+check quickly, and what is true.
 
 A proof belongs to the middle layer. A proof is something you can check,
 one step at a time, like a route. Some proofs are very hard to find, but
@@ -140,13 +140,14 @@ whether everything *true* can be *checked* by a proof. It cannot. For his
 statement the trouble is not that the proof is hard to find. With these
 rules, there is no proof to find.
 
-So the layers really are different. What can be found sits inside what can
-be checked, which sits inside what is true. Whether the first two are the
-same, nobody knows. That the last two are not the same is proven.
+So the layers really are different. What can be found quickly sits inside
+what can be checked, which sits inside what is true. Whether everything
+that can be checked quickly can also be found quickly, nobody knows. That
+what can be checked by proof falls short of what is true is proven.
 
 > **Figure 2.6 (diagram, half page).** Three nested regions:
-> `en/figures/ch2-three-layers.svg`. Inside, "found" (terracotta,
-> lantern); around it, "checked / proved" (green, tick); around that,
+> `en/figures/ch2-three-layers.svg`. Inside, "found quickly"
+> (terracotta, lantern); around it, "checked / proved" (green, tick); around that,
 > "true" (saffron, sun). A question mark sits on the border between the
 > inner two; a firm line, marked "No one set of rules reaches all of it",
 > sits between the outer two.
@@ -166,8 +167,6 @@ Results this surprising are easy to stretch. Three warnings:
 But look again at the case argument. We said the statement is true *if the
 rules never prove anything false*. How do we know that about our rules?
 Can the rules prove it about themselves?
-
-That is the next chapter.
 
 *Answers are at the back of the booklet.*
 

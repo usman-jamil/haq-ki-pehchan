@@ -142,12 +142,13 @@ The Islamic tradition has long spoken of this edge. What follows is
 offered as one answer, and as a parallel. It is not derived from
 mathematics.
 
-It speaks of **fitra**, an inborn capacity to recognise truth
-(Quran 7:172). In chapter 5 we saw that we do not measure that cruelty
-is wrong; we recognise it.
+It speaks of **fitra**, an inborn disposition to recognise the Creator
+(Quran 30:30, Quran 7:172). In chapter 5 we saw that we do not measure
+that cruelty is wrong; we recognise it. Some see a likeness here; the
+likeness is this booklet's, not the tradition's definition.
 
-It speaks of **iman bil-ghayb**, trust in what lies beyond what we can
-see and verify (Quran 2:3). And it says that human knowledge is real, but
+It speaks of **iman bil-ghayb**, belief in the unseen, in what lies
+beyond what we can see (Quran 2:3). And it says that human knowledge is real, but
 given in measure (Quran 17:85, Quran 2:255).
 
 ## What this does not claim
@@ -161,12 +162,10 @@ mathematical proof of one. Mathematics does not prove the existence of
 Allah, and this booklet does not pretend that it does. The other reading,
 set out above, is open to you too.
 
-The reader decides. You have seen every step, and you know which steps
-were proven and which were not.
+The reader decides, knowing which steps were proven and which were
+not.
 
 What is left is not an answer. It is a set of questions to carry.
-
-That is the last chapter.
 
 *Answers are at the back of the booklet.*
 

@@ -95,8 +95,6 @@ claims only this: from inside, no such system can fully certify itself.
 
 > **Puzzle.** A notice on a wall says: "Every notice on this wall is
 > true." Does it give you any reason to trust the wall? What would?
->
-> Take a few minutes before you read on.
 
 > **Illustration 3.7 (half width).** A notice board in a college
 > corridor, paper notices pinned up in rows. One notice in the middle has
@@ -119,14 +117,12 @@ trust never comes from the rules vouching for themselves.
 
 In chapter 1 we said: whatever checks out is true. For the rules of
 arithmetic, if they are free of contradiction, that sentence is one they
-cannot prove about themselves. We rely on it from outside. That is a limit of proof, not of
-understanding: you have just followed every step.
+cannot prove about themselves. We rely on it from outside. That is a
+limit of proof, not of understanding.
 
 Today many people hope that AI, given enough speed and data, will one day
 settle every question. But a computer also works by rules, only very fast.
 Can a machine get past these limits?
-
-That is the next chapter.
 
 *Answers are at the back of the booklet.*
 

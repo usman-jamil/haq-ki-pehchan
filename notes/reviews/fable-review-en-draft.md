@@ -664,3 +664,31 @@ path so far" is cut to two sentences around it). Chapter 3 gets a new
 puzzle (the notice on a wall) and one new picture, 3.7, so that it keeps
 more than one illustration. Figure 4.5 is cut although it had just been
 relabelled. The English draft PDF went from 56 to 48 pages.
+
+## Log: should-fix items
+
+Applied 2026-12-14 at the author's instruction.
+
+- S1: ch5 ends the "only a feeling" paragraph with the question open; the
+  answers page says "is sure", not "knows".
+- S2: the inner layer is "found quickly" in ch2 and in figure 2.6; ch4
+  says AI "finds more of what can be found". Figures 3.6 and 4.5 were
+  already cut.
+- S3, S4: done with the cut list.
+- S5: resolved by the shorter subtitle (the AI question is off the cover)
+  and the cut list (the ch4 line is gone).
+- S6: all six points applied; figure 4.3 headings changed.
+- S7: ch7 has an "Argued" heading; "A parallel" now states the parallel;
+  question 1 starts from "Nobody lives by proof alone".
+- S8: fitra cites 30:30 beside 7:172 and is glossed as the tradition
+  glosses it, with the link to ch5 marked as the booklet's likeness;
+  iman bil-ghayb is "belief in the unseen"; ch7 cites only 3:190 and
+  says "This booklet asks only that." Proofreaders still to confirm (F23,
+  F64).
+- S9: waiting for the names of the people who review the mathematics and
+  the Quran references.
+- S10: "you have just followed every step" (ch3), "you saw for yourself"
+  (ch5) and "You have seen every step" (ch6) cut; ch2's "you have just
+  understood" kept. "Take a few minutes" kept in ch2 and ch6 only (ch4's
+  became the hint from C2). "That is the next chapter" cut from ch2 to
+  ch6.

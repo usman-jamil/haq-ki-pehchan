@@ -76,20 +76,20 @@ reading on an instrument.
 
 > **Puzzle.** Using only what can be measured, prove that cruelty is
 > wrong.
->
-> Take a few minutes before you read on.
 
 You can measure a great deal about cruelty: the pain it causes, the fear
 it leaves behind, the harm it does over years. Every one of those
-measurements tells you what cruelty *does*. None of them tells you that
-it is *wrong*. To get there, you need one more sentence, such as "causing
+measurements tells you what cruelty *does*. On a widely held view, none
+of them tells you that it is *wrong*. To get there, you need one more sentence, such as "causing
 needless suffering is wrong", and that sentence is not a measurement.
 
 Some thinkers answer that "cruelty is wrong" is neither true nor false,
 only a strong feeling that most of us share. It is a serious view, and it
-deserves thought. But notice how few people live by it. When someone is
-cruel to us, we do not say "I have a feeling about this". We say "That
-was wrong."
+deserves thought. Notice, though, that when someone is cruel to us, we do
+not say "I have a feeling about this". We say "That was wrong." Others
+reply that the way we speak does not settle it. What can be said is that
+almost nobody, whatever their theory, is willing to treat it as only a
+feeling when the cruelty is done to them. What do you make of that?
 
 ## How, and what for
 
@@ -148,7 +148,7 @@ truth. In life, the tool we trust most, measurement, reaches less far
 than what we live by. That is the parallel.
 
 It holds in one more way. In chapter 2, a statement beyond proof was not
-therefore unknown: you saw for yourself why it is true. In the same way,
+therefore unknown: there was a reason to see that it is true. In the same way,
 what lies beyond measurement is not therefore unreal, or unknown. Most
 of us are as sure that cruelty is wrong as we are of anything. That
 certainty simply does not come from measuring.
@@ -161,8 +161,6 @@ settles it.
 Many of us now live by a single rule: believe only what can be verified.
 Does that rule pass its own test?
 
-That is the next chapter.
-
 *Answers are at the back of the booklet.*
 
 ## Answers (for the answers page)
@@ -171,8 +169,8 @@ That is the next chapter.
   measurements ends in a sentence about what cruelty does: it causes
   pain, fear, harm. To reach "cruelty is wrong", you must add a sentence
   about what ought to be, such as "causing needless suffering is wrong",
-  and that sentence is not itself measured. Nearly everyone still knows
-  that cruelty is wrong. The point is that this knowing does not come
+  and that sentence is not itself measured. Nearly everyone is still sure
+  that cruelty is wrong. The point is that this certainty does not come
   from measuring.
 
 ## Claims to verify

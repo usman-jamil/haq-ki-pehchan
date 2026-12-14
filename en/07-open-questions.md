@@ -46,7 +46,7 @@ answered. We end with questions too.
 
 That is not a failure to reach a conclusion. It is the most honest
 ending this booklet can offer. Everything up to now has been laid out so
-that you could see each step for yourself. The next step is yours.
+that you could judge each step for yourself. The next step is yours.
 
 ## What was shown, and what was not
 
@@ -57,15 +57,21 @@ checked step by step, is free of contradiction and is rich enough for
 arithmetic has true statements it cannot prove. Each can be proved from
 larger rules, but no one set proves them all. No such
 system can fully vouch for itself. No machine escapes these limits,
-however fast it runs. These are theorems, as firm as anything in
-mathematics.
+however fast it runs, for every computer we know how to build. These are
+theorems, as firm as anything in mathematics.
 
 **Open.** Whether finding is really harder than checking. Nobody knows,
 and nothing in this booklet rests on it.
 
-**A parallel.** That the things we live by most cannot be measured. This
-is not a theorem. It is a pattern that looks like the one in mathematics,
-and chapter 5 showed where the likeness holds and where it breaks.
+**Argued.** That "wrong" cannot be got from measurements alone (chapter
+5), and that the rule "believe only what can be verified" fails its own
+test (chapter 6). These are arguments, not theorems. You may find a flaw
+in them; look for one.
+
+**A parallel.** Proof reaches less far than truth in mathematics, and
+measurement reaches less far than what we live by in life. This is not a
+theorem. It is a likeness of shape, and chapter 5 showed where it holds
+and where it breaks.
 
 **Widely agreed, not proven.** That some truth lies past the reach of
 human understanding. It is not a theorem, but few would deny it.
@@ -94,8 +100,8 @@ between them. What they choose between is not settled by proof at all.
 
 ## Questions to carry
 
-**1. If truth is larger than proof, how do you decide what to trust?**
-Chapter 6 showed that nobody lives by verification alone. So the
+**1. Nobody lives by proof alone. So what do you trust, and why?**
+Chapter 6 argued that nobody lives by verification alone. So the
 question is not whether you trust, but what, and why. Would you accept
 your reasons if someone else gave them to you?
 
@@ -129,8 +135,7 @@ Talk about these questions. Ask them of friends, of teachers, of your
 parents, and of people who disagree with you. Disagree well: listen for
 the strongest form of the other view before you answer it. The Quran
 itself asks its readers, again and again, to reflect on what they see
-around them (Quran 3:190, Quran 3:191). Reflection does not tell you
-where to end up. It only asks you to keep going.
+around them (Quran 3:190). This booklet asks only that.
 
 > **Illustration 7.4 (closing, half page).** Evening, after sunset. Inside a
 > long-distance coach on a highway in Pakistan, a young man of about
