@@ -61,8 +61,25 @@ reading on an instrument.
 You can measure a great deal about cruelty: the pain it causes, the fear
 it leaves behind, the harm it does over years. Every one of those
 measurements tells you what cruelty *does*. On a widely held view, none
-of them tells you that it is *wrong*. To get there, you need one more sentence, such as "causing
-needless suffering is wrong", and that sentence is not a measurement.
+of them tells you that it is *wrong*. To get there, you need one more
+sentence, such as "causing needless suffering is wrong", and that sentence
+is not a measurement.
+
+A plainer example shows the same gap. An inspector puts a standard
+one-kilogram weight on a shopkeeper's scale, and the scale shows 1,050
+grams. For months, every customer who paid for a kilogram has taken home
+about fifty grams less. Now sort what we can say into two lists.
+
+- **Settled by measuring:** the scale reads too high; each customer was
+  given about fifty grams too little; the shopkeeper gained so many rupees
+  from it this month.
+- **Not settled by measuring:** cheating is wrong; the customers deserved
+  the full kilogram; the shopkeeper ought to pay them back.
+
+Every sentence in the first list can be settled with a weight and a
+calculator. No sentence in the second list can. Yet it is the second list
+that makes the first one matter. Without it, the inspector has found a
+number, not a wrong.
 
 Some thinkers answer that "cruelty is wrong" is neither true nor false,
 only a strong feeling that most of us share. It is a serious view, and it
@@ -103,7 +120,7 @@ by itself.
 ## A parallel, not a proof
 
 Until now we stayed inside mathematics, where a statement can be written
-down exactly. Gödel's theorem is about systems of rules for arithmetic. By
+down exactly. (Figures I.4 and I.5 in the introduction draw what follows.) Gödel's theorem is about systems of rules for arithmetic. By
 itself it says nothing about kindness or justice. What this chapter
 offers is a parallel: a similar shape, seen in a different place. Look at
 it, and judge for yourself whether it holds.
