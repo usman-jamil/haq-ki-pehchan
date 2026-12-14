@@ -420,3 +420,27 @@ Redraw only the lower town:
    roofs show their tops and one wall each. The town further back is the
    same view, only smaller.
 ```
+
+---
+
+## After the cut list: illustration 3.7
+
+Cantor was cut from chapter 3 after the review of the full draft, with
+illustrations 3.2 and 3.4 and figures 3.3, 3.5 and 3.6. The chapter's
+puzzle is now a notice on a wall, and it gets one new picture. Paste the
+shared style block first.
+
+```text
+Illustration 3.7 (half width), for chapter 3's puzzle: A notice on a
+wall says: "Every notice on this wall is true." Does it give you any
+reason to trust the wall?
+A notice board in a college corridor in Pakistan, a cork board on a
+plain painted wall, paper notices pinned up in rows. One notice in the
+middle has a bold ink border. A student in shalwar kameez, a cloth bag
+over his shoulder, stands reading it with his head tilted, unconvinced.
+No readable words on any notice. Ink, cream and the soft tints of the
+palette only; no lantern, tick or sun, because the picture is about
+trust, not about finding, checking or truth.
+Save as en/illustrations/ch3/3.7-notice.svg and a 2x PNG, add a row to
+notes/illustrations.md, then commit.
+```

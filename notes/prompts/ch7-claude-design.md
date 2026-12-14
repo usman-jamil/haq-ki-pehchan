@@ -262,3 +262,24 @@ lit windows, the dusk sky), the curtains and the overall palette.
 No sun, no words, no logos, no lantern, tick or sun icon. Only a few faint
 stars.
 ```
+
+---
+
+## After the cut list: figure 7.3
+
+Question 4 (machines) was cut after the review of the full draft, and the
+bookmark moves to the inside back cover. The source
+`en/figures/ch7-bookmark.svg` is redrawn with five questions and a
+shorter card.
+
+```text
+Update figure 7.3, the bookmark (en/illustrations/ch7/7.3-*.png; source
+en/figures/ch7-bookmark.svg). Keep the style exactly. It now has FIVE
+questions, numbered 1 to 5: "What do I trust, and why?"; "Where does
+recognition come from?"; "What do I hold true without proof?"; "What
+might progress be missing?"; "What would change my mind?". The old
+question 4 ("Whose limits: the tools', the builders', or both?") is gone.
+Shorten the card to fit, keeping even spacing, as in the source. It will
+print on the inside back cover. Save over the current files as SVG and
+2x PNG, note the change in notes/illustrations.md, then commit.
+```

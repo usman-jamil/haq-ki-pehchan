@@ -1,0 +1,101 @@
+"""3.7 The notice on the wall (after the cut list: chapter 3's new puzzle).
+
+A notice board in a college corridor. One notice in the middle has a bold
+ink border; a student stands reading it, head tilted, unconvinced. No
+readable words, no lantern, tick or sun: the picture is about trust, not
+about finding, checking or truth.
+"""
+import random
+from lib import *
+
+W, H = 800, 1000
+o = []
+rnd = random.Random(7)
+WALLC = tint(SAFF, .07)
+DADO = tint(TERRA, .14)
+FLOOR = tint(SAFF, .2)
+FRAME = tint(TERRA, .5)
+CORK = tint(TERRA, .27)
+NOTE_LINE = INK20
+CLOTH = tint(TERRA, .2)            # the student's shalwar kameez, a pale terracotta
+BAG = INK75
+
+# ---- corridor: wall, a painted dado band, floor ------------------------------------------
+o.append(rect(0, 0, W, 860, WALLC, stroke='none', sw=0))
+o.append(rect(0, 660, W, 200, DADO, stroke='none', sw=0))
+o.append(line(0, 660, W, 660, sw=2.2))
+o.append(rect(0, 860, W, H - 860, FLOOR, stroke='none', sw=0))
+o.append(line(0, 860, W, 860, sw=2.5))
+for x in (-40, 220, 480, 740):                                  # floor tiles, in perspective
+    o.append(line(x + 60, 860, x - 10, H, stroke=tint(SAFF, .38), sw=2))
+o.append(line(0, 930, W, 930, stroke=tint(SAFF, .38), sw=2))
+# a tube light on the wall above the board, with a soft glow
+o.append(f'<ellipse cx="345" cy="72" rx="230" ry="46" fill="{tint(SAFF, .14)}"/>')
+o.append(rect(215, 62, 260, 14, PAPER, sw=2.4, rx=7))
+o.append(rect(205, 66, 12, 8, INK20, sw=1.6))
+o.append(rect(473, 66, 12, 8, INK20, sw=1.6))
+
+# ---- the notice board --------------------------------------------------------------------
+BX0, BY0, BX1, BY1 = 70, 140, 600, 600
+o.append(rect(BX0 - 16, BY0 - 16, BX1 - BX0 + 32, BY1 - BY0 + 32, FRAME, sw=SW, rx=4))
+o.append(rect(BX0, BY0, BX1 - BX0, BY1 - BY0, CORK, sw=2.4))
+for _ in range(260):                                             # the cork's grain
+    x, y = rnd.uniform(BX0 + 4, BX1 - 4), rnd.uniform(BY0 + 4, BY1 - 4)
+    o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{rnd.choice([1, 1.3, 1.7])}" fill="{tint(TERRA, .4)}" opacity=".55"/>')
+
+
+def notice(cx, cy, w, h, rot, fill=PAPER, border=2, bold=False, pin=TERRA):
+    """a paper notice with lines that stand for text, pinned at the top"""
+    g = f'<g transform="translate({cx},{cy}) rotate({rot})">'
+    g += rect(-w / 2 + 3, -h / 2 + 4, w, h, tint(TERRA, .45), stroke='none', sw=0, extra='opacity=".45"')   # shadow
+    g += rect(-w / 2, -h / 2, w, h, fill, sw=border)
+    top = -h / 2 + 18
+    if bold:                                                     # a heavy heading bar, as a title would be
+        g += rect(-w / 2 + 18, -h / 2 + 22, w - 36, 12, INK75, stroke='none', sw=0, rx=2)
+        top = -h / 2 + 52
+    n = int((h / 2 - 14 - top) // 14) + 1
+    for k in range(n):
+        y = top + k * 14
+        ln = (w - 30) * (.55 if k == n - 1 else rnd.uniform(.78, 1))
+        g += line(-w / 2 + 15, y, -w / 2 + 15 + ln, y, stroke=NOTE_LINE, sw=3)
+    g += circle(0, -h / 2 + 6, 5, pin, sw=1.6)
+    return g + '</g>'
+
+
+# rows of ordinary notices round the edges of the board
+for (cx, cy, w, h, rot, fill, pin) in [
+        (138, 214, 100, 120, -3, PAPER, INK), (252, 206, 92, 104, 2, tint(TERRA, .08), TERRA),
+        (420, 210, 96, 112, -2, PAPER, TERRA), (532, 220, 90, 130, 3, tint(TERRA, .08), INK),
+        (130, 372, 92, 118, 2, tint(TERRA, .08), TERRA), (540, 380, 92, 112, -3, PAPER, TERRA),
+        (140, 520, 104, 100, -2, PAPER, INK), (262, 530, 96, 92, 3, tint(TERRA, .08), INK),
+        (420, 528, 100, 96, -1, PAPER, TERRA), (538, 526, 88, 104, 2, PAPER, INK)]:
+    o.append(notice(cx, cy, w, h, rot, fill, pin=pin))
+# the one in the middle, with a bold ink border
+o.append(notice(336, 368, 150, 164, 0, PAPER, border=6, bold=True, pin=INK))
+
+# ---- the student, reading it, head tilted, unconvinced ------------------------------------
+sx, hy, r = 684, 372, 40
+sh = hy + r * 1.4                                                # shoulder line
+o.append(shalwar(sx, 640, 905, 122, CLOTH))
+# the bag's strap, from his far shoulder across the back, the bag at his hip
+o.append(f'<ellipse cx="{sx + 10}" cy="908" rx="70" ry="10" fill="{tint(SAFF, .38)}" opacity=".6"/>')
+o.append(kameez(sx, sh, 112, 146, 664, CLOTH, skin=SKIN2))
+o.append(limbq(f'M{sx + 40},{sh + 4} Q{sx + 14},{sh + 100} {sx + 62},{sh + 170}', BAG, 9, sw=2))   # strap
+o.append(path(f'M{sx + 40},{sh + 156} L{sx + 96},{sh + 150} Q{sx + 104},{sh + 206} {sx + 94},{sh + 236} '
+              f'L{sx + 44},{sh + 240} Q{sx + 34},{sh + 204} {sx + 40},{sh + 156} Z', fill=BAG, sw=2.6))
+o.append(path(f'M{sx + 44},{sh + 176} Q{sx + 70},{sh + 186} {sx + 98},{sh + 172}', stroke=tint(INK, .5), sw=2))
+# far arm down, hand holding the strap
+o.append(limb([(sx + 48, sh + 14), (sx + 58, sh + 96), (sx + 52, sh + 148)], CLOTH, 22, sw=2.6))
+o.append(hand(sx + 52, sh + 152, 11, SKIN2))
+# near arm bent, fingers at the chin: thinking it over
+o.append(limb([(sx - 48, sh + 14), (sx - 60, sh + 100), (sx - 22, sh + 22)], CLOTH, 21, sw=2.6))
+o.append(hand(sx - 20, hy + r * .98, 11, SKIN2))
+# the head, turned towards the board and tilted
+# one eyebrow raised a little: not yet convinced
+o.append(f'<g transform="rotate(-13 {sx} {hy})">' +
+         head(sx, hy, r, SKIN2, hair='short', expr='think', look=(-1, -.25)) +
+         path(f'M{sx - 25},{hy - 11} Q{sx - 18},{hy - 15} {sx - 9},{hy - 12}', sw=2.2) +
+         path(f'M{sx + 4},{hy - 15} Q{sx + 12},{hy - 21} {sx + 21},{hy - 16}', sw=2.2) + '</g>')
+
+open(OUT + '/3.7-notice.svg', 'w').write(svg(W, H, ''.join(o)))
+print('ok')

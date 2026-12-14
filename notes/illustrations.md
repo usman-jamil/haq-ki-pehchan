@@ -69,6 +69,7 @@ at `draft`.
 | 3.4 | 3 | Illustration | Classroom: students pass slips forward; the teacher fans them out and writes one new slip | half width | sketch |
 | 3.5 | 3 | Figure | The slips as a grid: own-name squares shaded corner to corner, the teacher's slip flipping each one (`ch3-slips.svg`) | half page | draft |
 | 3.6 | 3 | Figure | The three layers; the bridge "Whatever checks out is true" is the border of "checked" itself, which cannot be proved from inside; an eye outside marks "assumed from outside"; "? unknown" between found and checked (`ch3-bridge.svg`) | half page | draft |
+| 3.7 | 3 | Illustration | College notice board; one bordered notice, a student reading it unconvinced (the ch3 puzzle) | half width | sketch |
 | 4.1 | 4 | Illustration | Mobile-phone market: a repairer and a young man studying a phone stuck on a loading circle | full width | sketch |
 | 4.2 | 4 | Figure | How Ulta works: asks the checker about a program reading itself, then does the opposite (`ch4-ulta.svg`) | half page | draft |
 | 4.3 | 4 | Figure | Two kinds of limit: a long but finite list of routes, and a road ending at a barrier (`ch4-two-limits.svg`) | half page | draft |
@@ -85,7 +86,7 @@ at `draft`.
 | 6.4 | 6 | Illustration | An evening mushaira in a courtyard: listeners recognise a poem none of them could have written | half width | dropped (review M8: the human poet argues against the text; the files stay in `en/illustrations/ch6/`) |
 | 7.1 | 7 | Illustration | A college lawn in late afternoon: five students in a loose circle, mid conversation, asking and disagreeing | full width | brief |
 | 7.2 | 7 | Figure | Common ground, two readings: the proven results as a shared base, two equal paths to two readings, "You decide" (`ch7-readings.svg`) | half page | draft |
-| 7.3 | 7 | Figure | Bookmark card with the six questions to carry (`ch7-bookmark.svg`) | small | draft |
+| 7.3 | 7 | Figure | Bookmark card with the five questions to carry (`ch7-bookmark.svg`); moved to the inside back cover; question 4 (machines) cut | small | draft |
 | 7.4 | 7 | Illustration | Evening in a long-distance coach: a young man by the window, a closed booklet on his knee, fields and a canal passing | half page | brief |
 
 ## Review of the chapter 1 sketches
@@ -487,3 +488,10 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 | ID | Verdict | Open |
 | --- | --- | --- |
 | 4.5 | Keep. The pill now matches 2.6 word for word and in style; its leader still ends on the border between "Checked (proved)" and "True", and the short line to "No machine closes this gap" is kept. Moving the pill up into the cream corner was the right way to make room | Minor: the pill's lower-left corner comes very close to True's outer edge, and "closes this gap" runs close to the right margin; check both on a proof |
+
+### After the cut list: illustration 3.7 and figure 7.3
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 3.7 | New, for chapter 3's puzzle (a notice that says every notice on its wall is true). A cork notice board in a terracotta frame on a cream college corridor wall, a tube light above, a painted dado band and a tiled floor. Ten plain paper notices pinned in rows round the edge, and in the middle one larger notice with a bold ink border and a heavy heading bar. A student in a pale terracotta shalwar kameez, an ink cloth bag on his shoulder, stands at the right reading it: head tilted, fingers at his chin, one eyebrow raised. Lines stand for text; no readable words, and no lantern, tick or sun. Drawn by `tools/ch3_illustrations/notice.py` | The student's face is small at half width; check on a proof that "unconvinced" reads |
+| 7.3 | Five questions, numbered 1 to 5; old question 4 ("Whose limits...") removed. The card is shortened from 640 to 580 high with the questions evenly spaced, as in `en/figures/ch7-bookmark.svg`. Style unchanged. It prints on the inside back cover | None |

@@ -42,16 +42,16 @@ def readings():
 
 # ---- 7.3 the bookmark ---------------------------------------------------------------------
 def bookmark():
-    W, H = 300, 640
-    o = [rect(20, 20, 260, 600, PAPER, sw=2.4, rx=18),
+    W, H = 300, 580          # after the cut list: five questions, a shorter card (as the source)
+    o = [rect(20, 20, 260, 540, PAPER, sw=2.4, rx=18),
          circle(150, 52, 9, 'none', sw=2.2),
          text(150, 106, 'Questions to carry', 20, bold=True),
          line(110, 124, 190, 124, sw=2)]
     qs = [('What do I trust,', 'and why?'), ('Where does recognition', 'come from?'),
-          ('What do I hold true', 'without proof?'), ("Whose limits: the tools',", "the builders', or both?"),
+          ('What do I hold true', 'without proof?'),
           ('What might progress', 'be missing?'), ('What would change', 'my mind?')]
     for k, (a, b) in enumerate(qs):
-        y = 172 + k * 76
+        y = 178 + k * 80
         o.append(text(44, y, str(k + 1), 17, NOTE, anchor='start', bold=True))
         o.append(text(66, y, a, 15, anchor='start'))
         o.append(text(66, y + 22, b, 15, anchor='start'))

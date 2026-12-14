@@ -49,14 +49,13 @@ QUESTIONS = [
     ["What do I trust,", "and why?"],
     ["Where does recognition", "come from?"],
     ["What do I hold true", "without proof?"],
-    ["Whose limits: the tools',", "the builders', or both?"],
     ["What might progress", "be missing?"],
     ["What would change", "my mind?"],
 ]
 
 
 def bookmark():
-    b = [f'<rect x="20" y="20" width="260" height="600" rx="16" '
+    b = [f'<rect x="20" y="20" width="260" height="540" rx="16" '
          f'fill="{PAPER}" stroke="{INK}" stroke-width="2"/>',
          f'<circle cx="150" cy="52" r="9" fill="none" stroke="{INK}" '
          f'stroke-width="2"/>',
@@ -64,11 +63,11 @@ def bookmark():
          f'<line x1="60" y1="124" x2="240" y2="124" stroke="{INK}" '
          f'stroke-width="1.5"/>']
     for i, (a, c) in enumerate(QUESTIONS):
-        y = 170 + i * 76
+        y = 176 + i * 80
         b.append(text(44, y, f"{i + 1}", 16, GREY, anchor="start", bold=True))
         b.append(text(64, y, a, 15, anchor="start"))
         b.append(text(64, y + 22, c, 15, anchor="start"))
-    return svg(300, 640, b)
+    return svg(300, 580, b)
 
 
 if __name__ == "__main__":
