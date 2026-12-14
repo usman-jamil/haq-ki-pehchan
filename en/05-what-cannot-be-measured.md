@@ -120,7 +120,8 @@ by itself.
 ## A parallel, not a proof
 
 Until now we stayed inside mathematics, where a statement can be written
-down exactly. (Figures I.4 and I.5 in the introduction draw what follows.) Gödel's theorem is about systems of rules for arithmetic. By
+down exactly. (Figures I.4 and I.5 in the introduction draw what follows.)
+Gödel's theorem is about systems of rules for arithmetic. By
 itself it says nothing about kindness or justice. What this chapter
 offers is a parallel: a similar shape, seen in a different place. Look at
 it, and judge for yourself whether it holds.

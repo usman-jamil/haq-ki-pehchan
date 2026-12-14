@@ -36,7 +36,8 @@ booklet's seven summary diagrams are in the introduction.
 We have come a long way from a route through eight cities, and the steps
 were not all of one kind. Some are proven, one is open, one is a parallel,
 and the last two are different again: you should know that before you
-take them.
+take them. The introduction drew the whole path as seven stepping stones
+(figure I.2); we are now at the sixth and seventh.
 
 ## A rule that fails its own test
 
@@ -48,10 +49,25 @@ verified.
 >
 > Take a few minutes before you read on.
 
-Try. What would you measure? No instrument gives a reading for it. Can
-you prove it? A proof has to start from something already accepted, and
-that starting point would need verifying too, and so on without end. The
-rule cannot be checked by its own standard. So anyone who holds it
+Some rules fail their own test at a glance. A sign in a shop says: "Do
+not believe any sign in this shop." If you obey it, you must not believe
+it, since it is a sign in the shop. A teacher announces: "Never say
+never." The rule breaks itself the moment it is spoken. These are the
+cousins of "this sentence is false" from chapter 2: rules that turn
+round and apply to themselves.
+
+The rule "believe only what can be verified" is quieter, so test it step
+by step.
+
+- **Can it be measured?** What would you measure? No instrument gives a
+  reading for it.
+- **Can it be seen?** You can see clocks, routes and scales. You cannot
+  see that a rule about belief is correct.
+- **Can it be proved?** A proof has to start from something already
+  accepted, as the little game in chapter 2 started from its axiom. That
+  starting point would need verifying too, and so on without end.
+
+The rule cannot be checked by its own standard. So anyone who holds it
 already believes at least one thing that cannot be verified: the rule
 itself.
 
@@ -96,12 +112,16 @@ Many who believe find that step reasonable. That the world can be
 understood at all, and that we recognise worth, meaning and obligation
 and feel them as binding rather than invented, seems to them to point
 beyond us. To them, the edge of our understanding looks less like an
-accident and more like a sign.
+accident and more like a sign. Nor do they place the sign only where
+understanding stops. The order we can understand is as much a sign to
+them as the edge, so the sign does not shrink as knowledge grows.
 
 Many who do not believe see it differently. Our minds, they say, were
 shaped to live in the world, not to grasp all of it, so it is no surprise
 that much lies beyond them. The edge needs no further explanation: it is
-where a finite mind runs out, in a world that simply is.
+where a finite mind runs out, in a world that simply is. And what we do
+understand, they add, is explained by how the world is and how our minds
+came to be; it needs no further source.
 
 Both readings start from the same facts. Mathematics does not choose
 between them.
@@ -112,14 +132,34 @@ The Islamic tradition has long spoken of this edge. What follows is
 offered as one answer, and as a parallel. It is not derived from
 mathematics.
 
+First, the tradition does not ask for belief without reasons. The Quran
+asks those who make a claim to bring their proof (Quran 27:64). It points
+to signs in the sky and the earth, and within people themselves (Quran
+41:53, Quran 51:20 to 51:21). It tells of Ibrahim, who looked at a star,
+then the moon, then the sun, and turned away from each because it set,
+before turning to the One who made them all (Quran 6:75 to 6:79). So the
+question in this booklet's title is not proof against faith. It is
+whether formal proof, the kind met in chapter 2, is the only road to
+recognising what is true.
+
 It speaks of **fitra**, an inborn disposition to recognise the Creator
-(Quran 30:30, Quran 7:172). In chapter 5 we saw that we do not measure
-that cruelty is wrong; we recognise it. Some see a likeness here; the
-likeness is this booklet's, not the tradition's definition.
+(Quran 30:30, Quran 7:172), and says that the soul was given a sense of
+what is wrong and what is right (Quran 91:7 to 91:8). In chapter 5 we saw
+that we do not measure that cruelty is wrong; we recognise it. Some see a
+likeness here.
 
 It speaks of **iman bil-ghayb**, belief in the unseen, in what lies
-beyond what we can see (Quran 2:3). And it says that human knowledge is real, but
-given in measure (Quran 17:85, Quran 2:255).
+beyond what we can see (Quran 2:3). And it says that human knowledge is
+real, but given in measure (Quran 17:85, Quran 2:255).
+
+Last, it draws a line that this booklet has been circling. In the
+tradition, the Creator can be recognised, but not comprehended: no
+vision perceives Him (Quran 6:103), and human knowledge does not
+encompass Him (Quran 20:110). Recognising something without encompassing
+it is what chapters 2 and 5 found on a small scale: a statement
+recognised as true beyond the reach of proof, a wrong recognised without
+any measurement. This too is a likeness, not a derivation, and the
+likeness is this booklet's, not part of the tradition's teaching.
 
 ## What this does not claim
 
