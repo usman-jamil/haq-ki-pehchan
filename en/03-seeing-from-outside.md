@@ -46,9 +46,25 @@ free of contradiction and is rich enough for ordinary arithmetic, it
 cannot prove that it is free of contradiction.
 
 There is a twist. A system that does contain a contradiction can prove
-anything at all, including that it has no contradiction. So among systems
-of this kind, the only ones that can prove they are free of contradiction
-are the ones that are not.
+anything at all, including that it has no contradiction. That sounds
+strange, so here is how it works. Suppose a rulebook lets you prove both
+"it is raining" and "it is not raining". Watch:
+
+1. It is raining. (The rulebook proves this.)
+2. So the sentence "it is raining, or the moon is made of cheese" is true.
+   A sentence joined by "or" is true when either part is true, and the
+   first part is.
+3. It is not raining. (The rulebook proves this too.)
+4. So the first part of the "or" sentence fails, and the second part must
+   hold: the moon is made of cheese.
+
+Nothing in these steps depended on the moon or on cheese. Put any
+sentence there and the same four steps prove it. One contradiction, and
+the rulebook can prove everything, true and false alike, including the
+sentence "this rulebook has no contradiction".
+
+So among systems of this kind, the only ones that can prove they are free
+of contradiction are the ones that are not.
 
 And never contradicting yourself is the least that rules can promise.
 "Never proving anything false" promises more. If the rules cannot prove
@@ -63,9 +79,22 @@ A wall clock cannot tell you whether it is right. Whatever it shows about
 itself is just another reading of the same clock. To check it, you need
 something outside it: another clock, or the time announced on the radio.
 
-With a clock this is obvious. With the rules of mathematics it was not
-obvious at all. The rules can talk about themselves, yet they still cannot
-vouch for themselves.
+Everyday life is full of the same pattern.
+
+- A man tells you, "I always tell the truth." A truthful man would say
+  those words, and so would a liar. The words alone cannot tell you which
+  one you are talking to.
+- A student marks her own exam and gives herself full marks. The marks
+  may even be right. But nobody, including the student, learns from them
+  whether they are right. For that, someone else has to read the paper.
+
+You have already met this in chapter 2. The little game could never
+write 10, and that was true, but the game could not say so. We saw it
+from outside.
+
+With a clock or an exam this is obvious. With the rules of mathematics it
+was not obvious at all. The rules can talk about themselves, yet they
+still cannot vouch for themselves.
 
 So how did we see, in chapter 2, that Gödel's statement is true? We stood
 outside the rules and assumed that they never prove anything false. From
@@ -85,6 +114,9 @@ claims only this: from inside, no such system can fully certify itself.
 
 > **Puzzle.** A notice on a wall says: "Every notice on this wall is
 > true." Does it give you any reason to trust the wall? What would?
+>
+> Hint: picture two walls. On the first, every notice is true. On the
+> second, some notices are false. Could this notice hang on both?
 
 ## What this does not say
 
@@ -101,7 +133,8 @@ trust never comes from the rules vouching for themselves.
 
 In chapter 1 we said: whatever checks out is true. For the rules of
 arithmetic, if they are free of contradiction, that sentence is one they
-cannot prove about themselves. We rely on it from outside. That is a
+cannot prove about themselves. We rely on it from outside: this is the
+bridge drawn in figure I.3 of the introduction. That is a
 limit of proof, not of understanding.
 
 Today many people hope that AI, given enough speed and data, will one day
