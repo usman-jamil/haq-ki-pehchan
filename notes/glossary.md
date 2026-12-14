@@ -35,6 +35,15 @@ confirm.
 | cruelty | ظلم (?) | بے رحمی is the alternative; ظلم also means injustice |
 | means and ends | ذرائع اور مقاصد | |
 | a parallel (not a proof) | مماثلت (?) | Never دلیل or ثبوت in this sense |
+| verify, verified | تصدیق کرنا، تصدیق شدہ (?) | "Believe only what can be verified" in ch5 and ch6; check against جانچنا (checking an answer) so the two stay apart |
+| beyond comprehension | فہم سے ماورا (?) | Ch6 only (wording rule); always marked as a step of faith |
+| a step of faith | ایمان کا قدم (?) | |
+| fitra | فطرت | |
+| revelation | وحی | |
+| iman bil-ghayb | ایمان بالغیب | |
+| Iblis | ابلیس | |
+| Creator | خالق | |
+| mushaira | مشاعرہ | Illustration 6.4 only |
 | consistent (of a system) | (?) | Needs a proofreader's choice. Ch2 says "free of contradiction", which may suggest تضاد سے پاک (?) |
 | verify | تصدیق کرنا | |
 | the unseen | غیب | |
