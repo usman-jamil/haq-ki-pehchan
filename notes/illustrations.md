@@ -467,3 +467,11 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 | 2.6 | The ink pill that read "proven gap" now reads, on two lines, "No one set of rules" / "reaches all of it", as in `en/figures/ch2-three-layers.svg`. It is wider (156 x 46) and sits higher in the cream corner, its lower-left corner 15 px clear of the True ellipse; the leader still runs to the dot on the border between Checked and True. Everything else is unchanged. The figure now has an SVG, `en/illustrations/ch2/2.6-three-layers.svg`, drawn by `tools/ch2_illustrations/three_layers.py` from the Chapter 2 canvas artboard (also updated); it loads Noto Sans from Google Fonts, as the canvas did | None |
 | 6.2 | Seven stones, as in `en/figures/ch6-path.svg`: 1 "Unproven" (ink outline); 2 to 4 "Proven" (solid ink); 5 "A parallel" (dashed); 6 "Some truth is beyond comprehension", "Widely agreed" (dash-dot), on an ordinary ink-tint stone before the gap; 7 "This could point to a Creator", "A step of faith" (dotted), on the cream stone with a dashed outline after the gap. Ink only; the five kinds of standing differ by outline. Stone 7 is plain, no glow. The figure is wider (1180) to hold seven stones at the same size; new caption | None |
 | 6.3 | Only the label on the right: "Beyond comprehension:" (bold), "not a theorem,", "but hard to deny". Same leader and dot on the dashed edge of True | None |
+
+### Review of 2.6, 6.2 and 6.3 after the full-draft review
+
+| ID | Verdict | Open |
+| --- | --- | --- |
+| 2.6 | Keep. "No one set of rules / reaches all of it" on two lines, the pill clear of every boundary, its leader ending on the border between "Checked (proved)" and "True" | Figure 4.5 still says "proven gap" (the review named only 2.6). It reads correctly in chapter 4, but the two figures now name the same gap differently; align 4.5 if the author wants them to match |
+| 6.2 | Keep. Seven stones in the right order; "Widely agreed" (dash-dot) before the gap and "A step of faith" (dotted) after it; five standings told apart by shape, ink only; stone 7 plain; caption as in the source | None |
+| 6.3 | Keep. Only the right-hand label changed, to "Beyond comprehension: / not a theorem, / but hard to deny" | None |
