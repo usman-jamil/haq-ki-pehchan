@@ -529,3 +529,11 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 | 4.3 | The subtitles and "gets this far" notes, the shaded route cards and the road read as neutral grey: they were ink faded towards the warm paper with `tint()`. They are now ink lightened with its blue kept (`ink_light()` in `tools/ch4_illustrations/figures.py`, as in 3.7): notes #384F7F, cards and road #CDD6E9. Only 4.3 changes; 4.2 and 4.5 keep their colours | Checked below |
 | 4.2 | Checked after 4.3: the four shaded boxes (top, the two outcomes, the bottom line) were `tint(INK, .1)`, #E5E2DB, and read as grey. They now use the same pale ink blue as 4.3, #CDD6E9. Nothing else changed | None |
 | 4.5 | Checked after 4.3: no faded ink; every fill is a green, terracotta or saffron tint. Unchanged | None |
+
+### Review of 2.6, 4.2 and 4.3 after the should-fix items
+
+| ID | Verdict | Open |
+| --- | --- | --- |
+| 2.6 | Keep. The inner label reads "Found quickly", with the lantern beside it, both centred in the inner region and clear of its border and of the "?" marker. Everything else unchanged | None |
+| 4.3 | Keep. Headings "Limits of time" and "Limits that time does not touch", centred and clear of the panel edges; the greys are now ink tints | None |
+| 4.2 | Keep. Only the greys changed, to ink tints; wording and layout unchanged | None |
