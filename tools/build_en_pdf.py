@@ -48,6 +48,10 @@ def picture(brief):
     ch, n, size = m.groups()
     files = glob.glob(os.path.join(ROOT, "en", "illustrations", f"ch{ch}",
                                    f"{ch}.{n}-*.png"))
+    if not files:
+        # Not drawn yet: a placeholder keeps the page count honest.
+        return (f'<figure><div class="todo">{ch}.{n}: to be drawn</div>'
+                f'<figcaption>{ch}.{n}</figcaption></figure>')
     if len(files) != 1:
         sys.exit(f"no single picture for {ch}.{n}: {files}")
     width = "60%"
@@ -106,12 +110,12 @@ def convert(lines):
 
 
 def split(path):
-    """Return (title, body lines, answers lines, reading lines)."""
+    """Return (body lines, answers lines, reading lines, back lines)."""
     text = open(path, encoding="utf-8").read()
     text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
     text = re.sub(r"^Status:.*$", "", text, flags=re.M)
     parts = re.split(r"^(## .*)$", text, flags=re.M)
-    body, answers, reading = [parts[0]], [], []
+    body, answers, reading, back = [parts[0]], [], [], []
     for head, content in zip(parts[1::2], parts[2::2]):
         if head.startswith("## Claims to verify"):
             continue
@@ -119,10 +123,13 @@ def split(path):
             answers.append(content)
         elif head.startswith("## Further reading"):
             reading.append(content)
+        elif head.startswith("## Inside back cover"):
+            back.append(content)
         else:
             body.append(head + content)
     lines = "".join(body).split("\n")
-    return lines, "".join(answers).split("\n"), "".join(reading).split("\n")
+    return (lines, "".join(answers).split("\n"),
+            "".join(reading).split("\n"), "".join(back).split("\n"))
 
 
 CSS = """
@@ -149,6 +156,9 @@ figcaption { font: 7pt Helvetica, Arial, sans-serif; color: #8a8f9c;
               justify-content: center; text-align: center; font-style: italic;
               font-size: 12pt; break-before: page; padding: 0 12mm; }
 .about { break-before: page; }
+.back { break-before: page; }
+.todo { height: 45mm; border: 1px dashed #1E2A44; display: flex;
+        align-items: center; justify-content: center; font-style: italic; }
 .about h2 { margin-top: 0; }
 .cover .note { font: 8pt Helvetica, Arial, sans-serif; color: #8a8f9c;
                margin-top: 30pt; }
@@ -167,7 +177,7 @@ small grey type are for reviewers and will not be printed.</div>
 
 def front_matter():
     """The dedication page, then the note on how the booklet was written."""
-    lines, _, _ = split(os.path.join(ROOT, "en", "front-matter.md"))
+    lines = split(os.path.join(ROOT, "en", "front-matter.md"))[0]
     text = "\n".join(lines)
     out = []
     for section in re.split(r"^## ", text, flags=re.M)[1:]:
@@ -183,9 +193,11 @@ def front_matter():
 
 def main():
     os.makedirs(os.path.join(OUT, "en"), exist_ok=True)
-    parts, answers, reading = [COVER, front_matter()], [], []
+    parts, answers, reading, back = [COVER, front_matter()], [], [], []
     for path in sorted(glob.glob(os.path.join(ROOT, "en", "0*.md"))):
-        lines, ans, rd = split(path)
+        lines, ans, rd, bk = split(path)
+        if any(l.strip() for l in bk):
+            back.append(convert(bk))
         parts.append(convert(lines))
         if any(l.strip() for l in ans):
             title = next(l for l in lines if l.startswith("# "))[2:]
@@ -196,6 +208,8 @@ def main():
                                     or not l.strip()]))
     parts.append("<h1>Answers</h1>" + "\n".join(answers))
     parts.append("<h1>Further reading</h1>" + "\n".join(reading))
+    # Inside back cover: the bookmark, on a page of its own.
+    parts.extend(f'<section class="back">{b}</section>' for b in back)
     doc = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
            f'<title>Haq ki Pehchan: English draft</title>'
            f'<style>{CSS}</style></head><body>{"".join(parts)}'
