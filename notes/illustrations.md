@@ -475,3 +475,9 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 | 2.6 | Keep. "No one set of rules / reaches all of it" on two lines, the pill clear of every boundary, its leader ending on the border between "Checked (proved)" and "True" | Figure 4.5 still says "proven gap" (the review named only 2.6). It reads correctly in chapter 4, but the two figures now name the same gap differently; align 4.5 if the author wants them to match |
 | 6.2 | Keep. Seven stones in the right order; "Widely agreed" (dash-dot) before the gap and "A step of faith" (dotted) after it; five standings told apart by shape, ink only; stone 7 plain; caption as in the source | None |
 | 6.3 | Keep. Only the right-hand label changed, to "Beyond comprehension: / not a theorem, / but hard to deny" | None |
+
+### After the review: figure 4.5
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 4.5 | The ink pill that read "proven gap" now reads, on two lines, "No one set of rules" / "reaches all of it", styled like the pill in 2.6 (156 x 46, 13 px bold), as in `en/figures/ch4-ai-layers.svg`. Too tall for the saffron band, it moves up into the cream corner outside True, its lower-left corner clear of True's edge; its leader still runs to the dot on the border between Checked and True, and a short line still joins it to "No machine closes this gap", which moves right to sit beside it. Everything else unchanged | None |

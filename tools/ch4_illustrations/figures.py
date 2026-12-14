@@ -143,16 +143,20 @@ def ai_layers():
     o.append(circle(lx, ly, 4.5, TERRA, stroke='none', sw=0))
     o.append(text(618, 368, 'AI widens', 16, TERRA, anchor='start', bold=True))
     o.append(text(618, 389, 'what we find', 16, TERRA, anchor='start', bold=True))
-    # the proven gap pill on the Checked / True border, unchanged from 2.6
-    o.append(rect(452, 104, 116, 28, INK, stroke='none', sw=0, rx=14))
-    o.append(text(510, 123, 'proven gap', 14, PAPER, bold=True))
+    # the pill for the gap between Checked and True, two lines as in 2.6 after the review.
+    # It sits in the cream corner outside True: its lower-left corner (530, 108) is about
+    # 20 px clear of True's edge, which at y = 108 is at x = 300 + 282 * sqrt(1 - (142/212)^2), about 509
+    PX, PY, PW, PH = 530, 62, 156, 46
+    o.append(rect(PX, PY, PW, PH, INK, stroke='none', sw=0, rx=14))
+    o.append(text(PX + PW / 2, PY + 19, 'No one set of rules', 13, PAPER, bold=True))
+    o.append(text(PX + PW / 2, PY + 36, 'reaches all of it', 13, PAPER, bold=True))
     t = math.radians(60)
     gx, gy = 300 + 200 * math.cos(t), 285 - 150 * math.sin(t)
-    o.append(line(480, 132, gx, gy, sw=2))
+    o.append(line(PX + 40, PY + PH, gx, gy, sw=2))
     o.append(circle(gx, gy, 4.5, INK, stroke='none', sw=0))
-    o.append(line(568, 118, 612, 118, sw=1.6))
-    o.append(text(618, 114, 'No machine', 16, anchor='start', bold=True))
-    o.append(text(618, 135, 'closes this gap', 16, anchor='start', bold=True))
+    o.append(line(PX + PW, PY + PH / 2, 706, PY + PH / 2, sw=1.6))
+    o.append(text(712, PY + PH / 2 - 4, 'No machine', 16, anchor='start', bold=True))
+    o.append(text(712, PY + PH / 2 + 17, 'closes this gap', 16, anchor='start', bold=True))
     return fig_svg(W, H, ''.join(o))
 
 
