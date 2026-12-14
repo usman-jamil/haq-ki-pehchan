@@ -218,3 +218,10 @@ canvas artboards updated. No change to 4.2, 4.3 or 4.5.
 | --- | --- | --- |
 | 4.1 | Phone now real size in the repairer's raised hand, its screen shown enlarged in a round inset bubble joined by a thin ink line; inside, only the ring of ink dots. Both men at the same size and natural proportions: the repairer's other hand rests on the glass, the customer stands at the counter's end facing him, near hand on the counter, far arm relaxed. Counter shortened to make room | The customer stands at the end of the counter rather than behind it, so both faces stay visible. The repairer's eyebrows are hidden under the loupe band; his face reads calm rather than curious |
 | 4.4 | Pole moved to the boy's right, held in both hands, clear of his face. The woman's shawl is terracotta over a cream kameez. The disc behind the lantern is replaced by a soft saffron glow that fades out over the wall | The boy's upper arm on the pole is long; minor |
+
+### Review of chapter 4 round 2
+
+| ID | Verdict | Still open |
+| --- | --- | --- |
+| 4.1 | Keep. The phone is real size and the inset bubble makes the loading circle read at once; both men now match in size, with faces clear. Leaving the customer at the end of the counter is fine | One small fix: the background shopper stands just under the repairer's raised elbow and, at that size, looks like a doll standing on the counter. Move him to the far end of the passage or remove him |
+| 4.4 | Keep. The pole is clear of the boy's face, the shawl is terracotta, and the glow fades softly. The two pools and their rims carry the idea | The boy's arm on the pole is long (noted above); minor |
