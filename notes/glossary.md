@@ -23,6 +23,12 @@ confirm.
 | subset | ذیلی سیٹ (?) | |
 | infinity | لامتناہی (?) | |
 | theorem | مسئلۂ اثباتی (?) | Many texts simply use تھیورم |
+| program | پروگرام | |
+| to finish (of a program) | مکمل ہونا (?) | "Will it ever finish?" |
+| loop (for ever) | چکر (?) | "goes round in a loop for ever": ہمیشہ چکر میں گھومتا رہے |
+| perfect checker | کامل جانچنے والا (?) | Ch4 puzzle |
+| Ulta (the contrary program) | اُلٹا | Name of the program in ch4; keep as a name |
+| undecidable | ناقابلِ فیصلہ (?) | Ch4 avoids the word in the text; for notes and answers |
 | consistent (of a system) | (?) | Needs a proofreader's choice. Ch2 says "free of contradiction", which may suggest تضاد سے پاک (?) |
 | verify | تصدیق کرنا | |
 | the unseen | غیب | |

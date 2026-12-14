@@ -65,6 +65,11 @@ at `draft`.
 | 3.4 | 3 | Illustration | Classroom: students pass slips forward; the teacher fans them out and writes one new slip | half width | sketch |
 | 3.5 | 3 | Figure | The slips as a grid: own-name squares shaded corner to corner, the teacher's slip flipping each one (`ch3-slips.svg`) | half page | draft |
 | 3.6 | 3 | Figure | The three layers; the bridge "Whatever checks out is true" is the border of "checked" itself, which cannot be proved from inside; an eye outside marks "assumed from outside"; "? unknown" between found and checked (`ch3-bridge.svg`) | half page | draft |
+| 4.1 | 4 | Illustration | Mobile-phone market: a repairer and a young man studying a phone stuck on a loading circle | full width | brief |
+| 4.2 | 4 | Figure | How Ulta works: asks the checker about a program reading itself, then does the opposite (`ch4-ulta.svg`) | half page | draft |
+| 4.3 | 4 | Figure | Two kinds of limit: a long but finite list of routes, and a road ending at a barrier (`ch4-two-limits.svg`) | half page | draft |
+| 4.4 | 4 | Illustration | Village courtyard at night: a small oil lamp and a lantern held high; the larger circle of light has a longer edge | half width | brief |
+| 4.5 | 4 | Figure | The three layers: "found" grown by AI, the proven gap unchanged (`ch4-ai-layers.svg`) | half page | draft |
 
 ## Review of the chapter 1 sketches
 
