@@ -151,23 +151,12 @@ offered as one answer, and as a parallel. It is not derived from
 mathematics.
 
 It speaks of **fitra**, an inborn capacity to recognise truth
-(Quran 7:172). In chapter 5 we saw that we do not measure that cruelty is wrong;
-we recognise it.
-
-It speaks of revelation as something shown to us, which people could not
-have produced, yet can recognise (Quran 2:23, Quran 4:82). Here too there
-is a parallel with chapter 1: recognising is not the same as producing.
+(Quran 7:172). In chapter 5 we saw that we do not measure that cruelty
+is wrong; we recognise it.
 
 It speaks of **iman bil-ghayb**, trust in what lies beyond what we can
 see and verify (Quran 2:3). And it says that human knowledge is real, but
 given in measure (Quran 17:85, Quran 2:255).
-
-> **Illustration 6.4 (half width).** A small evening mushaira in a
-> courtyard: a string of bulbs, people sitting on durries and a few
-> chairs. An old poet in a sherwani recites, one hand raised. Among the
-> listeners, a young woman in dupatta has closed her eyes, moved; a young
-> man beside her leans forward. None of them could have written the poem;
-> all of them recognise it. No words, no religious symbols.
 
 ## What this does not claim
 

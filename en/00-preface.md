@@ -27,9 +27,9 @@ them.
 
 Why not? There are many possible reasons, and this booklet looks at only
 one. Perhaps we are missing something very fundamental. It is easy to come
-to trust only what can be verified, and to dismiss whatever cannot be. But
-if the most rigorous science we have has shown that truth reaches further
-than proof, then that habit of mind deserves to be examined.
+to trust only what can be verified, and to dismiss whatever cannot be.
+Mathematics cannot settle whether that habit is right. But what it shows
+about truth and proof gave me a reason to look at the habit again.
 
 As a Muslim, I could not help placing this beside what I already believe:
 that we are born able to recognise truth, that we are asked to believe in

@@ -39,11 +39,11 @@ confirm.
 | beyond comprehension | فہم سے ماورا (?) | Ch6 only (wording rule); always marked as a step of faith |
 | a step of faith | ایمان کا قدم (?) | |
 | fitra | فطرت | |
-| revelation | وحی | |
+| revelation | وحی | No longer used in the English (ch6 paragraph cut) |
 | iman bil-ghayb | ایمان بالغیب | |
 | Iblis | ابلیس | No longer used in the English (ch6 passage cut) |
 | Creator | خالق | |
-| mushaira | مشاعرہ | Illustration 6.4 only |
+| mushaira | مشاعرہ | Illustration 6.4 only (dropped) |
 | common ground | مشترک بنیاد (?) | Figure 7.2 |
 | reading (an interpretation) | تعبیر (?) | "Two readings" of the same limits, figure 7.2 |
 | reflect, reflection | غور و فکر | Ch7; the Quranic sense of تفکر may suit, proofreaders to choose |

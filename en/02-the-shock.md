@@ -170,10 +170,6 @@ Results this surprising are easy to stretch. Three warnings:
   in mathematics, truth is larger than what any one set of rules can
   prove.
 
-Still, that one thing is worth a moment's thought outside mathematics.
-Many of us now trust only what can be checked. Yet in the most exact
-subject we have, checking does not reach every truth.
-
 But look again at the case argument. We said the statement is true *if the
 rules never prove anything false*. How do we know that about our rules?
 Can the rules prove it about themselves?

@@ -1,10 +1,11 @@
 # Review of the English draft
 
-**Applied (14 December 2026):** M3, M5, M6, M7, M9, M10, then M1 and M2.
+**Applied (14 December 2026):** M3, M5, M6, M7, M9, M10, then M1 and M2,
+then M4 and M8: all ten must-fix items.
 For M10 the author added: never be critical or dismissive of the West or
 of people who do not believe (now in `CLAUDE.md`, rule 3). M2 changed
-rule 6 and steps E and F in `OUTLINE.md`. Not yet decided: M4, M8, the S
-and C items, and the cut list.
+rule 6 and steps E and F in `OUTLINE.md`. Not yet decided: the S and C
+items, and the cut list.
 
 Reviewer: Claude (Fable 5.2), 14 December 2026.
 Read: `build/en/book.html`, the 54-page PDF (page images and the
