@@ -126,7 +126,8 @@ def eye(x, y):
 
 
 def bridge():
-    """Figure 3.6: the three layers; the bridge is the border of "checked"."""
+    """Introduction figure I.3 (was 3.6): the three layers; the bridge is the
+    border of "checked". Labels match figure 2.6 ("Found quickly")."""
     b = []
     cx = 300
     b.append(f'<ellipse cx="{cx}" cy="250" rx="280" ry="210" '
@@ -139,8 +140,8 @@ def bridge():
     b.append(text(cx - 88, 182, "Checked (proved)", 19, GREEN, "start", True))
     b.append(f'<ellipse cx="{cx}" cy="330" rx="100" ry="70" '
              f'fill="{TERRACOTTA_TINT}" stroke="{TERRACOTTA}" stroke-width="3"/>')
-    b.append(lantern(cx - 30, 328))
-    b.append(text(cx - 12, 336, "Found", 19, TERRACOTTA, "start", True))
+    b.append(lantern(cx - 80, 328))
+    b.append(text(cx - 62, 335, "Found quickly", 16, TERRACOTTA, "start", True))
     # "?" on the border between found and checked, as in figure 2.6.
     b.append(f'<circle cx="{cx + 87}" cy="295" r="16" fill="{PAPER}" '
              f'stroke="{INK}" stroke-width="2"/>')
