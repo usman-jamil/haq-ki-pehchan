@@ -61,4 +61,4 @@ places from Pakistan.
 | 4 | Can AI escape? | draft | no | no | no |
 | 5 | What cannot be measured | draft | no | no | no |
 | 6 | The turn | draft | no | no | no |
-| 7 | Open questions | outline | no | no | no |
+| 7 | Open questions | draft | no | no | no |

@@ -44,6 +44,11 @@ confirm.
 | Iblis | ابلیس | |
 | Creator | خالق | |
 | mushaira | مشاعرہ | Illustration 6.4 only |
+| common ground | مشترک بنیاد (?) | Figure 7.2 |
+| reading (an interpretation) | تعبیر (?) | "Two readings" of the same limits, figure 7.2 |
+| reflect, reflection | غور و فکر | Ch7; the Quranic sense of تفکر may suit, proofreaders to choose |
+| questions to carry | ساتھ لے جانے والے سوال (?) | Ch7 heading and bookmark; a smoother phrase welcome |
+| further reading | مزید مطالعہ | |
 | consistent (of a system) | (?) | Needs a proofreader's choice. Ch2 says "free of contradiction", which may suggest تضاد سے پاک (?) |
 | verify | تصدیق کرنا | |
 | the unseen | غیب | |

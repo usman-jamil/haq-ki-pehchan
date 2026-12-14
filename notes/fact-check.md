@@ -75,3 +75,9 @@ deleted.
 | F61 | 6 | The rule "believe only what can be verified" cannot itself be verified by its own standard | unverified | | The standard self-refutation objection to verificationism (the verification principle of the logical positivists). Ch6 states it without naming the school |
 | F62 | 6 | The Islamic tradition does not reject reasoning; it asks for it | unverified | | Proofreaders to confirm the wording; no ayah cited in the text |
 | F63 | 6 | Mathematics does not prove the existence of Allah; a naturalist can read the same limits differently | unverified | | Statement of the booklet's own limit, matching the preface; no source needed beyond rule 1, logged so the proofreaders see the wording |
+| F64 | 7 | Quran 3:190 and 3:191 ask readers to reflect on what they see around them (the creation of the heavens and the earth, the alternation of night and day) | unverified | | Proofreaders to confirm. Cited by reference only; no translation is printed |
+| F65 | 7 | Ernest Nagel and James R. Newman, *Gödel's Proof*, first published 1958 | unverified | | Check year, publisher, and whether a local edition or Urdu translation exists |
+| F66 | 7 | Raymond Smullyan, *Forever Undecided: A Puzzle Guide to Gödel*, 1987 | unverified | | Check year and publisher |
+| F67 | 7 | Lance Fortnow, *The Golden Ticket: P, NP, and the Search for the Impossible*, 2013 | unverified | | Check year and publisher |
+| F68 | 7 | Charles Petzold, *The Annotated Turing*, 2008, explains Turing's 1936 paper line by line | unverified | | Check year and publisher |
+| F69 | 7 | Al-Ghazali, *Al-Munqidh min al-Dalal* (Deliverance from Error), an account of his search for certainty and the limits of the senses and reason, available in Urdu translation | unverified | | Name a specific Urdu translation (translator, publisher) for the reading page |
