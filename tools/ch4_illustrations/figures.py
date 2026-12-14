@@ -70,8 +70,8 @@ def ulta():
 def two_limits():
     W, H = 860, 370
     o = []
-    for x0, title, sub in ((20, 'Limits time can fix', '30 cities: a finite list of routes'),
-                           (440, 'Limits time cannot fix', 'A perfect checker')):
+    for x0, title, sub in ((20, 'Limits of time', '30 cities: a finite list of routes'),
+                           (440, 'Limits that time does not touch', 'A perfect checker')):
         o.append(rect(x0, 20, 400, 330, PAPER, sw=2.2, rx=16))
         o.append(text(x0 + 200, 56, title, 19, bold=True))
         o.append(text(x0 + 200, 80, sub, 15, NOTE))
