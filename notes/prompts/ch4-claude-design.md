@@ -303,3 +303,26 @@ the buffalo, the two pools of light and their rims, which work well.
 3. Remove the hard round disc behind the lantern. Keep a soft saffron
    glow that fades into the light on the ground.
 ```
+
+---
+
+## After review: figure 4.5 label
+
+Figure 2.6 was relabelled after the review of the full draft (M6 in
+`notes/reviews/fable-review-en-draft.md`); figure 4.5 now matches it. The
+source `en/figures/ch4-ai-layers.svg` is redrawn.
+
+```text
+Update figure 4.5 (en/illustrations/ch4/4.5-ai-layers.png; source
+en/figures/ch4-ai-layers.svg). Keep everything exactly as it is except
+one label, so that it matches figure 2.6
+(en/illustrations/ch2/2.6-three-layers.png).
+The ink pill that reads "proven gap" now reads, on two lines, "No one set
+of rules" / "reaches all of it", styled exactly like the pill in 2.6.
+Make it wide enough for both lines. Keep its leader line to the border
+between "Checked (proved)" and "True", keep the line from the pill to the
+label "No machine closes this gap" on the right, and keep the pill clear
+of every boundary line.
+Save over the current files as SVG and 2x PNG, note the change in
+notes/illustrations.md, then commit.
+```

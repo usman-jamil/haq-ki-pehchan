@@ -176,8 +176,9 @@ between truth and proof.
 > `en/figures/ch4-ai-layers.svg`. The "Found" region has grown: its old
 > border is a faint dashed line, its new border a firm terracotta line,
 > with small arrows pushing outwards, labelled "AI widens what we find".
-> "Checked (proved)" and "True" are unchanged, with the "proven gap"
-> marker from figure 2.6, labelled "No machine closes this gap". The "?
+> "Checked (proved)" and "True" are unchanged, with the marker from
+> figure 2.6, "No one set of rules reaches all of it", labelled "No
+> machine closes this gap". The "?
 > unknown" marker stays on the border between Found and Checked.
 
 So far every limit has been inside mathematics, where a statement can at

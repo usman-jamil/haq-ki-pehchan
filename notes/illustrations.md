@@ -73,7 +73,7 @@ at `draft`.
 | 4.2 | 4 | Figure | How Ulta works: asks the checker about a program reading itself, then does the opposite (`ch4-ulta.svg`) | half page | draft |
 | 4.3 | 4 | Figure | Two kinds of limit: a long but finite list of routes, and a road ending at a barrier (`ch4-two-limits.svg`) | half page | draft |
 | 4.4 | 4 | Illustration | Village courtyard at night: a small oil lamp and a lantern held high; the larger circle of light has a longer edge | half width | sketch |
-| 4.5 | 4 | Figure | The three layers: "found" grown by AI, the proven gap unchanged (`ch4-ai-layers.svg`) | half page | draft |
+| 4.5 | 4 | Figure | The three layers: "found" grown by AI, the gap to "true" unchanged and labelled as in 2.6 (`ch4-ai-layers.svg`; relabelled to match 2.6) | half page | draft |
 | 5.1 | 5 | Illustration | Hospital ward at night: a bedside monitor measuring an old man's pulse, and a young woman holding his hand | full width | sketch |
 | 5.2 | 5 | Figure | Two columns: measured readings, and things lived by with no instrument (`ch5-measured.svg`) | half page | draft |
 | 5.3 | 5 | Illustration | A student's desk of measuring instruments around a blank card ("Cruelty is wrong") | half width | sketch |

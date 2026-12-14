@@ -172,13 +172,14 @@ def ai_layers():
              f'stroke="{INK}" stroke-width="2"/>')
     b.append(text(cx + 132, 292, "?", 20, bold=True))
     b.append(text(cx + 154, 291, "unknown", 15, anchor="start"))
-    # The proven gap, as in figure 2.6, set outside on the right.
-    b.append(f'<rect x="{cx + 150}" y="112" width="112" height="26" rx="13" '
+    # The gap between checked and true, labelled as in figure 2.6.
+    b.append(f'<rect x="{cx + 120}" y="102" width="166" height="46" rx="12" '
              f'fill="{INK}"/>')
-    b.append(text(cx + 206, 130, "proven gap", 14, PAPER, bold=True))
-    b.append(f'<line x1="{cx + 175}" y1="138" x2="{cx + 158}" y2="197" '
+    b.append(text(cx + 203, 121, "No one set of rules", 13, PAPER, bold=True))
+    b.append(text(cx + 203, 139, "reaches all of it", 13, PAPER, bold=True))
+    b.append(f'<line x1="{cx + 175}" y1="148" x2="{cx + 158}" y2="197" '
              f'stroke="{INK}" stroke-width="2"/>')
-    b.append(f'<line x1="{cx + 262}" y1="125" x2="636" y2="125" '
+    b.append(f'<line x1="{cx + 286}" y1="125" x2="636" y2="125" '
              f'stroke="{INK}" stroke-width="1.5"/>')
     b.append(text(640, 121, "No machine", 15, anchor="start", bold=True))
     b.append(text(640, 141, "closes this gap", 15, anchor="start", bold=True))
