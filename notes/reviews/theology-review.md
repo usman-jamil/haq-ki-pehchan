@@ -5,7 +5,7 @@ concerns regarding the theology of the book. I want this to be coherent.").
 Read: `en/00` to `en/07` as they stood at 765299e, `OUTLINE.md`,
 `CLAUDE.md`, `notes/reviews/fable-review-en-draft.md`. Quran references
 were checked against the Sahih International translation on
-corpus.quran.com (rows F70 to F92 in `notes/fact-check.md`); the
+corpus.quran.com (rows F70 to F81 in `notes/fact-check.md`); the
 proofreaders still confirm each one.
 
 Items marked **applied** were changed in the same PR. Items marked
@@ -88,7 +88,7 @@ derivation, and it is marked as one.
 Applied: the introduction sets out recognising vs proving vs
 comprehending as the booklet's thread; chapter 6's Islamic section adds
 the recognised-not-comprehended point with 6:103 and 20:110 (the
-pronoun in 20:110 is for the proofreaders to confirm, F84).
+pronoun in 20:110 is for the proofreaders to confirm, F81).
 
 ## 4. "God of the gaps" (applied in ch6)
 
@@ -126,8 +126,8 @@ if the lean is in the *voice* and the fairness is in the *argument*:
   hopes. It now does, implicitly, through al-Haqq and the Quran's own
   invitation to look and reflect.
 - Chapters 1 to 7 are the argument. There, the believer's and the
-  naturalist's readings stay the same size (figure 7.2 still draws them
-  equal). If the argument itself leaned, the sceptical reader would be
+  naturalist's readings stay the same size (figure I.7, the readings
+  diagram, still draws them equal). If the argument itself leaned, the sceptical reader would be
   right to stop trusting it.
 
 The Quran supports this split. It states its own truth plainly and also
@@ -181,7 +181,7 @@ three senses of "truth" (see item 1).
 ## Tensions left open for the author
 
 1. **Equal room vs the lean.** Kept as in item 6. If you want the
-   chapters themselves to lean, say so and figure 7.2 changes.
+   chapters themselves to lean, say so and figure I.7 (the readings diagram) changes.
 2. **Title answer.** The booklet still gives no verdict on its title
    question (rule 5). The preface now says what the author himself
    believes, implicitly. If you want the last page of chapter 7 to say it
@@ -189,4 +189,5 @@ three senses of "truth" (see item 1).
 3. **"Beyond comprehension" in the introduction.** Rule 6 kept that
    phrase to chapter 6. The introduction now previews it, marked as
    chapter 6's step, because your seven diagrams include it. Rule 6 in
-   `CLAUDE.md` is updated to allow this one preview.
+   `CLAUDE.md` is updated to allow this preview, and to let the preface
+   state your own belief in truth beyond comprehension, as your belief.

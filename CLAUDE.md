@@ -40,9 +40,10 @@ before changing anything.
    comprehension" only in chapter 6, argued as widely agreed but not a
    theorem. Two exceptions: the introduction previews all three phrases,
    each tied to its chapter and its standing, and the preface may state
-   the author's own belief in truth beyond comprehension, as his belief. The step of faith is the next one, that this could point to
-   a Creator, and it is always marked as such, with the naturalist
-   reading given equal room.
+   the author's own belief in truth beyond comprehension, as his belief.
+   The step of faith is the next one, that this could point to a
+   Creator, and it is always marked as such, with the naturalist reading
+   given equal room.
 7. **P vs NP is a doorway, not a pillar.** It is unproven. Nothing in the
    argument may rest on it.
 8. **Plain language.** No jargon without a one-line explanation. A reader
