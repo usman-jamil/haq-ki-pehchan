@@ -453,3 +453,9 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 | ID | Result | Open |
 | --- | --- | --- |
 | Cover | K2 a little lower, as the author asked: the mountain is squeezed towards its foot by 14%, so the summit drops from y 343 to about y 404 and its shape, ridges and light keep their proportions. More sky between the subtitle and the summit | None |
+
+### Review of the front cover, rounds 6 and 7
+
+| Point | Verdict | Open |
+| --- | --- | --- |
+| Cover | Accept. K2's foot now sits behind uneven moraine humps, so the mountain stands on the ground instead of floating; the glacier comes out narrow between the humps and widens towards the viewer, and reads as ice; no paper shows in the corner; the explorer is larger and reads clearly, poles and pack and all. Lowering K2 gives the subtitle room and puts the summit nearer the middle of the page, which steadies the whole cover | Minor: a thin pale horizontal line sits just left of the explorer's head and reads like a stick held out; remove it if it is not meant. Check the explorer and the Urdu note on a printed proof |
