@@ -370,3 +370,17 @@ artboards updated. No change to 7.2 or 7.3.
 | --- | --- | --- |
 | 7.1 | The young woman in the green headscarf now holds one flat hand out at chest height, palm turned towards the young man asking ("wait, I'm not sure"); her other hand rests in her lap, her head is tilted, and her smile is small. Everything else unchanged | None |
 | 7.4 | The young man and the older man now share a pair of seats: the young man in the window seat, a little further back, the older man in the aisle seat nearer to us, slumped with his arms folded and his head back against the seat, asleep. The woman in the chadar dozes in the row in front, her head against the window side, partly hidden by her seat back. The young man's head is drawn in profile, turned to the window, eyes open on the distant village; his hand rests on the closed booklet on his knee. The luggage rack and reading light are now a deep ink tint. The view, curtains and few faint stars unchanged | Seen side-on, the window seat sits slightly higher and smaller than the aisle seat to show depth; check on a proof that the pair reads as one row |
+
+### Review of chapter 7 round 2
+
+| ID | Verdict | Still open |
+| --- | --- | --- |
+| 7.1 | Keep. The young woman in the green headscarf now holds a flat hand out at chest height towards the young man asking: friendly disagreement, not a wave | None |
+| 7.2 | Keep (unchanged from round 1) | None |
+| 7.3 | Keep (unchanged from round 1) | None |
+| 7.4 | Keep. The young man no longer looks at the viewer: in profile, eyes open, he looks ahead the way the coach is going, thoughtful, the booklet closed under his hand. The three passengers now differ in pose, and the rack and light are an ink tint. Seen from the side, the window is behind him, so looking ahead reads better than turning away to the glass; the brief in `en/07-open-questions.md` now says so | Minor, for a later pass only: the older man's folded arms are tangled, and his seat and the young man's read as two seats one behind the other rather than a pair. Neither blocks the picture |
+
+All four chapter 7 visuals are accepted. Every chapter's illustrations
+have now been accepted at least once; the minor cleanups still listed are
+4.1 (background shopper), 5.4 (two stray blobs), 6.1 (the girl's elbows)
+and 7.4 (the older man's arms, the seat pair).

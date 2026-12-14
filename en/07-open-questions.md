@@ -140,7 +140,7 @@ where to end up. It only asks you to keep going.
 > **Illustration 7.4 (closing, half page).** Evening, after sunset. Inside
 > a long-distance coach on a highway in Pakistan, a young man of about
 > eighteen in shalwar kameez sits by the window, a closed booklet on his
-> knee, looking out. Outside, fields and a canal pass in the last light,
+> knee, eyes open, looking ahead the way the coach is going. Outside, fields and a canal pass in the last light,
 > a line of trees, a distant village with a few lit windows. Other
 > passengers doze. Quiet and thoughtful, the journey still going. No sun
 > in the sky, no words, no logos.
