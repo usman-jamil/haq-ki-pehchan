@@ -1,0 +1,193 @@
+"""Build a reader's PDF of the English draft, for review.
+
+Run: python3 tools/build_en_pdf.py
+Writes build/en/book.html and build/haq-ki-pehchan-en-draft.pdf (build/ is
+ignored by git).
+
+What the reader sees, and nothing else:
+- the preface and chapters 1 to 7, each starting on a new page;
+- each illustration brief replaced by the accepted picture from
+  en/illustrations/chN/, with its ID in small type for reviewers;
+- the "Answers" sections gathered into an answers page at the back, then
+  the further reading.
+Left out: the Status line, HTML comments (notes for writers), and the
+"Claims to verify" sections.
+
+The converter handles only the Markdown the chapters use: headings,
+paragraphs, bold, italic, code, "- " lists, ">" quotes and ">" briefs.
+"""
+import glob
+import html
+import os
+import re
+import subprocess
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "build")
+CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+
+WIDTHS = {"full width": "100%", "half page": "82%", "half width": "58%", "small": "45%"}
+
+
+def inline(s):
+    s = html.escape(s, quote=False)
+    s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
+    s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
+    s = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", s)
+    return s
+
+
+def picture(brief):
+    m = re.match(r"\*\*(?:Illustration|Figure) (\d+)\.(\d+) \(([^)]*)\)",
+                 brief)
+    if not m:
+        sys.exit("cannot read brief: " + brief[:60])
+    ch, n, size = m.groups()
+    files = glob.glob(os.path.join(ROOT, "en", "illustrations", f"ch{ch}",
+                                   f"{ch}.{n}-*.png"))
+    if len(files) != 1:
+        sys.exit(f"no single picture for {ch}.{n}: {files}")
+    width = "60%"
+    for key in ("full width", "half page", "half width", "small"):
+        if key in size:
+            width = WIDTHS[key]
+            break
+    rel = os.path.relpath(files[0], os.path.join(OUT, "en"))
+    return (f'<figure><img src="{rel}" style="width:{width}">'
+            f'<figcaption>{ch}.{n}</figcaption></figure>')
+
+
+def blocks(lines):
+    """Group lines into blocks separated by blank lines."""
+    block = []
+    for line in lines:
+        if line.strip():
+            block.append(line)
+        elif block:
+            yield block
+            block = []
+    if block:
+        yield block
+
+
+def convert(lines):
+    out = []
+    for b in blocks(lines):
+        first = b[0]
+        if re.match(r"> \*\*(Illustration|Figure) \d", first):
+            out.append(picture(" ".join(l[2:] for l in b)))
+        elif first.startswith(">"):
+            quote = " ".join(l[1:].strip() for l in b)
+            out.append(f"<blockquote>{inline(quote)}</blockquote>")
+        elif first.startswith("#"):
+            level = len(first) - len(first.lstrip("#"))
+            out.append(f"<h{level}>{inline(first[level:].strip())}"
+                       f"</h{level}>")
+            if len(b) > 1:
+                out.append(f"<p>{inline(' '.join(b[1:]))}</p>")
+        elif first.startswith("- "):
+            items, cur = [], []
+            for l in b:
+                if l.startswith("- "):
+                    if cur:
+                        items.append(" ".join(cur))
+                    cur = [l[2:]]
+                else:
+                    cur.append(l.strip())
+            items.append(" ".join(cur))
+            out.append("<ul>" + "".join(f"<li>{inline(i)}</li>"
+                                        for i in items) + "</ul>")
+        else:
+            out.append(f"<p>{inline(' '.join(l.strip() for l in b))}</p>")
+    return "\n".join(out)
+
+
+def split(path):
+    """Return (title, body lines, answers lines, reading lines)."""
+    text = open(path, encoding="utf-8").read()
+    text = re.sub(r"<!--.*?-->", "", text, flags=re.S)
+    text = re.sub(r"^Status:.*$", "", text, flags=re.M)
+    parts = re.split(r"^(## .*)$", text, flags=re.M)
+    body, answers, reading = [parts[0]], [], []
+    for head, content in zip(parts[1::2], parts[2::2]):
+        if head.startswith("## Claims to verify"):
+            continue
+        if head.startswith("## Answers"):
+            answers.append(content)
+        elif head.startswith("## Further reading"):
+            reading.append(content)
+        else:
+            body.append(head + content)
+    lines = "".join(body).split("\n")
+    return lines, "".join(answers).split("\n"), "".join(reading).split("\n")
+
+
+CSS = """
+@page { size: A5; margin: 16mm 15mm 18mm 15mm; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { font-family: Georgia, 'Times New Roman', serif; font-size: 10.5pt;
+       line-height: 1.5; color: #1E2A44; background: #fff; }
+h1 { font-size: 20pt; margin: 0 0 10pt; break-before: page; }
+h2 { font-size: 13pt; margin: 16pt 0 4pt; break-after: avoid; }
+p { margin: 0 0 7pt; text-align: left; }
+ul { margin: 0 0 8pt; padding-left: 16pt; }
+li { margin-bottom: 4pt; }
+code { font-size: 9pt; }
+blockquote { margin: 8pt 18pt; font-style: italic; }
+figure { margin: 10pt 0; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; }
+figcaption { font: 7pt Helvetica, Arial, sans-serif; color: #8a8f9c;
+             margin-top: 2pt; }
+.cover { height: 170mm; display: flex; flex-direction: column;
+         justify-content: center; text-align: center; }
+.cover h1 { break-before: auto; font-size: 24pt; }
+.cover .sub { font-size: 12pt; font-style: italic; margin: 8pt 0 24pt; }
+.cover .note { font: 8pt Helvetica, Arial, sans-serif; color: #8a8f9c;
+               margin-top: 30pt; }
+"""
+
+COVER = """<div class="cover">
+<h1>Does the recognition of truth depend on proof?</h1>
+<div class="sub">In the light of mathematics and modern research:
+can AI answer this fundamental question?</div>
+<div>Muhammad Usman Jamil Bhatti</div>
+<div class="note">English working draft, for review only. The booklet is
+printed in Urdu; English titles are working translations. Picture IDs in
+small grey type are for reviewers and will not be printed.</div>
+</div>"""
+
+
+def main():
+    os.makedirs(os.path.join(OUT, "en"), exist_ok=True)
+    parts, answers, reading = [COVER], [], []
+    for path in sorted(glob.glob(os.path.join(ROOT, "en", "0*.md"))):
+        lines, ans, rd = split(path)
+        parts.append(convert(lines))
+        if any(l.strip() for l in ans):
+            title = next(l for l in lines if l.startswith("# "))[2:]
+            answers.append(f"<h2>{inline(title)}</h2>" + convert(ans))
+        if any(l.strip() for l in rd):
+            # Keep the list only; the note above it is for the writers.
+            reading.append(convert([l for l in rd if l.startswith(("- ", "  "))
+                                    or not l.strip()]))
+    parts.append("<h1>Answers</h1>" + "\n".join(answers))
+    parts.append("<h1>Further reading</h1>" + "\n".join(reading))
+    doc = (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
+           f'<title>Haq ki Pehchan: English draft</title>'
+           f'<style>{CSS}</style></head><body>{"".join(parts)}'
+           f'</body></html>')
+    page = os.path.join(OUT, "en", "book.html")
+    with open(page, "w", encoding="utf-8") as f:
+        f.write(doc)
+    pdf = os.path.join(OUT, "haq-ki-pehchan-en-draft.pdf")
+    subprocess.run([CHROME, "--headless", "--disable-gpu",
+                    "--no-pdf-header-footer", f"--print-to-pdf={pdf}",
+                    "file://" + page], check=True,
+                   stderr=subprocess.DEVNULL)
+    print("wrote", os.path.relpath(page, ROOT))
+    print("wrote", os.path.relpath(pdf, ROOT))
+
+
+if __name__ == "__main__":
+    main()
