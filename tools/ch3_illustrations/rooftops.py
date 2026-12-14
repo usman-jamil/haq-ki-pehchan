@@ -2,9 +2,10 @@
 
 Round 2: dusk sky (saffron at the horizon to pale terracotta above), warm
 roofs and walls in clean single-colour tints, a few glowing windows, long
-soft shadows; the lanes now wind (bends, a dead end, a lane that doubles
-back) with exactly one way out to the road; the boy is turned to look
-across and down at the girl.
+soft shadows; the boy is turned to look across and down at the girl.
+Round 3: the lower town is redrawn as blocks of houses seen from the same
+angle as the buildings behind, with the lanes as narrow gaps between them
+(a dead end, a lane that doubles back, one way out to the road).
 """
 import math
 from lib import *
@@ -104,55 +105,106 @@ for i in range(4):
     o.append(line(618, 408 - i * 7, 638, 408 - i * 7, stroke=WALL_D, sw=2))
 o.append(tank(662, 352, .7, shadow=False))
 
-# ---- the lower town: roofs, then the winding lanes cut through them -------------
-# Lane centre lines. The man's lane comes up from the bottom to a fork at
-# (176, 880). Left (B) winds round and stops at a dead end. Right (C) bends up
-# to a second fork (470, 724): from there D is the only way out, round two
-# bends to the road; E doubles back down and round to C near the man.
-LW = 54
-A = [(176, 1012), (176, 880)]
-B = [(176, 880), (100, 860), (84, 790), (130, 752), (214, 748)]
-C = [(176, 880), (300, 884), (352, 840), (352, 770), (400, 726), (470, 724)]
-D = [(470, 724), (560, 720), (604, 760), (604, 830), (640, 852), (704, 852)]
-E = [(470, 724), (470, 800), (450, 880), (400, 940), (320, 950), (298, 884)]
-LANES = [A, B, C, D, E]
+# ---- the lower town ------------------------------------------------------------
+# Round 3: blocks of houses seen from above at an angle, like the buildings
+# behind (roof top plus one front wall each); the lanes are the narrow gaps
+# between the blocks. Grid of 15 x 9 cells; '.' is a lane cell.
+#   the man stands at the fork (7,5), having come up the lane from the bottom;
+#   left: a lane that winds up and stops at a dead end (3,3);
+#   up: to a fork (5,7); from there one lane doubles back round to the man
+#   (5,8)-(7,6), and one goes on up to (3,7), where a short lane ends at a
+#   second dead end (1,5) and the only way out winds round to the road (4,14).
+TOWN = [
+    '###############',
+    '#####...##...##',
+    '#######.##.#.##',
+    '#...###....#.##',
+    '#.#####.####...',
+    '#.###.....#####',
+    '#.###.###.#####',
+    '#.........#####',
+    '#####.#########',
+]
+CW, CH, TY0, HB = 46, 46, 590, 16   # cell size, top of the town, roof lift
+assert all(len(r) == 15 for r in TOWN)
+o.append(rect(0, TY0 - HB, 692, H - TY0 + HB, LANE, stroke='none', sw=0))   # lanes are the ground
 
 
-def dist_to_lanes(x, y):
-    best = 1e9
-    for pts in LANES:
-        for (x1, y1), (x2, y2) in zip(pts, pts[1:]):
-            dx, dy = x2 - x1, y2 - y1
-            t = max(0, min(1, ((x - x1) * dx + (y - y1) * dy) / (dx * dx + dy * dy)))
-            best = min(best, math.hypot(x - x1 - t * dx, y - y1 - t * dy))
-    return best
+def is_house(r, c):
+    return 0 <= r < len(TOWN) and 0 <= c < 15 and TOWN[r][c] == '#'
 
 
-# house roofs: a loose grid of flat roofs, each with its parapet line
-for row, y0 in enumerate(range(596, 1000, 68)):
-    x = -20 + (row % 2) * 34
-    k = 0
-    while x < 692:
-        w = 74 + ((row * 3 + k * 5) % 4) * 12
-        o.append(rect(x, y0, w, 68, ROOF if (row + k) % 2 else tint(SAFF, .13), stroke=tint(TERRA, .45), sw=1.5))
-        o.append(rect(x + 5, y0 + 5, w - 10, 58, 'none', stroke=tint(TERRA, .3), sw=1))
-        x += w
-        k += 1
+def town_row(r):
+    out = ''
+    y = TY0 + r * CH
+    c = 0
+    while c < 15:
+        if not is_house(r, c):
+            c += 1
+            continue
+        c0 = c
+        while c < 15 and is_house(r, c):
+            c += 1
+        x0, x1 = c0 * CW, c * CW
+        # front wall, only where the cell in front is a lane (else it is hidden)
+        out += rect(x0, y + CH - HB, x1 - x0, HB, WALL, sw=2)
+        for k in range(c0, c):
+            if (r * 7 + k * 3) % 5 == 0:
+                out += rect(k * CW + 18, y + CH - HB + 4, 10, 9, GLOW if (r + k) % 2 else DIMWIN, sw=1.4)
+        # roofs, one per house, two cells to a house where the block allows
+        k = c0
+        while k < c:
+            n = 2 if k + 1 < c and (r + k) % 3 else 1
+            out += rect(k * CW, y - HB, n * CW, CH, ROOF if (r + k) % 2 else tint(SAFF, .12), sw=2)
+            out += rect(k * CW + 5, y - HB + 5, n * CW - 10, CH - 10, 'none', stroke=WALL_D, sw=1)
+            k += n
+    return out
 
-d_lane = ' '.join('M' + ' L'.join(f'{x},{y}' for x, y in pts) for pts in LANES)
-o.append(path(d_lane, stroke=INK, sw=LW + 5, extra='stroke-linecap="butt"'))
-o.append(path(d_lane, stroke=LANE, sw=LW, extra='stroke-linecap="butt"'))
-# the dead end is closed by a wall
-o.append(line(214, 748 - LW / 2 - 2, 214, 748 + LW / 2 + 2, sw=3))
 
-# things on the roofs, kept clear of the lanes
-for (x, y, s) in [(60, 680, .9), (250, 820, .8), (430, 640, .8), (650, 960, .8), (40, 980, .8), (560, 640, .7)]:
-    assert dist_to_lanes(x, y) > LW / 2 + 18 * s, (x, y)
-    o.append(tank(x, y, s))
-o.append(washing(530, 892, 600, 890, [SAFF30, PAPER, TERRA25]))
-o.append(washing(240, 655, 320, 650, [PAPER, GREEN15, TERRA25]))
-for (x, y) in [(530, 900), (600, 898), (240, 662), (320, 657)]:
-    assert dist_to_lanes(x, y) > LW / 2 + 6, (x, y)
+# things on the roofs: (row, col, kind)
+ROOFSTUFF = {(0, 2): 'tank', (2, 4): 'wash', (6, 3): 'tank', (2, 13): 'tank', (5, 12): 'wash', (8, 9): 'tank',
+             (0, 9): 'wash', (6, 7): 'tank', (8, 1): 'tank', (3, 5): 'tank'}
+
+
+def roof_things(r):
+    out = ''
+    for (rr, cc), kind in ROOFSTUFF.items():
+        if rr != r:
+            continue
+        assert is_house(rr, cc), (rr, cc)
+        x, y = cc * CW + CW / 2, TY0 + rr * CH - HB + CH / 2
+        if kind == 'tank':
+            out += tank(x, y + 10, .55)
+        else:
+            assert is_house(rr, cc + 1), (rr, cc)
+            out += washing(x - 16, y - 8, x + CW + 16, y - 10, [PAPER, TERRA25, GREEN15])
+    return out
+
+
+for r in range(len(TOWN) - 1):
+    o.append(town_row(r) + roof_things(r))
+
+# the man with the fruit cart at the fork, between house walls
+mx, my = 5 * CW + CW / 2, TY0 + 7 * CH + 30        # his feet
+o.append(f'<path d="M{mx - 12},{my} L{mx + 12},{my} L{mx + 18},{my + 14} L{mx - 6},{my + 14} Z" fill="{SHADOW}"/>')
+o.append(kameez(mx, my - 36, 26, 30, my - 8, PAPER, sw=2))
+o.append(shalwar(mx, my - 10, my + 2, 20, PAPER, sw=1.8))
+o.append(limb([(mx - 11, my - 32), (mx - 14, my - 18), (mx - 9, my - 6)], PAPER, 5, sw=1.8))
+o.append(limb([(mx + 11, my - 32), (mx + 14, my - 18), (mx + 9, my - 6)], PAPER, 5, sw=1.8))
+o.append(hand(mx - 9, my - 5, 3.5, SKIN2, sw=1.8))
+o.append(hand(mx + 9, my - 5, 3.5, SKIN2, sw=1.8))
+o.append(head(mx, my - 48, 11, SKIN2, hair='short', expr='think', look=(-1, 0), sw=2))
+o.append(path(f'M{mx - 22},{my - 56} q-5,6 0,12', stroke=INK, sw=1.8))
+o.append(path(f'M{mx + 22},{my - 56} q5,6 0,12', stroke=INK, sw=1.8))
+# cart in the lane behind him (he came up this lane)
+cx0, cy0 = mx - 15, my + 4
+o.append(rect(cx0, cy0, 30, 44, tint(TERRA, .4), sw=2, rx=2))
+for i, (fx, fy) in enumerate([(7, 9), (21, 9), (7, 21), (21, 21), (7, 33), (21, 33), (14, 15), (14, 27)]):
+    o.append(circle(cx0 + fx, cy0 + fy, 5.5, [SAFF55, TERRA45, SAFF55, GREEN25][i % 4], sw=1.4))
+for wy in (12, 34):
+    o.append(rect(cx0 - 5, cy0 + wy - 6, 5, 12, INK, sw=1.2, rx=1.5))
+    o.append(rect(cx0 + 30, cy0 + wy - 6, 5, 12, INK, sw=1.2, rx=1.5))
+o.append(town_row(len(TOWN) - 1) + roof_things(len(TOWN) - 1))
 
 # ---- the open road on the right, lit ------------------------------------------
 o.append(rect(692, 430, 108, H - 430, ROAD, stroke=INK, sw=2.5))
@@ -160,7 +212,7 @@ for y in range(470, 1000, 70):
     o.append(line(746, y, 746, y + 34, stroke=PAPER, sw=4))
 
 # ---- a rickshaw passing on the open road, near the way out -----------------------
-rx, ry = 744, 760
+rx, ry = 744, 790
 o.append(f'<path d="M{rx - 22},{ry + 40} L{rx + 18},{ry + 40} L{rx + 22},{ry + 84} L{rx - 18},{ry + 84} Z" fill="{SHADOW}"/>')
 o.append(path(f'M{rx - 20},{ry + 34} L{rx - 20},{ry - 6} Q{rx - 20},{ry - 24} {rx},{ry - 24} Q{rx + 20},{ry - 24} {rx + 20},{ry - 6} L{rx + 20},{ry + 34} Z',
               fill=TERRA25, sw=2.4))
@@ -182,27 +234,6 @@ o.append(limb([(gx - 14, 452), (gx - 22, 472), (gx - 10, 484)], GREEN15, 7, sw=2
 o.append(limb([(gx + 14, 452), (gx + 20, 472), (gx + 8, 484)], GREEN15, 7, sw=2.2))
 o.append(hand(gx - 6, 484, 4.5, SKIN, sw=2.4))
 o.append(hand(gx + 4, 484, 4.5, SKIN, sw=2.4))
-
-# ---- the man with the fruit cart at the fork ------------------------------------
-mx = 176
-o.append(f'<path d="M{mx - 18},{896} L{mx + 18},{896} L{mx + 24},{930} L{mx - 12},{930} Z" fill="{SHADOW}"/>')
-# cart in his lane, below him
-o.append(rect(154, 912, 46, 74, tint(TERRA, .4), sw=2.6, rx=3))
-for i, (fx, fy) in enumerate([(166, 926), (186, 926), (166, 946), (186, 946), (166, 966), (186, 966), (176, 936), (176, 956)]):
-    o.append(circle(fx, fy, 8, [SAFF55, TERRA45, SAFF55, GREEN25][i % 4], sw=1.8))
-for wy in (930, 968):
-    o.append(rect(146, wy - 9, 8, 18, INK, sw=1.5, rx=2))
-    o.append(rect(200, wy - 9, 8, 18, INK, sw=1.5, rx=2))
-# the man, standing at the cart's handles, turning his head
-o.append(kameez(mx, 862, 34, 40, 900, PAPER, sw=2.4))
-o.append(limb([(mx - 15, 868), (mx - 20, 888), (mx - 12, 908)], PAPER, 7, sw=2.2))
-o.append(limb([(mx + 15, 868), (mx + 20, 888), (mx + 12, 908)], PAPER, 7, sw=2.2))
-o.append(hand(mx - 12, 910, 4.5, SKIN2, sw=2.2))
-o.append(hand(mx + 12, 910, 4.5, SKIN2, sw=2.2))
-o.append(head(mx, 844, 14, SKIN2, hair='short', expr='think', look=(-1, 0), sw=2.4))
-# little marks of looking one way, then the other
-o.append(path(f'M{mx - 30},{834} q-6,8 0,16', stroke=INK, sw=2))
-o.append(path(f'M{mx + 30},{834} q6,8 0,16', stroke=INK, sw=2))
 
 # ---- the boy on the taller rooftop, turned to look across and down at her --------
 bx = 262

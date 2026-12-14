@@ -159,3 +159,21 @@ chapters 1 and 2.
 | 3.1 | Keep | Caretaker and radio now read clearly. Minor: the upper-floor windows and the tower's arched door are fairly large light-ink areas and still read as grey; a pale green or saffron tint would sit better. The relaxed hand reads as a separate hand poking out of the chador; tuck it in or let the chador cover it |
 | 3.2 | Redo the lower town | Sky and colour are right, but the lanes are now a wide saffron ribbon laid over a flat tiled surface. There are no house walls along them, so nothing blocks the man's view and the point of the picture (from the lane you cannot see the way, from the roof you can) is lost. Keep the colours and the one way out; draw the lanes as narrow gaps between blocks of houses, as in round 1, but winding. This also resolves the mixed viewpoint noted above |
 | 3.4 | Keep | Boys and girls are now easy to tell apart, the teacher's arm is natural, desks and floor are warm. None |
+### Round 3 result (3.2)
+
+Only the lower town of 3.2 was redrawn (`rooftops.py`); sky, colours,
+background buildings, the girl, the boy and the road are unchanged. The
+town is now blocks of houses seen from the same angle as the buildings
+behind: each house shows its flat roof (cream and saffron tints, with a
+few water tanks and washing lines) and one terracotta wall. The lanes are
+the narrow gaps between the blocks, in deeper saffron, a little wider
+than the cart. From the man's fork: a lane winding left and up to a dead
+end, a lane that doubles back round a block to him, and a lane up to a
+second fork, from which a short lane ends blind and the only way out
+winds round two bends to the road, where the rickshaw passes. The man
+stands at the fork between house walls with his cart in the lane behind
+him. SVG, PNG and the canvas artboard updated.
+
+| ID | Open |
+| --- | --- |
+| 3.2 | The man and cart are small (head about 2 mm at half page); check on a proof. The blocks are a regular grid; a few skewed blocks would look more like an old city |
