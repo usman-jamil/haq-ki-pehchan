@@ -495,3 +495,16 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 | --- | --- | --- |
 | 3.7 | New, for chapter 3's puzzle (a notice that says every notice on its wall is true). A cork notice board in a terracotta frame on a cream college corridor wall, a tube light above, a painted dado band and a tiled floor. Ten plain paper notices pinned in rows round the edge, and in the middle one larger notice with a bold ink border and a heavy heading bar. A student in a pale terracotta shalwar kameez, an ink cloth bag on his shoulder, stands at the right reading it: head tilted, fingers at his chin, one eyebrow raised. Lines stand for text; no readable words, and no lantern, tick or sun. Drawn by `tools/ch3_illustrations/notice.py` | The student's face is small at half width; check on a proof that "unconvinced" reads |
 | 7.3 | Five questions, numbered 1 to 5; old question 4 ("Whose limits...") removed. The card is shortened from 640 to 580 high with the questions evenly spaced, as in `en/figures/ch7-bookmark.svg`. Style unchanged. It prints on the inside back cover | None |
+
+### Review of 3.7 and 7.3 after the cut list
+
+| ID | Verdict | Open |
+| --- | --- | --- |
+| 3.7 | Keep the idea and layout. The bordered notice in the middle stands out at once, no notice has readable words, and the hand at the chin with a frown reads as "unconvinced". No lantern, tick or sun | Redo the dress: the straight trousers and short V-neck top read as hospital scrubs, not shalwar kameez. Give him a knee-length kameez with side slits and a looser shalwar gathered at the ankle. Colour: the text lines on the notices, the strip-light end caps and the bag are neutral grey; use ink tints (`notes/design.md` has no neutral greys) |
+| 7.3 | Keep. Five questions, evenly spaced, matching the source; card shortened to fit; ink on cream | None |
+
+### Revision: illustration 3.7
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 3.7 | Dress redrawn: the short V-neck top and straight trousers read as hospital scrubs. The kameez now reaches the knee, with a round collar band, a short buttoned placket and a slit up each side showing the back panel; the shalwar is loose, with soft folds, gathered into a cuff at each ankle. The greys are gone: the text lines on the notices, the heading bar, the strip-light end caps and the bag are now ink lightened with its blue kept (`ink_light()` in `tools/ch3_illustrations/notice.py`), because `tint()` fades ink towards the warm paper and reads as neutral grey at low strength. The floor shadow now sits under the shoes. Layout, board, bordered notice, pose and expression unchanged | None |
