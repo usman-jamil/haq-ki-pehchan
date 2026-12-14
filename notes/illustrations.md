@@ -31,7 +31,8 @@ the illustration appears.
 Ready-to-paste prompts, one file per chapter, in `notes/prompts/`
 (chapter 1: `notes/prompts/ch1-claude-design.md`; chapter 2:
 `notes/prompts/ch2-claude-design.md`; chapter 3:
-`notes/prompts/ch3-claude-design.md`). Each file starts with a
+`notes/prompts/ch3-claude-design.md`; chapter 4:
+`notes/prompts/ch4-claude-design.md`). Each file starts with a
 shared style block that carries the rules above.
 
 ## Status values
