@@ -428,3 +428,14 @@ proportion (800 x 1132).
 | ID | Result | Open |
 | --- | --- | --- |
 | Cover | The mosque is replaced, so the cover suggests no direction to a sceptical reader. K2 as seen from Concordia, at first light, made as a fine mosaic of small triangles whose colours follow the light and the rock, so the mountain reads as real and the mosaic stays in the background. The south face is a near-symmetrical pyramid: the long west ridge on the left, the Abruzzi spur and its shoulder on the right, rocky ribs and snow gullies between them, alpenglow on the summit pyramid and blue shadow below. Dark ridges frame it on either side, low moraine humps hide its foot, and the Godwin-Austen glacier with dark medial moraines runs towards the viewer. A lone explorer, about 30 px tall, stands on a rise of the foreground moraine with trekking poles and a pack, seen from behind, looking up. Title, subtitle and the two-line note are unchanged. Drawn by `tools/cover/cover.py`, which computes each layer's colours and cuts it into tesserae | The SVG is large (about 2.6 MB, some 30,000 tesserae); for print, export a high-resolution raster or PDF from it. The K2 silhouette follows photographs from Concordia but is drawn, not traced; check it against a reference photo before print |
+
+### Review of the front cover, round 5
+
+| Point | Verdict | Open |
+| --- | --- | --- |
+| Idea | Keep. This is the right cover. A small person looking up at something far larger than they can take in is the booklet's whole question, and it points nowhere in particular: believer and sceptic can both stand on that moraine. K2 is Pakistani, recognisable and neutral. The terracotta first light on the summit gives the page warmth without a sun or a glow from the sky | None |
+| The mountain's foot | Fix. K2 ends in a near-straight horizontal edge about two thirds down, with a dark band below it and then the pale glacier, so the mountain seems to float. Let the dark side ridges and the moraine humps overlap its base with an irregular line, or carry the mountain's lower slopes down until they meet the glacier | Claude Design |
+| The glacier | Minor. Its smooth pale shape reads as a lake, and the medial moraines as reflections. Narrowing it towards the mountain and roughening its surface would make it read as ice running towards the viewer | Claude Design |
+| The explorer | Keep the figure; consider making it about one and a half times larger. At A5 the figure is about 3 mm tall, which is right for the idea but may disappear in print. Seen close, the silhouette with poles and pack is clear | Check on a printed proof |
+| Corner | Fix. A small cream triangle shows in the top right corner of the PNG, outside the sky | Claude Design |
+| Title, subtitle, note | Unchanged from round 4 and still good. The faint mosaic in the sky does not hurt the title's legibility | None |
