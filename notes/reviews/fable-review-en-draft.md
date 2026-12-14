@@ -655,3 +655,12 @@ chapter. Rule 4 (one idea, one puzzle) holds better than it does now.
    places where it claims more or less than the ayah. If translations
    stay out, I would keep the glosses to what the proofreaders agree
    the ayah plainly says and mark the author's own extension as his.
+
+## Log: cut list
+
+Applied 2026-12-14 at the author's instruction, every row except figure
+6.2, which stays (it carries the corrected step-of-faith labels; "The
+path so far" is cut to two sentences around it). Chapter 3 gets a new
+puzzle (the notice on a wall) and one new picture, 3.7, so that it keeps
+more than one illustration. Figure 4.5 is cut although it had just been
+relabelled. The English draft PDF went from 56 to 48 pages.

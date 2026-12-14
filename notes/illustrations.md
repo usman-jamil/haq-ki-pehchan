@@ -51,33 +51,33 @@ at `draft`.
 | 1.1 | 1 | Illustration | Salesman at a bus terminal tracing a route on a wall map of Pakistan | full width | sketch |
 | 1.2 | 1 | Figure | Eight cities on the map (`ch1-map-cities.svg`); outline from the official map | half page | draft |
 | 1.3 | 1 | Figure | Distance chart, road-atlas style (`ch1-distance-chart.svg`) | half page | draft |
-| 1.4 | 1 | Figure | The friend's route with leg distances (`ch1-friends-route.svg`) | half page | draft |
-| 1.5 | 1 | Illustration | Finding (crumpled paper, crossed-out map) vs checking (adding a column) | half width | sketch |
+| 1.4 | 1 | Figure | The friend's route with leg distances (`ch1-friends-route.svg`) | half page | dropped (cut list: the route is in the text; reading the chart is the exercise; the files stay) |
+| 1.5 | 1 | Illustration | Finding (crumpled paper, crossed-out map) vs checking (adding a column) | half width | dropped (cut list: figure 1.6 says it; the files stay) |
 | 1.6 | 1 | Illustration | Three small drawings: lantern over a dark map, ticking a sum, map in morning sun | small strip | sketch |
-| 1.7 | 1 | Illustration | School van, delivery rider in a bazaar, truck with truck art on the GT Road | full width strip | sketch |
+| 1.7 | 1 | Illustration | School van, delivery rider in a bazaar, truck with truck art on the GT Road | full width strip | dropped (cut list: the "It is everywhere" section is cut; the files stay) |
 | 1.8 | 1 | Illustration | Lahore (P) inside Punjab (NP), Faisalabad with a question mark | small | sketch |
-| 1.9 | 1 | Illustration | Rooftop at night, charpai, stars, notebook with a route sketched | half page | sketch |
+| 1.9 | 1 | Illustration | Rooftop at night, charpai, stars, notebook with a route sketched | half page | dropped (cut list: pictures cut to about three a chapter; the files stay) |
 | 2.1 | 2 | Illustration | College classroom, ceiling fans, teacher stepping back from one line on the blackboard, students leaning in | full width | sketch |
-| 2.2 | 2 | Illustration | Printing press in a book bazaar: a ticked stack of proofs, and behind it a far larger saffron hillside of truth | half page | sketch |
+| 2.2 | 2 | Illustration | Printing press in a book bazaar: a ticked stack of proofs, and behind it a far larger saffron hillside of truth | half page | dropped (cut list: figure 2.6 carries the idea; the files stay) |
 | 2.3 | 2 | Illustration | Truck art tailboard carrying "This sentence is false"; puzzled boy on a motorbike behind | half width | sketch |
 | 2.4 | 2 | Figure | The two cases of "This statement cannot be proved" (`ch2-two-cases.svg`) | half page | draft |
 | 2.5 | 2 | Illustration | Patching a leaking rooftop water tank; a new drip starts below each patch | half width | sketch |
 | 2.6 | 2 | Figure | Three nested layers: found, checked (proved), true; "unknown" and "No one set of rules reaches all of it" (`ch2-three-layers.svg`; relabelled after review, Claude Design to update, see `notes/prompts/ch2-claude-design.md`) | half page | draft |
 | 3.1 | 3 | Illustration | Clock tower in an old bazaar: a watch repairer sets a wristwatch by the tower, while the caretaker up in the tower sets the great clock by the radio | full width | sketch |
-| 3.2 | 3 | Illustration | Old city at dusk from above: a handcart man lost at a fork, a girl on a rooftop seeing the lanes, a boy on a taller rooftop seeing what she cannot | half page | sketch |
-| 3.3 | 3 | Figure | The eight subsets of {Lahore, Quetta, Gwadar} as small bags, empty to full (`ch3-subsets.svg`) | half page | draft |
-| 3.4 | 3 | Illustration | Classroom: students pass slips forward; the teacher fans them out and writes one new slip | half width | sketch |
-| 3.5 | 3 | Figure | The slips as a grid: own-name squares shaded corner to corner, the teacher's slip flipping each one (`ch3-slips.svg`) | half page | draft |
-| 3.6 | 3 | Figure | The three layers; the bridge "Whatever checks out is true" is the border of "checked" itself, which cannot be proved from inside; an eye outside marks "assumed from outside"; "? unknown" between found and checked (`ch3-bridge.svg`) | half page | draft |
+| 3.2 | 3 | Illustration | Old city at dusk from above: a handcart man lost at a fork, a girl on a rooftop seeing the lanes, a boy on a taller rooftop seeing what she cannot | half page | dropped (cut list: too much in one picture; the files stay) |
+| 3.3 | 3 | Figure | The eight subsets of {Lahore, Quetta, Gwadar} as small bags, empty to full (`ch3-subsets.svg`) | half page | dropped (cut list: Cantor removed from ch3; the files stay) |
+| 3.4 | 3 | Illustration | Classroom: students pass slips forward; the teacher fans them out and writes one new slip | half width | dropped (cut list: Cantor removed from ch3; the files stay) |
+| 3.5 | 3 | Figure | The slips as a grid: own-name squares shaded corner to corner, the teacher's slip flipping each one (`ch3-slips.svg`) | half page | dropped (cut list: Cantor removed from ch3; the files stay) |
+| 3.6 | 3 | Figure | The three layers; the bridge "Whatever checks out is true" is the border of "checked" itself, which cannot be proved from inside; an eye outside marks "assumed from outside"; "? unknown" between found and checked (`ch3-bridge.svg`) | half page | dropped (cut list: the bridge section is now two sentences; the files stay) |
 | 3.7 | 3 | Illustration | College notice board; one bordered notice, a student reading it unconvinced (the ch3 puzzle) | half width | sketch |
 | 4.1 | 4 | Illustration | Mobile-phone market: a repairer and a young man studying a phone stuck on a loading circle | full width | sketch |
 | 4.2 | 4 | Figure | How Ulta works: asks the checker about a program reading itself, then does the opposite (`ch4-ulta.svg`) | half page | draft |
 | 4.3 | 4 | Figure | Two kinds of limit: a long but finite list of routes, and a road ending at a barrier (`ch4-two-limits.svg`) | half page | draft |
-| 4.4 | 4 | Illustration | Village courtyard at night: a small oil lamp and a lantern held high; the larger circle of light has a longer edge | half width | sketch |
-| 4.5 | 4 | Figure | The three layers: "found" grown by AI, the gap to "true" unchanged and labelled as in 2.6 (`ch4-ai-layers.svg`; relabelled to match 2.6) | half page | draft |
+| 4.4 | 4 | Illustration | Village courtyard at night: a small oil lamp and a lantern held high; the larger circle of light has a longer edge | half width | dropped (cut list: the circle-and-edge paragraph is cut; the files stay) |
+| 4.5 | 4 | Figure | The three layers: "found" grown by AI, the gap to "true" unchanged and labelled as in 2.6 (`ch4-ai-layers.svg`; relabelled to match 2.6) | half page | dropped (cut list: "Back to the three layers" is now three sentences; the files stay) |
 | 5.1 | 5 | Illustration | Hospital ward at night: a bedside monitor measuring an old man's pulse, and a young woman holding his hand | full width | sketch |
 | 5.2 | 5 | Figure | Two columns: measured readings, and things lived by with no instrument (`ch5-measured.svg`) | half page | draft |
-| 5.3 | 5 | Illustration | A student's desk of measuring instruments around a blank card ("Cruelty is wrong") | half width | sketch |
+| 5.3 | 5 | Illustration | A student's desk of measuring instruments around a blank card ("Cruelty is wrong") | half width | dropped (cut list: figure 5.2 shows the same thing; the files stay) |
 | 5.4 | 5 | Illustration | Young man on a new motorbike at a fast road junction, looking up at a signpost with blank arms | half page | sketch |
 | 5.5 | 5 | Figure | A parallel, not a proof: proved inside true (mathematics) beside measured inside what we live by (life) (`ch5-parallel.svg`) | half page | draft |
 | 6.1 | 6 | Illustration | Cholistan desert at night: an old camel herder by a thorn fire, a girl lying back looking at the Milky Way | full width | brief |
