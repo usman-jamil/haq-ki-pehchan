@@ -19,7 +19,7 @@ Rules for this chapter:
 - Rule 10: the question about machines was cut after the review of the
   full draft (C5); chapter 4 already says the booklet leaves it open.
 - Quran by reference only, in the form (Quran 3:190); the text states the
-  idea it is cited for (F64).
+  idea it is cited for (F64, F73).
 - No puzzle: the outline gives this chapter none. The questions are the
   exercise.
 
@@ -77,8 +77,8 @@ So if anyone tells you this booklet proved that Allah exists, they have
 misread it. If anyone tells you it proved that faith is unreasonable,
 they have misread it too.
 
-Notice what the picture shows. Someone who believes and someone who does
-not can stand on the same proven ground. The theorems do not choose
+Look back at the last picture in the introduction (figure I.7). Someone
+who believes and someone who does not can stand on the same proven ground. The theorems do not choose
 between them. What they choose between is not settled by proof at all.
 
 ## Questions to carry
@@ -118,7 +118,9 @@ Talk about these questions. Ask them of friends, of teachers, of your
 parents, and of people who disagree with you. Disagree well: listen for
 the strongest form of the other view before you answer it. The Quran
 itself asks its readers, again and again, to reflect on what they see
-around them (Quran 3:190). This booklet asks only that.
+around them (Quran 3:190), and it says that there is no compulsion in
+religion (Quran 2:256). This booklet asks only that you reflect, and it
+leaves the choice with you.
 
 This booklet began with a question I could not answer, and I have not
 answered it for you. Does the recognition of truth depend on proof? You
@@ -150,5 +152,5 @@ translation or a local edition is available (F65, F67, F69).
 
 ## Claims to verify
 
-See `notes/fact-check.md` rows tagged ch7: the Quran reference (F64) and
+See `notes/fact-check.md` rows tagged ch7: the Quran references (F64, F73) and
 the reading list (F65, F67, F69).
