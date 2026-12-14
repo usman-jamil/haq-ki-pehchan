@@ -123,9 +123,9 @@ def three_layers():
     # Inner: found.
     b.append(f'<ellipse cx="{cx}" cy="320" rx="110" ry="80" fill="{TERRACOTTA_TINT}" '
              f'stroke="{TERRACOTTA}" stroke-width="3"/>')
-    b.append(lantern(cx - 30, 318))
-    b.append(f'<text x="{cx - 12}" y="326" font-size="19" font-weight="bold" '
-             f'fill="{TERRACOTTA}">Found</text>')
+    b.append(lantern(cx - 78, 318))
+    b.append(f'<text x="{cx - 60}" y="326" font-size="19" font-weight="bold" '
+             f'fill="{TERRACOTTA}">Found quickly</text>')
     # Gap markers.
     b.append(f'<circle cx="{cx + 110}" cy="320" r="16" fill="{PAPER}" '
              f'stroke="{INK}" stroke-width="2"/>'

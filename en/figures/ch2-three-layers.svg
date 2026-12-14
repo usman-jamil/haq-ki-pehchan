@@ -7,8 +7,8 @@
 <path d="M186.0,175.0 l6.0,7.0 l12.0,-14.0" fill="none" stroke="#1F6B4A" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="212" y="182" font-size="19" font-weight="bold" fill="#1F6B4A">Checked (proved)</text>
 <ellipse cx="300" cy="320" rx="110" ry="80" fill="#F1DCD3" stroke="#B4462B" stroke-width="3"/>
-<path d="M265,304 a5,5 0 0 1 10,0" fill="none" stroke="#1E2A44" stroke-width="2"/><rect x="262" y="306" width="16" height="22" rx="3" fill="#F6E2B0" stroke="#B4462B" stroke-width="2.5"/><path d="M270,312 q4,6 0,10 q-4,-4 0,-10" fill="#E2A01B"/>
-<text x="288" y="326" font-size="19" font-weight="bold" fill="#B4462B">Found</text>
+<path d="M217,304 a5,5 0 0 1 10,0" fill="none" stroke="#1E2A44" stroke-width="2"/><rect x="214" y="306" width="16" height="22" rx="3" fill="#F6E2B0" stroke="#B4462B" stroke-width="2.5"/><path d="M222,312 q4,6 0,10 q-4,-4 0,-10" fill="#E2A01B"/>
+<text x="240" y="326" font-size="19" font-weight="bold" fill="#B4462B">Found quickly</text>
 <circle cx="410" cy="320" r="16" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/><text x="410" y="327" text-anchor="middle" font-size="20" font-weight="bold" fill="#1E2A44">?</text>
 <text x="432" y="326" font-size="15" fill="#1E2A44">unknown</text>
 <rect x="428" y="104" width="166" height="46" rx="12" fill="#1E2A44"/>

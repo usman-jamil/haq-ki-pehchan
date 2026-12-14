@@ -308,3 +308,21 @@ keep its leader line to the border between "Checked (proved)" and
 "True", and keep it clear of every boundary line.
 ```
 
+
+---
+
+## After should-fix S2: figure 2.6 inner label
+
+The inner layer of the three is about speed (chapter 1's "found
+quickly"), so its label now says so. The source
+`en/figures/ch2-three-layers.svg` is redrawn.
+
+```text
+Update figure 2.6 (en/illustrations/ch2/2.6-three-layers.png; source
+en/figures/ch2-three-layers.svg). Keep everything exactly as it is except
+the label of the inner terracotta region: "Found" now reads "Found
+quickly". Move the lantern left so the lantern and the longer label sit
+centred in the inner region, clear of its border and of the "?" marker.
+Save over the current files as SVG and 2x PNG, note the change in
+notes/illustrations.md, then commit.
+```

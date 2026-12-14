@@ -326,3 +326,21 @@ of every boundary line.
 Save over the current files as SVG and 2x PNG, note the change in
 notes/illustrations.md, then commit.
 ```
+
+---
+
+## After should-fix S6: figure 4.3 headings
+
+"Limits time can fix" sat oddly beside a task that needs ten thousand
+ages of the universe. The source `en/figures/ch4-two-limits.svg` is
+redrawn.
+
+```text
+Update figure 4.3 (en/illustrations/ch4/4.3-two-limits.png; source
+en/figures/ch4-two-limits.svg). Keep everything exactly as it is except
+the two headings: left "Limits time can fix" becomes "Limits of time";
+right "Limits time cannot fix" becomes "Limits that time does not touch".
+Keep both headings centred over their panels and clear of the panel
+edges. Save over the current files as SVG and 2x PNG, note the change in
+notes/illustrations.md, then commit.
+```

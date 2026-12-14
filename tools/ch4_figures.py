@@ -74,7 +74,7 @@ def two_limits():
     # Left panel.
     b.append(f'<rect x="20" y="20" width="400" height="330" rx="14" '
              f'fill="{PAPER}" stroke="{INK}" stroke-width="2"/>')
-    b.append(text(220, 56, "Limits time can fix", 19, bold=True))
+    b.append(text(220, 56, "Limits of time", 19, bold=True))
     b.append(text(220, 80, "30 cities: a finite list of routes", 15, GREY))
     # A long row of route cards running into the distance.
     x, w = 44, 26
@@ -104,7 +104,7 @@ def two_limits():
     # Right panel.
     b.append(f'<rect x="440" y="20" width="400" height="330" rx="14" '
              f'fill="{PAPER}" stroke="{INK}" stroke-width="2"/>')
-    b.append(text(640, 56, "Limits time cannot fix", 19, bold=True))
+    b.append(text(640, 56, "Limits that time does not touch", 19, bold=True))
     b.append(text(640, 80, "A perfect checker", 15, GREY))
     # A road ending at a barrier.
     b.append(f'<path d="M470,220 L700,160 L700,200 L470,250 Z" '

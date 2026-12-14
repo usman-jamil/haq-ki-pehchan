@@ -62,7 +62,7 @@ at `draft`.
 | 2.3 | 2 | Illustration | Truck art tailboard carrying "This sentence is false"; puzzled boy on a motorbike behind | half width | sketch |
 | 2.4 | 2 | Figure | The two cases of "This statement cannot be proved" (`ch2-two-cases.svg`) | half page | draft |
 | 2.5 | 2 | Illustration | Patching a leaking rooftop water tank; a new drip starts below each patch | half width | sketch |
-| 2.6 | 2 | Figure | Three nested layers: found, checked (proved), true; "unknown" and "No one set of rules reaches all of it" (`ch2-three-layers.svg`; relabelled after review, Claude Design to update, see `notes/prompts/ch2-claude-design.md`) | half page | draft |
+| 2.6 | 2 | Figure | Three nested layers: found, checked (proved), true; "unknown" and "No one set of rules reaches all of it" (`ch2-three-layers.svg`; relabelled after review M6, updated; inner label "Found quickly" after should-fix S2, Claude Design to update | half page | draft |
 | 3.1 | 3 | Illustration | Clock tower in an old bazaar: a watch repairer sets a wristwatch by the tower, while the caretaker up in the tower sets the great clock by the radio | full width | sketch |
 | 3.2 | 3 | Illustration | Old city at dusk from above: a handcart man lost at a fork, a girl on a rooftop seeing the lanes, a boy on a taller rooftop seeing what she cannot | half page | dropped (cut list: too much in one picture; the files stay) |
 | 3.3 | 3 | Figure | The eight subsets of {Lahore, Quetta, Gwadar} as small bags, empty to full (`ch3-subsets.svg`) | half page | dropped (cut list: Cantor removed from ch3; the files stay) |
@@ -72,7 +72,7 @@ at `draft`.
 | 3.7 | 3 | Illustration | College notice board; one bordered notice, a student reading it unconvinced (the ch3 puzzle) | half width | sketch |
 | 4.1 | 4 | Illustration | Mobile-phone market: a repairer and a young man studying a phone stuck on a loading circle | full width | sketch |
 | 4.2 | 4 | Figure | How Ulta works: asks the checker about a program reading itself, then does the opposite (`ch4-ulta.svg`) | half page | draft |
-| 4.3 | 4 | Figure | Two kinds of limit: a long but finite list of routes, and a road ending at a barrier (`ch4-two-limits.svg`) | half page | draft |
+| 4.3 | 4 | Figure | Two kinds of limit: a long but finite list of routes, and a road ending at a barrier (`ch4-two-limits.svg`); headings "Limits of time" and "Limits that time does not touch" after should-fix S6, Claude Design to update | half page | draft |
 | 4.4 | 4 | Illustration | Village courtyard at night: a small oil lamp and a lantern held high; the larger circle of light has a longer edge | half width | dropped (cut list: the circle-and-edge paragraph is cut; the files stay) |
 | 4.5 | 4 | Figure | The three layers: "found" grown by AI, the gap to "true" unchanged and labelled as in 2.6 (`ch4-ai-layers.svg`; relabelled to match 2.6) | half page | dropped (cut list: "Back to the three layers" is now three sentences; the files stay) |
 | 5.1 | 5 | Illustration | Hospital ward at night: a bedside monitor measuring an old man's pulse, and a young woman holding his hand | full width | sketch |
