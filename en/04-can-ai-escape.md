@@ -5,10 +5,9 @@ Status: draft
 <!--
 Role in the argument: closes the escape route (step C in OUTLINE.md,
 second half). The limits of chapters 2 and 3 are not a weakness that a
-faster machine will fix: they bind machines too. Delivers on the
-subtitle. Proven (Turing 1936, with Gödel). Wording rule: "beyond proof"
-only. Never "beyond comprehension", and leave "beyond measurement" to
-chapter 5.
+faster machine will fix: they bind machines too. Proven (Turing 1936,
+with Gödel). Wording rule: "beyond proof" only. Never "beyond
+comprehension", and leave "beyond measurement" to chapter 5.
 
 Rule 10: AI is a tool people build to pursue their own goals. The chapter
 claims only that AI does not escape these limits. It says nothing either
@@ -163,7 +162,7 @@ longer the border where the light meets what we have not yet seen.
 
 ## Back to the three layers
 
-So here is the answer to the question on the cover of this booklet. AI
+So here is what this means for AI. AI
 can widen what we find, and widen it fast. That is the inner layer
 growing.
 

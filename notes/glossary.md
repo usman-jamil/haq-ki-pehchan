@@ -15,7 +15,7 @@ confirm.
 | to find, to search | تلاش کرنا | |
 | to check (an answer) | جانچنا (?) | P vs NP sense, ch1 onwards. Keeps پہچان free for the title question |
 | fundamentally | بنیادی طور پر | |
-| artificial intelligence | AI | Written as AI everywhere, subtitle included; مصنوعی ذہانت is not used |
+| artificial intelligence | AI | Written as AI everywhere; مصنوعی ذہانت is not used |
 | mathematics | ریاضی | |
 | research | تحقیق | |
 | algorithm | الگورتھم | |

@@ -77,7 +77,9 @@ before changing anything.
   needs proof; it does not question reasoning.
 - The title is written to draw readers in. It is not a definition of
   P vs NP; the problem itself is explained in chapter 1.
-- "AI" replaces مصنوعی ذہانت everywhere, subtitle included.
+- "AI" replaces مصنوعی ذہانت everywhere.
+- Subtitle: ریاضی اور جدید تحقیق کی روشنی میں, one line. The question about AI
+  is left off the subtitle because only chapter 4 is about it.
 - Length: 40 to 50 printed pages at most, all in.
 - Seven chapters plus a preface, following the single direction in
   `OUTLINE.md`. The heritage chapter is removed.

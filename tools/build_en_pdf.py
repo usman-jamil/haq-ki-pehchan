@@ -149,8 +149,7 @@ figcaption { font: 7pt Helvetica, Arial, sans-serif; color: #8a8f9c;
 
 COVER = """<div class="cover">
 <h1>Does the recognition of truth depend on proof?</h1>
-<div class="sub">In the light of mathematics and modern research:
-can AI answer this fundamental question?</div>
+<div class="sub">In the light of mathematics and modern research</div>
 <div>Muhammad Usman Jamil Bhatti</div>
 <div class="note">English working draft, for review only. The booklet is
 printed in Urdu; English titles are working translations. Picture IDs in
