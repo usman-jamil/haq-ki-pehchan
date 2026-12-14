@@ -5,6 +5,8 @@ Writes build/en/book.html and build/haq-ki-pehchan-en-draft.pdf (build/ is
 ignored by git).
 
 What the reader sees, and nothing else:
+- the title page, then the dedication and the note on how the booklet
+  was written (en/front-matter.md), each on its own page;
 - the preface and chapters 1 to 7, each starting on a new page;
 - each illustration brief replaced by the accepted picture from
   en/illustrations/chN/, with its ID in small type for reviewers;
@@ -143,6 +145,11 @@ figcaption { font: 7pt Helvetica, Arial, sans-serif; color: #8a8f9c;
          justify-content: center; text-align: center; }
 .cover h1 { break-before: auto; font-size: 24pt; }
 .cover .sub { font-size: 12pt; font-style: italic; margin: 8pt 0 24pt; }
+.dedication { height: 150mm; display: flex; align-items: center;
+              justify-content: center; text-align: center; font-style: italic;
+              font-size: 12pt; break-before: page; padding: 0 12mm; }
+.about { break-before: page; }
+.about h2 { margin-top: 0; }
 .cover .note { font: 8pt Helvetica, Arial, sans-serif; color: #8a8f9c;
                margin-top: 30pt; }
 """
@@ -150,16 +157,33 @@ figcaption { font: 7pt Helvetica, Arial, sans-serif; color: #8a8f9c;
 COVER = """<div class="cover">
 <h1>Does the recognition of truth depend on proof?</h1>
 <div class="sub">In the light of mathematics and modern research</div>
-<div>Muhammad Usman Jamil Bhatti</div>
+<div>From the thinking of Muhammad Usman Jamil Bhatti</div>
+<div>Written by Claude</div>
 <div class="note">English working draft, for review only. The booklet is
 printed in Urdu; English titles are working translations. Picture IDs in
 small grey type are for reviewers and will not be printed.</div>
 </div>"""
 
 
+def front_matter():
+    """The dedication page, then the note on how the booklet was written."""
+    lines, _, _ = split(os.path.join(ROOT, "en", "front-matter.md"))
+    text = "\n".join(lines)
+    out = []
+    for section in re.split(r"^## ", text, flags=re.M)[1:]:
+        head, _, body = section.partition("\n")
+        if head.strip() == "Dedication":
+            out.append(f'<div class="dedication"><p>'
+                       f'{inline(" ".join(body.split()))}</p></div>')
+        else:
+            out.append(f'<div class="about"><h2>{inline(head.strip())}</h2>'
+                       f'{convert(body.split(chr(10)))}</div>')
+    return "\n".join(out)
+
+
 def main():
     os.makedirs(os.path.join(OUT, "en"), exist_ok=True)
-    parts, answers, reading = [COVER], [], []
+    parts, answers, reading = [COVER, front_matter()], [], []
     for path in sorted(glob.glob(os.path.join(ROOT, "en", "0*.md"))):
         lines, ans, rd = split(path)
         parts.append(convert(lines))

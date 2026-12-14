@@ -9,7 +9,8 @@ booklet is more likely to be picked up and finished.
 
 **Subtitle:** ریاضی اور جدید تحقیق کی روشنی میں
 
-**Author:** Muhammad Usman Jamil Bhatti
+**Author:** Muhammad Usman Jamil Bhatti (the line of thought). The text is
+written by Claude, and the front matter says so (`en/front-matter.md`).
 
 ## What the booklet does
 
