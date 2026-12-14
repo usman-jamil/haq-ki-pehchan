@@ -508,3 +508,9 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 | ID | Result | Open |
 | --- | --- | --- |
 | 3.7 | Dress redrawn: the short V-neck top and straight trousers read as hospital scrubs. The kameez now reaches the knee, with a round collar band, a short buttoned placket and a slit up each side showing the back panel; the shalwar is loose, with soft folds, gathered into a cuff at each ankle. The greys are gone: the text lines on the notices, the heading bar, the strip-light end caps and the bag are now ink lightened with its blue kept (`ink_light()` in `tools/ch3_illustrations/notice.py`), because `tint()` fades ink towards the warm paper and reads as neutral grey at low strength. The floor shadow now sits under the shoes. Layout, board, bordered notice, pose and expression unchanged | None |
+
+### Review of 3.7, round 2
+
+| ID | Verdict | Open |
+| --- | --- | --- |
+| 3.7 | Keep. He now wears a proper shalwar kameez: a knee-length kameez with a buttoned placket and side slits, and a loose shalwar gathered at the ankle. The greys are gone | Minor: the light tint on the notice lines and the strip-light caps reads as a fairly bright periwinkle blue rather than a soft ink tint. Acceptable; tone it down towards ink if it looks loud on a printed proof |
