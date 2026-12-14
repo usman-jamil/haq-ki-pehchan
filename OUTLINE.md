@@ -24,7 +24,7 @@ illustrations, puzzles, answers and further reading.
 | 3 | Seeing from outside | Pillar 2 | No system can fully certify itself | Can a set contain everything? |
 | 4 | Can AI escape? | Closes the escape route | The limits bind machines too | What can a machine never compute? |
 | 5 | What cannot be measured | Bridge to life | What matters most to us is not measurable; progress alone has not been enough | Prove that cruelty is wrong |
-| 6 | The turn | The step faith takes | A truth beyond comprehension could point to a Creator | Can "only the verified is true" be verified? |
+| 6 | The turn | Step E argued; step F, the step faith takes | A truth beyond comprehension could point to a Creator | Can "only the verified is true" be verified? |
 | 7 | Open questions | Close | No verdict; questions to carry | |
 
 ## How the argument is built
@@ -35,8 +35,8 @@ illustrations, puzzles, answers and further reading.
 | B | Some truths cannot be formally proven | Proven (Gödel) |
 | C | No system or machine escapes B | Proven (Gödel, Turing) |
 | D | The same pattern appears in human life | A parallel, argued in ch5, not a theorem |
-| E | Some truth is beyond human comprehension | A step of faith, stated as such in ch6 |
-| F | This could point to a Creator | An invitation. Never presented as proof |
+| E | Some truth is beyond human comprehension | Widely agreed, not a theorem. Argued in ch6; many who do not believe accept it |
+| F | This could point to a Creator | A step of faith, stated as such in ch6, with the naturalist reading beside it. An invitation. Never presented as proof |
 
 ## Wording rule
 

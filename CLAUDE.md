@@ -35,7 +35,10 @@ before changing anything.
 5. **End with questions.** The final chapter gives no verdict.
 6. **Keep three phrases apart.** "Beyond proof" for Gödel and Turing
    (chapters 2 to 4), "beyond measurement" for chapter 5, and "beyond
-   comprehension" only in chapter 6, marked as the step faith takes.
+   comprehension" only in chapter 6, argued as widely agreed but not a
+   theorem. The step of faith is the next one, that this could point to
+   a Creator, and it is always marked as such, with the naturalist
+   reading given equal room.
 7. **P vs NP is a doorway, not a pillar.** It is unproven. Nothing in the
    argument may rest on it.
 8. **Plain language.** No jargon without a one-line explanation. A reader
