@@ -32,7 +32,8 @@ Ready-to-paste prompts, one file per chapter, in `notes/prompts/`
 (chapter 1: `notes/prompts/ch1-claude-design.md`; chapter 2:
 `notes/prompts/ch2-claude-design.md`; chapter 3:
 `notes/prompts/ch3-claude-design.md`; chapter 4:
-`notes/prompts/ch4-claude-design.md`). Each file starts with a
+`notes/prompts/ch4-claude-design.md`; chapter 5:
+`notes/prompts/ch5-claude-design.md`). Each file starts with a
 shared style block that carries the rules above.
 
 ## Status values
@@ -71,6 +72,11 @@ at `draft`.
 | 4.3 | 4 | Figure | Two kinds of limit: a long but finite list of routes, and a road ending at a barrier (`ch4-two-limits.svg`) | half page | draft |
 | 4.4 | 4 | Illustration | Village courtyard at night: a small oil lamp and a lantern held high; the larger circle of light has a longer edge | half width | sketch |
 | 4.5 | 4 | Figure | The three layers: "found" grown by AI, the proven gap unchanged (`ch4-ai-layers.svg`) | half page | draft |
+| 5.1 | 5 | Illustration | Hospital ward at night: a bedside monitor measuring an old man's pulse, and a young woman holding his hand | full width | brief |
+| 5.2 | 5 | Figure | Two columns: measured readings, and things lived by with no instrument (`ch5-measured.svg`) | half page | draft |
+| 5.3 | 5 | Illustration | A student's desk of measuring instruments around a blank card ("Cruelty is wrong") | half width | brief |
+| 5.4 | 5 | Illustration | Young man on a new motorbike at a fast road junction, looking up at a signpost with blank arms | half page | brief |
+| 5.5 | 5 | Figure | A parallel, not a proof: proved inside true (mathematics) beside measured inside what we live by (life) (`ch5-parallel.svg`) | half page | draft |
 
 ## Review of the chapter 1 sketches
 

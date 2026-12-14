@@ -29,6 +29,12 @@ confirm.
 | perfect checker | کامل جانچنے والا (?) | Ch4 puzzle |
 | Ulta (the contrary program) | اُلٹا | Name of the program in ch4; keep as a name |
 | undecidable | ناقابلِ فیصلہ (?) | Ch4 avoids the word in the text; for notes and answers |
+| to measure | ناپنا (?) | ماپنا is the alternative spelling |
+| measurement | پیمائش | |
+| beyond measurement | پیمائش سے ماورا (?) | Ch5 only (wording rule) |
+| cruelty | ظلم (?) | بے رحمی is the alternative; ظلم also means injustice |
+| means and ends | ذرائع اور مقاصد | |
+| a parallel (not a proof) | مماثلت (?) | Never دلیل or ثبوت in this sense |
 | consistent (of a system) | (?) | Needs a proofreader's choice. Ch2 says "free of contradiction", which may suggest تضاد سے پاک (?) |
 | verify | تصدیق کرنا | |
 | the unseen | غیب | |
