@@ -4,9 +4,37 @@ Every illustration and figure in the booklet, so the illustrator has one
 list to work from. The full brief for each sits in the chapter file where
 the illustration appears.
 
+## On hold (14 December 2026)
+
+At the author's request, the illustrations were taken out of the chapters
+until the text is complete. Pictures will then be chosen afresh from the
+content. Every row in the list below that is not named here is **on hold**:
+its brief is no longer in a chapter file, and its files stay in
+`en/illustrations/` and `en/figures/` so nothing is lost. The briefs can be
+recovered from git (the chapter files before commit "chapters: take the
+illustrations out for now").
+
+Still in the text:
+
+| ID | Where | Kind | Subject | File |
+| --- | --- | --- | --- | --- |
+| I.1 | Introduction | Figure | The three layers (was 2.6) | `en/figures/ch2-three-layers.svg` |
+| I.2 | Introduction | Figure | The path as seven stepping stones (was 6.2) | `en/figures/ch6-path.svg` |
+| I.3 | Introduction | Figure | The bridge: "whatever checks out is true", assumed from outside (was 3.6; inner label now "Found quickly", as in I.1) | `en/figures/ch3-bridge.svg` |
+| I.4 | Introduction | Figure | Measured, and not measured (was 5.2) | `en/figures/ch5-measured.svg` |
+| I.5 | Introduction | Figure | The parallel, mathematics and life (was 5.5) | `en/figures/ch5-parallel.svg` |
+| I.6 | Introduction | Figure | Beyond proof and beyond comprehension (was 6.3) | `en/figures/ch6-step.svg` |
+| I.7 | Introduction | Figure | Common ground, two readings (was 7.2) | `en/figures/ch7-readings.svg` |
+| 1.2 | Chapter 1 | Figure | Eight cities on the map; the puzzle needs it | `en/figures/ch1-map-cities.svg` |
+| 1.3 | Chapter 1 | Figure | Distance chart; the puzzle needs it | `en/figures/ch1-distance-chart.svg` |
+| 7.3 | Inside back cover | Figure | Bookmark with the five questions | `en/figures/ch7-bookmark.svg` |
+
+The style rules below apply when illustrations return.
+
 ## Style rules
 
-- Illustrations are there to draw the reader in: use them generously.
+- Illustrations are there to draw the reader in, and each must serve the
+  text it sits beside.
 - People wear Pakistani dress (shalwar kameez, kurta, waistcoat, sherwani,
   dupatta, chador, Jinnah cap, school uniform) and appear in Pakistani
   settings: homes, rooftops, bazaars, schools, bus terminals, trucks.

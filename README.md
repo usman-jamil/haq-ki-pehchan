@@ -1,9 +1,9 @@
 # Haq ki Pehchan
 
 A short Urdu booklet for curious young readers in Pakistan, to be printed
-and distributed free. It must stay short: no more than 40 to 50 printed
-pages in all, because reading books is not a widespread habit and a thin
-booklet is more likely to be picked up and finished.
+and distributed free. It must stay a booklet, not a book: no more than
+100 printed pages in all, because reading books is not a widespread habit
+and a thin booklet is more likely to be picked up and finished.
 
 **Title:** کیا حق کی پہچان ثبوت کی محتاج ہے؟
 
@@ -22,8 +22,14 @@ human life, and invites the reader to consider that a truth beyond our
 comprehension could point to a Creator. It ends with questions, not a
 verdict. See `OUTLINE.md` for how the argument is built.
 
-It is printed in full colour and illustrated throughout, with people and
-places from Pakistan.
+A short introduction sets out the aim and the whole path in plain words,
+with seven summary diagrams, before the mathematics starts. The preface
+says, in the author's voice and without arguing it, where his own hope
+lies: حق, truth, is also al-Haqq, a name of Allah.
+
+It will be printed in full colour. Illustrations are on hold until the
+text is complete; then they will be chosen from the content, with people
+and places from Pakistan.
 
 ## How we work
 
@@ -47,6 +53,7 @@ places from Pakistan.
 | `notes/glossary.md` | English to Urdu terms, kept consistent |
 | `notes/illustrations.md` | Illustration and figure list for the illustrator |
 | `notes/design.md` | Colour palette, type and print notes |
+| `notes/reviews/` | Reviews of the drafts, including the theology and coherence review |
 | `en/figures/` | Diagrams drawn as SVG |
 | `tools/` | Scripts that draw figures and check puzzle answers |
 | `CLAUDE.md` | Instructions for Claude when working in this repo |
@@ -56,6 +63,7 @@ places from Pakistan.
 | # | Chapter | English | Verified | Urdu | Proofread |
 | --- | --- | --- | --- | --- | --- |
 | 0 | Preface | draft | no | no | no |
+| – | Introduction | draft | no | no | no |
 | 1 | A puzzle and a question | draft | no | no | no |
 | 2 | The shock | draft | no | no | no |
 | 3 | Seeing from outside | draft | no | no | no |

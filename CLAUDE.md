@@ -30,13 +30,17 @@ before changing anything.
    fine; comparison with others is not.
 4. **One idea per chapter, one puzzle per chapter.** Each chapter has a
    stated role in the argument (see `OUTLINE.md`); a passage that does not
-   serve that role is cut. Keep to the word budget in `OUTLINE.md` (about
-   1,000 English words a chapter, up to 1,400 for chapter 1).
+   serve that role is cut. Each idea and puzzle is explained with plain
+   worked examples (a rule, an axiom and a proof; a truth; how a
+   self-contradiction works), so a reader new to it can follow. Keep to
+   the word budget in `OUTLINE.md`.
 5. **End with questions.** The final chapter gives no verdict.
 6. **Keep three phrases apart.** "Beyond proof" for Gödel and Turing
    (chapters 2 to 4), "beyond measurement" for chapter 5, and "beyond
    comprehension" only in chapter 6, argued as widely agreed but not a
-   theorem. The step of faith is the next one, that this could point to
+   theorem. Two exceptions: the introduction previews all three phrases,
+   each tied to its chapter and its standing, and the preface may state
+   the author's own belief in truth beyond comprehension, as his belief. The step of faith is the next one, that this could point to
    a Creator, and it is always marked as such, with the naturalist
    reading given equal room.
 7. **P vs NP is a doorway, not a pillar.** It is unproven. Nothing in the
@@ -47,14 +51,21 @@ before changing anything.
    (Quran 10:6), in English and in Urdu alike. Do not print translations:
    they cannot carry the full expression of the Arabic and can mislead.
    The text may state the idea an ayah is cited for; the proofreaders
-   confirm that each reference supports that idea.
+   confirm that each reference supports that idea. Cite the Quran where it
+   invites looking, reflecting, questioning and asking for evidence, and
+   where the booklet describes the Islamic tradition. Never use an ayah as
+   a premise in the argument.
 10. **Neutral on humans and machines.** Machines are tools people build to
     pursue their own goals. The booklet does not argue that human minds
     escape the limits machines face, nor that they do not.
-11. **Illustrate generously.** Every chapter carries several illustrations.
-    People are shown in Pakistani dress and Pakistani settings. Briefs go
-    in the chapter file and are listed in `notes/illustrations.md`;
-    diagrams are drawn as SVG in `en/figures/` by scripts in `tools/`.
+11. **Illustrations are on hold.** Since 14 December 2026 the chapters
+    carry no illustrations until the text is complete; then pictures are
+    chosen afresh from the content. Kept now: the seven summary diagrams
+    in the introduction, the chapter 1 map and distance chart (the puzzle
+    needs them), and the bookmark. When pictures return, people are shown
+    in Pakistani dress and Pakistani settings, briefs go in the chapter
+    file and are listed in `notes/illustrations.md`, and diagrams are
+    drawn as SVG in `en/figures/` by scripts in `tools/`.
 12. **Keep examples on topic.** Choose examples that carry the idea without
     pulling attention elsewhere (no weddings, family feuds or named
     characters whose story competes with the point).
@@ -80,9 +91,16 @@ before changing anything.
 - "AI" replaces مصنوعی ذہانت everywhere.
 - Subtitle: ریاضی اور جدید تحقیق کی روشنی میں, one line. The question about AI
   is left off the subtitle because only chapter 4 is about it.
-- Length: 40 to 50 printed pages at most, all in.
-- Seven chapters plus a preface, following the single direction in
-  `OUTLINE.md`. The heritage chapter is removed.
+- Length: this is a booklet, not a book: 100 printed pages at most, all
+  in. (The earlier 40 to 50 page limit was lifted on 14 December 2026.)
+- Seven chapters plus a preface and an introduction, following the
+  single direction in `OUTLINE.md`. The introduction states the aim and
+  the whole train of thought in plain words before the mathematics
+  starts. The heritage chapter is removed.
+- The preface leans, implicitly, towards a higher truth (Allah): the
+  title word حق is also al-Haqq, a name of Allah, and the preface says so
+  once, as the author's hope. The chapters keep the argument fair to
+  both readings. See `notes/reviews/theology-review.md`.
 - Printed in full colour on good paper, with a four-colour palette (ink,
   green, terracotta, saffron) on a cream page. Finding, checking and true
   have fixed colours and icons. See `notes/design.md`.
@@ -94,7 +112,10 @@ before changing anything.
 
 ## Open decisions
 
-None at present.
+- Whether the chapters, and not only the preface, should lean towards
+  belief (theology review, item 6 and "Tensions left open").
+- A scholar's reading of the preface and chapter 6 for the theology,
+  separate from the Urdu proofreading, before print.
 
 ## Commits
 
