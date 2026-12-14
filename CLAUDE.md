@@ -25,6 +25,9 @@ before changing anything.
    bil-ghayb) are presented as parallels, never as derivations.
 3. **No mention of the West, and no comparison between civilisations.**
    Never argue against science; the booklet respects it and builds on it.
+   Never be critical or dismissive of the West, or of countries and
+   people who do not believe. Honest reflection on our own society is
+   fine; comparison with others is not.
 4. **One idea per chapter, one puzzle per chapter.** Each chapter has a
    stated role in the argument (see `OUTLINE.md`); a passage that does not
    serve that role is cut. Keep to the word budget in `OUTLINE.md` (about
