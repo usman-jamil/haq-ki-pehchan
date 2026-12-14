@@ -254,3 +254,48 @@ The two sides must look alike in shape and clearly different in colour:
 that difference is the message. Labels never sit on a boundary line.
 Cream background.
 ```
+
+---
+
+## Round 2: revision prompts
+
+Use these in the chapter 5 Claude Design project, with the round 1 file
+open (`en/illustrations/ch5/`, SVG preferred), to change only what the
+review found (`notes/illustrations.md`). Paste the shared style block
+first. No round 2 for 5.2 or 5.5.
+
+### 5.1 revision
+
+```text
+Keep the ward, the window, the fan, the beds and curtains, the old man,
+the monitor and drip, the young woman and the nurse, and all colours.
+1. The nurse's desk lamp: remove the large round saffron circles behind
+   her head; a round glow reads as a sun or a halo. Instead, a soft cone
+   of pale saffron light falling from the lamp down onto the desk.
+2. Make the joined hands the clear centre of the picture: larger, at the
+   front edge of the bed, her two hands wrapped round his one hand, with
+   fingers suggested by simple lines. Her arms at natural length.
+```
+
+### 5.3 revision
+
+```text
+Keep everything. One change: the girl's left arm now sticks out sideways
+along the desk at a right angle. Let her forearm rest naturally along the
+near edge of the desk, hand relaxed.
+```
+
+### 5.4 revision
+
+```text
+Keep the evening sky with no sun disc, the city, the flyover, the road,
+the streetlights and the tall signpost with its blank arms.
+Redraw only the rider and his motorbike:
+1. A motorbike at real size (a common 70cc to 125cc street bike), the
+   young man seated properly on the saddle, both feet on the ground,
+   helmet resting on his knee, phone with a simple map shape in one hand.
+2. Turn his head up and towards the signpost: three-quarter view, chin
+   raised, eyes on the blank arms. That look is the whole idea of the
+   picture: he has every means to go; the question is where.
+3. Thoughtful, not lost or sad. Face visible.
+```

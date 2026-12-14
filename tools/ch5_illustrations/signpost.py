@@ -81,40 +81,64 @@ for (y, a, L, r) in [(190, -14, 170, True), (250, 10, 200, False), (318, 8, 160,
 o.append(circle(PX, 150, 10, tint(TERRA, .5), sw=2.4))
 
 # ---- the young man on a new motorbike, stopped at the junction ---------------------------------
+# Round 2: a street bike at real size, the rider seated on the saddle with
+# both feet down, his head turned up towards the signpost (three-quarter view).
 GY = 950
 BIKE = tint(TERRA, .55)
-for wx in (120, 360):                     # wheels
-    o.append(circle(wx, GY - 50, 50, INK, sw=2.6))
-    o.append(circle(wx, GY - 50, 32, tint(SAFF, .2), sw=2))
-    o.append(circle(wx, GY - 50, 8, INK, stroke='none', sw=0))
-o.append(f'<ellipse cx="240" cy="{GY + 2}" rx="210" ry="10" fill="{tint(INK, .14)}"/>')
-o.append(path(f'M120,{GY - 50} L180,{GY - 120} L300,{GY - 124} L360,{GY - 50}', stroke=INK, sw=6))     # frame
-o.append(path(f'M150,{GY - 120} Q160,{GY - 160} 240,{GY - 160} L330,{GY - 150} Q352,{GY - 130} 330,{GY - 110} L180,{GY - 104} Z',
-              fill=BIKE, sw=2.6))                                                                   # tank and body
-o.append(path(f'M120,{GY - 150} Q140,{GY - 168} 190,{GY - 162} L200,{GY - 146} L130,{GY - 140} Z', fill=INK, sw=2))  # seat
-o.append(line(352, GY - 150, 384, GY - 200, sw=5))          # fork up to the bars
-o.append(line(370, GY - 204, 404, GY - 196, sw=6))          # handlebar
-o.append(rect(386, GY - 186, 22, 16, tint(SAFF, .6), sw=2, rx=4))     # headlamp
-o.append(path(f'M70,{GY - 90} Q90,{GY - 112} 130,{GY - 108}', stroke=INK, sw=5))   # rear mudguard
-
-# the rider, seated, facing right, looking up at the signpost
 KAM = tint(GREEN, .28)
-LEG = "o.append(limbq(f'M196,{GY - 168} L282,{GY - 176} L262,{GY - 74}', PAPER, 32))"
-o.append(path(f'M140,{GY - 170} Q130,{GY - 260} 160,{GY - 330} L230,{GY - 334} Q250,{GY - 260} 252,{GY - 170} Z',
-              fill=KAM, sw=2.8))                                                        # kameez, side on
-# helmet resting on his knee
-exec(LEG)
-o.append(f'<ellipse cx="272" cy="{GY - 68}" rx="22" ry="8" fill="{INK}"/>')
-o.append(path(f'M248,{GY - 190} a36,32 0 0 1 72,0 Z', fill=tint(TERRA, .3), sw=2.6))
-o.append(path(f'M288,{GY - 212} q20,4 28,20', stroke=INK, sw=2))
-# the arm holding the phone up in front of him
-o.append(limbq(f'M210,{GY - 320} Q256,{GY - 270} 266,{GY - 300}', KAM, 22))
-o.append(hand(272, GY - 304, 12))
-o.append(f'<g transform="rotate(-20 286 {GY - 316})">' + rect(274, GY - 344, 26, 44, INK, sw=2, rx=5)
-         + rect(277, GY - 339, 20, 34, tint(GREEN, .14), stroke='none', sw=0, rx=2)
-         + path(f'M280,{GY - 312} q6,-8 10,-2 t8,-10', stroke=TERRA, sw=1.8) + circle(296, GY - 324, 2.4, TERRA, stroke='none', sw=0)
+RW, FW, WR = 110, 410, 62                  # rear and front wheel centres, radius
+WY = GY - WR
+o.append(f'<ellipse cx="260" cy="{GY + 2}" rx="250" ry="10" fill="{tint(INK, .14)}"/>')
+# far leg, behind the bike
+o.append(limb([(262, 812), (252, 936)], PAPER, 22, sw=2.6))
+o.append(f'<ellipse cx="262" cy="{GY - 6}" rx="20" ry="8" fill="{INK}"/>')
+for wx in (RW, FW):                         # wheels with spokes
+    o.append(circle(wx, WY, WR, INK, sw=2))
+    o.append(circle(wx, WY, WR - 12, tint(SAFF, .2), sw=2))
+    for k in range(8):
+        t = math.radians(k * 45)
+        o.append(line(wx, WY, wx + (WR - 13) * math.cos(t), WY + (WR - 13) * math.sin(t), sw=1.2))
+    o.append(circle(wx, WY, 9, INK, stroke='none', sw=0))
+o.append(line(RW, WY, 236, 858, sw=7))                                     # swing arm
+o.append(path(f'M60,872 Q66,808 140,810', stroke=INK, sw=13))              # rear mudguard
+o.append(path(f'M60,872 Q66,808 140,810', stroke=BIKE, sw=9))
+o.append(rect(54, 820, 16, 12, tint(TERRA, .7), sw=2, rx=2))                # tail lamp
+o.append(limb([(292, 876), (210, 878), (84, 856)], tint(SAFF, .45), 12, sw=2.4))   # exhaust
+o.append(rect(214, 816, 92, 58, tint(TERRA, .3), sw=2.6, rx=10))           # engine
+for k in range(4):
+    o.append(line(226 + k * 20, 822, 226 + k * 20, 868, stroke=tint(TERRA, .5), sw=2))
+o.append(line(352, 750, 284, 826, sw=8))                                   # down tube
+o.append(line(FW, WY, 362, 730, sw=10))                                    # front fork
+o.append(line(FW, WY, 362, 730, stroke=tint(SAFF, .45), sw=5))
+o.append(path(f'M350,846 Q410,812 468,850', stroke=INK, sw=13))            # front mudguard
+o.append(path(f'M350,846 Q410,812 468,850', stroke=BIKE, sw=9))
+o.append(path('M130,816 L236,810 L246,852 L150,854 Z', fill=BIKE, sw=2.6))   # side panel
+o.append(path('M236,796 Q246,752 300,744 L352,742 Q368,752 358,790 L300,800 Z', fill=BIKE, sw=2.8))   # tank
+o.append(path('M104,806 Q112,786 176,782 L246,786 Q256,798 244,808 L118,814 Z', fill=INK, sw=2))       # saddle
+o.append(circle(386, 752, 15, tint(SAFF, .6), sw=2.6))                     # headlamp
+o.append(line(340, 722, 396, 712, sw=7))                                   # handlebar
+o.append(rect(386, 706, 20, 12, INK, stroke='none', sw=0, rx=4))
+
+# the rider, seated on the saddle
+o.append(path('M162,842 Q150,740 178,664 Q206,650 240,656 Q256,720 260,838 Z', fill=KAM, sw=2.8))      # kameez, side on
+o.append(limbq('M206,800 L292,800 L288,936', PAPER, 30))                    # near leg, foot down
+o.append(f'<ellipse cx="302" cy="{GY - 6}" rx="22" ry="8" fill="{INK}"/>')
+o.append(path('M240,784 a34,30 0 0 1 68,0 Z', fill=tint(TERRA, .3), sw=2.6))   # helmet on his knee
+o.append(path('M268,762 q22,0 36,18', stroke=INK, sw=2))
+# the arm holding the phone low over the helmet
+o.append(limb([(216, 676), (228, 744), (270, 748)], KAM, 22, sw=2.6))
+o.append(f'<g transform="rotate(-24 284 738)">' + rect(272, 718, 24, 40, INK, sw=2, rx=5)
+         + rect(275, 723, 18, 30, tint(GREEN, .14), stroke='none', sw=0, rx=2)
+         + path('M278,748 q5,-7 9,-2 t7,-10', stroke=TERRA, sw=1.8) + circle(291, 734, 2.2, TERRA, stroke='none', sw=0)
          + '</g>')
-o.append(head(206, GY - 370, 36, SKIN2, hair='short', expr='flat', look=(.9, -.8)))
+o.append(hand(272, 750, 11))
+# head turned up towards the signpost: three-quarter view, chin raised
+o.append(rect(206, 630, 30, 34, SKIN2, sw=2.4))                            # neck
+o.append(f'<g transform="rotate(-22 222 618)">')
+o.append(head(222, 618, 31, SKIN2, hair='short', expr='flat', look=(1, -1)))
+o.append(f'<ellipse cx="198" cy="624" rx="6" ry="9" fill="{SKIN2}" stroke="{INK}" stroke-width="2.2"/>')   # ear, on the far side of the face
+o.append(path('M252,616 q8,6 1,10', fill=SKIN2, stroke=INK, sw=2.2))        # nose, turned to the right
+o.append('</g>')
 
 open(OUT + '/5.4-blank-signpost.svg', 'w').write(svg(W, H, ''.join(o)))
 print('ok')

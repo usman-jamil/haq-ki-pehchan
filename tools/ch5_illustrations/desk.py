@@ -93,9 +93,9 @@ o.append('</g>')
 gx = 610
 o.append(rect(gx - 14, 820, 28, 36, SKIN, sw=2.4))            # the neck
 o.append(kameez(gx, 846, 150, 176, 1010, PAPER, sw=2.8))
-# the other arm lies along the desk edge
-o.append(limb([(gx - 62, 866), (gx - 116, 912), (gx - 176, 912)], PAPER, 26, sw=2.6))
-o.append(hand(gx - 182, 910, 13))
+# round 2: her left forearm rests along the near edge of the desk, hand relaxed
+o.append(limb([(gx - 62, 866), (gx - 88, 914), (gx - 20, 930)], PAPER, 26, sw=2.6))
+o.append(f'<ellipse cx="{gx - 8}" cy="932" rx="15" ry="10" fill="{SKIN}" stroke="{INK}" stroke-width="2.4"/>')
 o.append(head(gx, 790, 46, SKIN, hair='none', expr='think', look=(-.8, -.6), cover=PAPER))
 # elbow on the desk edge, forearm straight up, fist under the chin
 o.append(limb([(gx + 60, 866), (gx + 58, 924), (gx + 22, 848)], PAPER, 26, sw=2.6))

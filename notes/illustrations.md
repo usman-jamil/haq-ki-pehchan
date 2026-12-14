@@ -250,3 +250,25 @@ meaning icons, on its mathematics side.
 | 5.3 | Desk seen from above at an angle under a daylight window: ruler, thermometer, kitchen scale with a dial, stopwatch (ticks only), rolled tape and pencil round a blank white card. The girl in white uniform and dupatta at the near edge, chin on her fist, puzzled | The stopwatch and pencil sit close to the card's edge; fine at half width |
 | 5.4 | Evening junction: terracotta-to-saffron sky with no sun disc, city towers with lit windows, a flyover with light streaks, a wide road with lane dashes and soft traffic streaks, streetlights coming on. The young man on a new terracotta motorbike, helmet on his knee, phone with a simple map line, looking up at a tall post with five blank arms | The motorbike is simple and a little toy-like; the rider sits high on it. His look up to the signpost relies on the eyes alone |
 | 5.5 | Same ellipses and pills as the source. Mathematics side with the sun and tick of 2.6; life side in ink only, light ink fill outside, cream inside, dashed pill. "Similar shape, not a proof" box on the dashed line | None |
+
+### Review of chapter 5 round 1
+
+| ID | Verdict | Still open |
+| --- | --- | --- |
+| 5.1 | Keep, with two fixes | (1) The desk lamp's glow is drawn as large concentric saffron circles behind the nurse's head. That reads as a sun, which means "true", or as a halo. Make it a soft cone of light falling down onto the desk. (2) The joined hands, the centre of the idea, are a small knot of circles. Draw them larger and clearer: her two hands wrapped round his one, at the front edge of the bed. The monitor (ink pulse, plain bars, no numbers) is right, and both sides get equal weight |
+| 5.2 | Keep. Wording exact; dashed tiles empty; neither panel favoured | None |
+| 5.3 | Keep | Minor: the girl's left arm sticks out sideways along the desk at a right angle. Let it rest naturally on the desk edge. The instruments, the blank card and her puzzled face carry the idea |
+| 5.4 | Redo the rider | The blank signpost and the evening city work, with no sun disc. But the rider looks straight ahead, not up at the signpost, so the picture loses its one action: "where to?". The motorbike is toy-sized under him and he floats above the seat. Turn his head up and towards the signpost (three-quarter view, chin raised); draw the motorbike at real size with him seated on it |
+| 5.5 | Keep. Same shapes, different colours; mathematics side with sun and tick, life side ink only with the dashed "A parallel" pill | None |
+
+### Round 2 result (5.1, 5.3, 5.4)
+
+Built from the round 2 prompts in `notes/prompts/ch5-claude-design.md` by
+changing `ward.py`, `desk.py` and `signpost.py`; SVG, PNG (2x) and the
+three canvas artboards updated. No change to 5.2 or 5.5.
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 5.1 | The round saffron glow behind the nurse is gone; a soft cone of pale saffron light falls from the lamp onto the desk. The joined hands are now larger, at the front edge of the bed: his darker hand lies across her lower hand, and her other hand closes over it, thumb along the top and three fingers curled over the back of his hand. Her arms reach naturally from the stool | The hands are still small against the whole frame (about a twelfth of its width); check on a proof that they read as the centre |
+| 5.3 | Her left forearm now rests along the near edge of the desk, hand relaxed in front of her | None |
+| 5.4 | Rider and bike redrawn: a street bike at real size with spoked wheels, engine, exhaust, tank, saddle and headlamp; the young man seated on the saddle, both feet on the ground, helmet on his knee, phone with a map line in his hand. His head is turned up towards the signpost in three-quarter view, chin raised, nose and eyes towards the blank arms | The bike frame is simplified; the far foot shows just behind the near one |

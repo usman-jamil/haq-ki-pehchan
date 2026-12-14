@@ -73,8 +73,11 @@ o.append(back_bed(120, 190))
 o.append(back_bed(440, 120))
 
 # ---- the nurses' desk at the far end, with its lamp -------------------------------------
-o.append(f'<ellipse cx="1110" cy="330" rx="110" ry="110" fill="{tint(SAFF, .22)}"/>')
-o.append(f'<ellipse cx="1110" cy="330" rx="60" ry="60" fill="{tint(SAFF, .32)}"/>')
+# round 2: a soft cone of lamplight falling onto the desk (no round glow, which reads as a sun or halo)
+o.append('<defs><linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">'
+         f'<stop offset="0" stop-color="{tint(SAFF, .5)}" stop-opacity=".9"/>'
+         f'<stop offset="1" stop-color="{tint(SAFF, .4)}" stop-opacity=".45"/></linearGradient></defs>')
+o.append('<path d="M1052,360 L1084,360 L1170,412 L1006,412 Z" fill="url(#cone)"/>')
 o.append(head(1100, 346, 17, SKIN, hair='none', expr='flat', look=(.2, 1), sw=2.2, cover=PAPER))
 o.append(kameez(1100, 366, 50, 60, 420, PAPER, sw=2.2))
 o.append(limb([(1118, 376), (1130, 404), (1142, 408)], PAPER, 9, sw=2))
@@ -139,7 +142,7 @@ o.append(hand(cx + 60, 566, 13, SKIN2))
 o.append(path('M776,250 C776,380 730,450 704,522', stroke=INK, sw=1.6))   # the drip line to his arm
 o.append(rect(cx + 64, 520, 16, 10, PAPER, sw=1.6, rx=2))
 # his right arm (our left) reaches to her
-o.append(limb([(cx - 66, 448), (cx - 92, 510), (cx - 138, 548)], GOWN, 26, sw=2.6))
+o.append(limb([(cx - 66, 448), (cx - 104, 524), (cx - 162, 598)], GOWN, 26, sw=2.6))
 
 # ---- the young woman on a stool, holding his hand in both of hers ------------------------------
 wx = 330
@@ -153,13 +156,21 @@ o.append(kameez(wx, 452, 92, 112, 660, tint(SAFF, .3), sw=2.8))
 # dupatta over the head and down the back
 o.append(path(f'M{wx - 52},460 Q{wx - 64},560 {wx - 54},650 L{wx - 30},650 Q{wx - 40},560 {wx - 20},470 Z', fill=DUP, sw=2.6))
 o.append(head(wx, 404, 36, SKIN, hair='none', expr='smile', look=(.8, .4), cover=DUP))
-# both her arms forward to his hand
-HX, HY = 486, 560
-o.append(limbq(f'M{wx + 30},470 Q{wx + 70},540 {HX - 18},{HY + 6}', tint(SAFF, .3), 20))
-o.append(limbq(f'M{wx + 36},492 Q{wx + 110},580 {HX - 4},{HY + 18}', tint(SAFF, .3), 20))
-o.append(hand(HX + 4, HY - 2, 13, SKIN2))                  # his hand
-o.append(hand(HX - 12, HY + 4, 13, SKIN))                  # hers, below
-o.append(f'<ellipse cx="{HX + 4}" cy="{HY + 14}" rx="15" ry="11" fill="{SKIN}" stroke="{INK}" stroke-width="2.4"/>')  # hers, over
+# round 2: the joined hands larger, at the front edge of the bed: her two hands round his one
+HX, HY = 452, 604
+SL = tint(SAFF, .3)
+o.append(limbq(f'M{wx + 30},470 Q{wx + 60},566 {HX - 18},{HY + 16}', SL, 22))   # her lower arm
+o.append(f'<ellipse cx="{HX - 2}" cy="{HY + 16}" rx="26" ry="11" fill="{SKIN}" stroke="{INK}" stroke-width="2.4"/>')   # her hand, under his
+# his hand: larger, darker, lying across hers
+o.append(f'<g transform="rotate(-16 {HX + 8} {HY})"><ellipse cx="{HX + 8}" cy="{HY}" rx="32" ry="16" fill="{SKIN2}" stroke="{INK}" stroke-width="2.6"/>'
+         f'<path d="M{HX - 14},{HY - 4} q-6,6 0,12 M{HX - 20},{HY + 2} h-6" fill="none" stroke="{INK}" stroke-width="2"/></g>')
+o.append(limbq(f'M{wx + 38},494 Q{wx + 86},556 {HX - 26},{HY - 12}', SL, 22))   # her upper arm
+# her other hand over his, thumb along the top, fingers curling down over the back of his hand
+o.append(f'<ellipse cx="{HX - 16}" cy="{HY - 10}" rx="20" ry="13" fill="{SKIN}" stroke="{INK}" stroke-width="2.4"/>')
+for k in range(3):                                                                # three fingers over the back of his hand
+    x = HX + 2 + k * 9
+    o.append(f'<ellipse cx="{x}" cy="{HY - 4 + k}" rx="5" ry="10" fill="{SKIN}" stroke="{INK}" stroke-width="2" transform="rotate(-24 {x} {HY - 4 + k})"/>')
+o.append(path(f'M{HX - 30},{HY - 20} q12,-8 26,-2', stroke=INK, sw=2))          # her thumb
 
 open(OUT + '/5.1-monitor-and-hand.svg', 'w').write(svg(W, H, ''.join(o)))
 print('ok')
