@@ -116,25 +116,34 @@ o.append(path(f'M{hx - 30},{hy - 38} Q{hx - 34},{hy - 72} {hx},{hy - 74} Q{hx + 
 o.append(path(f'M{hx - 26},{hy - 52} Q{hx},{hy - 66} {hx + 28},{hy - 50} M{hx - 22},{hy - 62} Q{hx + 4},{hy - 74} {hx + 24},{hy - 60}',
               stroke=tint(INK, .35), sw=1.8))
 
-# ---- the girl lying back on the sand, hands behind her head, looking straight up ----------------------------
-gx, gy = 720, 716            # her head
+# ---- the girl lying on her back, seen from the side, looking up at the stars (round 2) -------------------
+gx, gy = 712, 722            # her head
 DUP = tint(TERRA, .42)
 GKAM = tint(GREEN, .25)
-o.append(f'<ellipse cx="{gx + 110}" cy="{gy + 30}" rx="150" ry="10" fill="{tint(INK, .2)}" opacity=".4"/>')
-# body lying to the right: kameez then shalwar, as flat shapes on the sand
-o.append(path(f'M{gx + 24},{gy - 16} Q{gx + 90},{gy - 26} {gx + 150},{gy - 18} L{gx + 154},{gy + 26} Q{gx + 90},{gy + 30} {gx + 24},{gy + 22} Z',
-              fill=GKAM, sw=2.6))
-o.append(path(f'M{gx + 150},{gy - 14} L{gx + 238},{gy - 6} L{gx + 238},{gy + 8} L{gx + 152},{gy + 20} Z', fill=PAPER, sw=2.6))
-o.append(path(f'M{gx + 150},{gy + 2} L{gx + 234},{gy + 2}', stroke=INK, sw=1.6))
-o.append(f'<ellipse cx="{gx + 246}" cy="{gy - 4}" rx="7" ry="10" fill="{INK}"/>')
-o.append(f'<ellipse cx="{gx + 246}" cy="{gy + 12}" rx="7" ry="10" fill="{INK}"/>')
-# dupatta loose over her shoulders
-o.append(path(f'M{gx + 22},{gy - 24} Q{gx + 70},{gy - 34} {gx + 96},{gy - 20} L{gx + 92},{gy + 24} Q{gx + 60},{gy + 32} {gx + 22},{gy + 26} Z',
-              fill=DUP, sw=2.4))
-# arms: elbows out, hands behind her head
-o.append(limb([(gx + 34, gy - 18), (gx + 2, gy - 52), (gx - 26, gy - 18)], GKAM, 14, sw=2.4))
-o.append(limb([(gx + 34, gy + 18), (gx + 6, gy + 44), (gx - 26, gy + 16)], GKAM, 14, sw=2.4))
-o.append(f'<g transform="rotate(-90 {gx} {gy})">' + head(gx, gy, 25, SKIN, hair='none', expr='smile', look=(1, 0), cover=DUP) + '</g>')
+o.append(f'<ellipse cx="{gx + 110}" cy="{gy + 22}" rx="150" ry="9" fill="{tint(INK, .2)}" opacity=".4"/>')
+# legs, knees bent: shalwar, feet flat on the sand
+o.append(limb([(gx + 120, gy + 10), (gx + 176, gy - 34), (gx + 222, gy + 14)], PAPER, 24, sw=2.6))
+o.append(f'<ellipse cx="{gx + 230}" cy="{gy + 20}" rx="14" ry="6" fill="{INK}"/>')
+# body along the sand: kameez
+o.append(limb([(gx + 30, gy + 6), (gx + 128, gy + 8)], GKAM, 34, sw=2.6))
+o.append(path(f'M{gx + 112},{gy - 10} Q{gx + 140},{gy - 18} {gx + 152},{gy - 6} L{gx + 138},{gy + 22} L{gx + 112},{gy + 24} Z', fill=GKAM, sw=2.4))   # kameez hem over the thigh
+# far arm, then near arm: elbows up beside her head, hands folded behind it
+o.append(limb([(gx + 34, gy - 4), (gx - 2, gy - 66), (gx - 22, gy + 2)], tint(GREEN, .35), 13, sw=2.2))
+o.append(limb([(gx + 40, gy - 2), (gx + 8, gy - 64), (gx - 18, gy + 6)], GKAM, 14, sw=2.4))
+# dupatta behind her head, on the sand
+o.append(f'<ellipse cx="{gx - 6}" cy="{gy + 6}" rx="34" ry="22" fill="{DUP}" stroke="{INK}" stroke-width="2.4"/>')
+# head in profile, face turned up to the sky: forehead, nose, lips, chin along the top
+o.append(path(f'M{gx - 17},{gy - 14} Q{gx - 12},{gy - 22} {gx - 4},{gy - 22} L{gx + 2},{gy - 31} Q{gx + 6},{gy - 30} {gx + 7},{gy - 23} '
+              f'Q{gx + 11},{gy - 25} {gx + 12},{gy - 21} Q{gx + 17},{gy - 22} {gx + 20},{gy - 16} Q{gx + 25},{gy - 8} {gx + 22},{gy - 2} '
+              f'A22,22 0 1 1 {gx - 17},{gy - 14} Z', fill=SKIN, sw=2.4))
+o.append(circle(gx - 6, gy - 13, 2.4, INK, stroke='none', sw=0))                         # eye, open, looking up
+o.append(path(f'M{gx - 12},{gy - 18} q4,-3 9,-2', stroke=INK, sw=1.8))                   # brow
+o.append(path(f'M{gx + 8},{gy - 22} l3,1', stroke=INK, sw=1.6))                           # lips
+# dupatta round the back of her head and over her shoulders
+o.append(path(f'M{gx - 21},{gy - 7} A22,22 0 0 0 {gx + 17},{gy + 14}', stroke=INK, sw=13))
+o.append(path(f'M{gx - 21},{gy - 7} A22,22 0 0 0 {gx + 17},{gy + 14}', stroke=DUP, sw=8))
+o.append(path(f'M{gx + 16},{gy + 10} Q{gx + 24},{gy - 4} {gx + 34},{gy - 10} Q{gx + 58},{gy - 16} {gx + 80},{gy - 8} '
+              f'L{gx + 80},{gy + 22} Q{gx + 54},{gy + 28} {gx + 18},{gy + 20} Z', fill=DUP, sw=2.4))
 
 open(OUT + '/6.1-desert-sky.svg', 'w').write(svg(W, H, ''.join(o)))
 print('ok')

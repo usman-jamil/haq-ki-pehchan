@@ -78,15 +78,15 @@ def step():
     o.append(sun_icon(262, 158, .6))
     o.append(text(284, 165, 'True', 18, bold=True, anchor='start'))
     # Goedel's statement: a small ink star, beyond proof yet understood
-    sx, sy = 462, 196
+    sx, sy = 440, 168   # round 2: well inside the circle, away from its edge
     pts = []
     for k in range(10):
         r = 11 if k % 2 == 0 else 4.6
         a = math.radians(-90 + k * 36)
         pts.append((sx + r * math.cos(a), sy + r * math.sin(a)))
     o.append(poly(pts, INK, sw=1))
-    o.append(text(sx, 232, 'Beyond proof,', 14, bold=True))
-    o.append(text(sx, 250, 'yet understood', 14, bold=True))
+    o.append(text(sx, 204, 'Beyond proof,', 14, bold=True))
+    o.append(text(sx, 222, 'yet understood', 14, bold=True))
     # label for the part outside, leader to a dot on the dashed edge
     t = math.radians(34)
     dx, dy = TX + TRX * math.cos(t), TY - TRY * math.sin(t)

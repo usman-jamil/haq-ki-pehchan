@@ -12,7 +12,7 @@ from lib import *
 W, H = 800, 1000
 o = []
 WALL = tint(TERRA, .3)
-SHER = tint(GREEN, .62)
+SHER = tint(INK, .85)                 # round 2: deep ink sherwani (green means checking)
 
 
 def shut_eyes(cx, cy, r, skin, half=False):
@@ -48,7 +48,7 @@ def listener(x, y, r, skin, cover=None, hair='short', top=PAPER, expr='smile', l
 
 
 o.append('<defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1">'
-         f'<stop offset="0" stop-color="{tint(INK, .7)}"/><stop offset="1" stop-color="{tint(INK, .42)}"/></linearGradient>'
+         f'<stop offset="0" stop-color="{INK}"/><stop offset=".45" stop-color="{tint(INK, .8)}"/><stop offset="1" stop-color="{tint(TERRA, .3)}"/></linearGradient>'
          '<radialGradient id="warm" cx="0.5" cy="0" r="0.8">'
          f'<stop offset="0" stop-color="{tint(SAFF, .35)}" stop-opacity=".55"/><stop offset="1" stop-color="{tint(SAFF, .35)}" stop-opacity="0"/></radialGradient>'
          '</defs>')

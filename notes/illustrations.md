@@ -308,3 +308,15 @@ each. The source figures in `en/figures/ch6-*.svg` are unchanged.
 | 6.2 | Keep. Standings told apart by shape; stone 6 after the gap, plain, not glowing | None |
 | 6.3 | Keep. "True" overlaps "What we can understand" without matching it; the cream crescent, the solid and dashed edges, the star and the question mark are all right; nothing heavenly in the part beyond | Minor: "yet understood" runs very close to the circle's edge; nudge it left |
 | 6.4 | Keep, with two fixes. The young woman with closed eyes and a hand at her heart carries the idea; plain bulbs, no lanterns, no words | (1) The poet's sherwani is green, the checking colour, on the one person whose words are being recognised. Use cream, ink or terracotta. (2) The sky is a flat grey-blue, which makes the evening dull; use a warm dusk gradient (terracotta to deep ink) so the bulbs glow |
+
+### Chapter 6 round 2 result (6.1, 6.3, 6.4)
+
+Built from the round 2 prompts in `notes/prompts/ch6-claude-design.md` by
+changing `desert.py`, `figures.py` and `mushaira.py`; SVG, PNG (2x) and the
+three canvas artboards updated. No change to 6.2.
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 6.1 | The girl redrawn from the side: lying on her back to the right of the fire, knees bent, both elbows up with her hands folded behind her head, her head in profile (forehead, nose, lips, chin) turned up to the sky, eye open. Her dupatta lies round the back of her head and over her shoulders. Everything else unchanged | The figures stay small against the sky; check on a proof that her profile reads |
+| 6.3 | "Beyond proof, yet understood" and its star moved left and up, well inside the circle and clear of both the circle's edge and "Proved" | None |
+| 6.4 | The poet's sherwani is now deep ink with saffron buttons; black cap and white beard kept. The sky runs from deep ink at the top to pale terracotta just above the wall, so the bulbs stand out against it | Where ink and terracotta meet, the gradient passes through a muted mauve band; check on a proof that it reads as dusk |
