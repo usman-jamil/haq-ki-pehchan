@@ -7,7 +7,8 @@ ignored by git).
 What the reader sees, and nothing else:
 - the title page, then the dedication and the note on how the booklet
   was written (en/front-matter.md), each on its own page;
-- the preface and chapters 1 to 7, each starting on a new page;
+- the preface, the introduction and chapters 1 to 7, each starting on a
+  new page;
 - each illustration brief replaced by the accepted picture from
   en/illustrations/chN/, with its ID in small type for reviewers;
 - the "Answers" sections gathered into an answers page at the back, then
@@ -16,7 +17,10 @@ Left out: the Status line, HTML comments (notes for writers), and the
 "Claims to verify" sections.
 
 The converter handles only the Markdown the chapters use: headings,
-paragraphs, bold, italic, code, "- " lists, ">" quotes and ">" briefs.
+paragraphs, bold, italic, code, "- " lists, "|" tables, ">" quotes and
+">" briefs. A brief that names a diagram in `en/figures/` (the
+introduction's figures I.1 to I.7) shows that diagram.
+Without Google Chrome at the path below, only the HTML is written.
 """
 import glob
 import html
@@ -41,27 +45,49 @@ def inline(s):
 
 
 def picture(brief):
-    m = re.match(r"\*\*(?:Illustration|Figure) (\d+)\.(\d+) \(([^)]*)\)",
+    m = re.match(r"\*\*(?:Illustration|Figure) ([0-9A-Z]+)\.(\d+) \(([^)]*)\)",
                  brief)
     if not m:
         sys.exit("cannot read brief: " + brief[:60])
     ch, n, size = m.groups()
-    files = glob.glob(os.path.join(ROOT, "en", "illustrations", f"ch{ch}",
-                                   f"{ch}.{n}-*.png"))
+    width = "60%"
+    for key in ("full width", "half page", "half width", "small"):
+        if key in size:
+            width = WIDTHS[key]
+            break
+    # A brief that names a diagram in en/figures/ shows that file (the
+    # introduction's summary diagrams).
+    svg = re.search(r"`(en/figures/[^`]+\.svg)`", brief)
+    if svg:
+        files = [os.path.join(ROOT, svg.group(1))]
+        if not os.path.exists(files[0]):
+            sys.exit(f"missing diagram for {ch}.{n}: {svg.group(1)}")
+    else:
+        files = glob.glob(os.path.join(ROOT, "en", "illustrations",
+                                       f"ch{ch}", f"{ch}.{n}-*.png"))
     if not files:
         # Not drawn yet: a placeholder keeps the page count honest.
         return (f'<figure><div class="todo">{ch}.{n}: to be drawn</div>'
                 f'<figcaption>{ch}.{n}</figcaption></figure>')
     if len(files) != 1:
         sys.exit(f"no single picture for {ch}.{n}: {files}")
-    width = "60%"
-    for key in ("full width", "half page", "half width", "small"):
-        if key in size:
-            width = WIDTHS[key]
-            break
     rel = os.path.relpath(files[0], os.path.join(OUT, "en"))
     return (f'<figure><img src="{rel}" style="width:{width}">'
             f'<figcaption>{ch}.{n}</figcaption></figure>')
+
+
+def table(b):
+    """A Markdown table: header row, divider row, body rows."""
+    rows = [[c.strip() for c in l.strip().strip("|").split("|")] for l in b]
+    head, body = rows[0], [r for r in rows[2:]]
+    out = ["<table><thead><tr>"]
+    out += [f"<th>{inline(c)}</th>" for c in head]
+    out.append("</tr></thead><tbody>")
+    for r in body:
+        out.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r)
+                   + "</tr>")
+    out.append("</tbody></table>")
+    return "".join(out)
 
 
 def blocks(lines):
@@ -81,8 +107,11 @@ def convert(lines):
     out = []
     for b in blocks(lines):
         first = b[0]
-        if re.match(r"> \*\*(Illustration|Figure) \d", first):
+        if re.match(r"> \*\*(Illustration|Figure) [0-9A-Z]", first):
             out.append(picture(" ".join(l[2:] for l in b)))
+        elif first.startswith("|") and len(b) > 1 and set(
+                b[1].replace("|", "").strip()) <= set("-: "):
+            out.append(table(b))
         elif first.startswith(">"):
             quote = " ".join(l[1:].strip() for l in b)
             out.append(f"<blockquote>{inline(quote)}</blockquote>")
@@ -148,6 +177,8 @@ li { margin-bottom: 4pt; }
 code { font-size: 9pt; }
 blockquote { margin: 8pt 18pt; font-style: italic; }
 figure { margin: 10pt 0; text-align: center; break-inside: avoid; }
+table { border-collapse: collapse; margin: 8pt auto; break-inside: avoid; }
+th, td { border-bottom: 0.5pt solid #999; padding: 2pt 10pt; text-align: left; }
 figure img { max-width: 100%; }
 figcaption { font: 7pt Helvetica, Arial, sans-serif; color: #8a8f9c;
              margin-top: 2pt; }
@@ -223,12 +254,15 @@ def main():
     page = os.path.join(OUT, "en", "book.html")
     with open(page, "w", encoding="utf-8") as f:
         f.write(doc)
+    print("wrote", os.path.relpath(page, ROOT))
+    if not os.path.exists(CHROME):
+        print("Google Chrome not found; PDF not written")
+        return
     pdf = os.path.join(OUT, "haq-ki-pehchan-en-draft.pdf")
     subprocess.run([CHROME, "--headless", "--disable-gpu",
                     "--no-pdf-header-footer", f"--print-to-pdf={pdf}",
                     "file://" + page], check=True,
                    stderr=subprocess.DEVNULL)
-    print("wrote", os.path.relpath(page, ROOT))
     print("wrote", os.path.relpath(pdf, ROOT))
 
 
