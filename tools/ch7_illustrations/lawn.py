@@ -98,10 +98,13 @@ o.append(seated(430, 606, 1.04, c2, PAPER, SKIN2,
 # 4: opposite him, a young woman shaking her head slightly, one hand raised, friendly
 c4 = tint(TERRA, .32)
 o.append(seated(790, 606, 1.04, c4, PAPER, SKIN,
-                dict(hair='none', expr='knowing', look=(-1, 0), cover=tint(GREEN, .4)),
-                [arm([(-30, -102), (-36, -58), (-4, -40)], c4), palm(0, -40, SKIN),
-                 arm([(30, -102), (56, -82), (54, -136)], c4), palm(54, -144, SKIN, 9, 12)],
-                tilt=8))
+                dict(hair='none', expr='none', look=(-1, 0), cover=tint(GREEN, .4)),   # small smile drawn below
+                [arm([(30, -102), (36, -58), (4, -40)], c4), palm(0, -40, SKIN),
+                 # round 2: hand at chest height, palm turned out towards the young man asking ("wait, I'm not sure")
+                 arm([(-30, -100), (-30, -64), (-54, -76)], c4),
+                 path('M-56,-72 Q-66,-74 -66,-88 Q-66,-100 -60,-100 Q-54,-100 -54,-90 Q-50,-82 -52,-72 Z', fill=SKIN, sw=2.2),   # flat hand, palm out
+                 path('M-62,-92 l3,1', stroke=INK, sw=1.6)],
+                tilt=10, extra=path('M-9,-132 q5,3 10,0', stroke=INK, sw=2)))
 # 1: front left, a young man listening with his chin on his hand
 c1 = tint(SAFF, .48)
 o.append(seated(270, 690, 1.15, c1, PAPER, SKIN2,

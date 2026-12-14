@@ -64,7 +64,7 @@ o.append(rect(1140, 0, 60, WY1, tint(SAFF, .38), stroke='none', sw=0))
 o.append(rect(60, WY0, 1080, WY1 - WY0, 'none', sw=4, rx=10))
 for x in (420, 780):                                                                 # window pillars
     o.append(rect(x - 12, WY0, 24, WY1 - WY0, tint(SAFF, .38), sw=2.6))
-o.append(rect(0, 60, W, 14, tint(INK, .3), sw=2))                                    # luggage rack
+o.append(rect(0, 60, W, 14, tint(INK, .62), sw=2))                                    # luggage rack
 for x in range(40, W, 60):
     o.append(line(x, 74, x, 90, sw=2))
 # curtains tied back at each pillar
@@ -73,8 +73,8 @@ for x in (64, 432, 792):
                   fill=tint(TERRA, .48), sw=2.4))
     o.append(path(f'M{x + 6},{WY0 + 150} q18,4 26,-4', stroke=tint(TERRA, .75), sw=4))
 # the small reading light above the young man
-o.append(rect(586, 90, 44, 16, tint(INK, .3), sw=2, rx=6))
-o.append(f'<ellipse cx="608" cy="106" rx="10" ry="4" fill="{tint(SAFF, .7)}" stroke="{INK}" stroke-width="1.6"/>')
+o.append(rect(566, 90, 44, 16, tint(INK, .62), sw=2, rx=6))
+o.append(f'<ellipse cx="588" cy="106" rx="10" ry="4" fill="{tint(SAFF, .7)}" stroke="{INK}" stroke-width="1.6"/>')
 o.append(rect(0, 700, W, 100, tint(TERRA, .5), stroke='none', sw=0))               # aisle floor
 o.append(line(0, 700, W, 700, sw=2.4))
 
@@ -104,38 +104,60 @@ def sitter(x, top, legs, skin, headfn, arms, book=False):
     return ''.join(out)
 
 
-# row 1: an older man dozing, head against the seat
-X1 = 230
-o.append(seat_back(X1))
-o.append(seat_base(X1))
-k1 = PAPER
-o.append(sitter(X1, k1, PAPER, SKIN2,
-                f'<g transform="rotate(16 {X1 + 30} 430)">' + rect(X1 + 2, 440, 26, 30, SKIN2, sw=2.4)
-                + head(X1 + 20, 414, 30, SKIN2, hair='cap', expr='flat') + beard(X1 + 20, 414, 30, col=tint(INK, .2))
-                + shut_eyes(X1 + 20, 414, 30, SKIN2) + '</g>',
-                limb([(X1 + 6, 480), (X1 - 6, 548), (X1 - 60, 570)], k1, 20, sw=2.4) + hand(X1 - 64, 572, 10, SKIN2)))
+# ---- round 2: the pair of seats in front holds the woman; our pair holds the young man (window
+# seat, further from us) and the older man (aisle seat, nearer), each in a different pose.
 
-# row 2: the young man by the window, a closed booklet on his knee, looking out
-X2 = 610
-o.append(seat_back(X2))
-o.append(seat_base(X2))
-k2 = tint(TERRA, .32)
-o.append(sitter(X2, k2, PAPER, SKIN,
-                rect(X2 - 10, 438, 26, 34, SKIN, sw=2.4)
-                + f'<g transform="rotate(6 {X2 + 2} 410)">' + head(X2 + 2, 410, 32, SKIN, hair='short', expr='flat', look=(-1, -.7))
-                + f'<ellipse cx="{X2 + 34}" cy="{414}" rx="6" ry="9" fill="{SKIN}" stroke="{INK}" stroke-width="2.2"/>' + '</g>',
-                limb([(X2 + 6, 480), (X2 - 8, 548), (X2 - 66, 566)], k2, 20, sw=2.4) + hand(X2 - 70, 568, 10, SKIN),
-                book=True))
-
-# row 3: a woman in a chadar, asleep
-X3 = 990
-o.append(seat_back(X3))
-o.append(seat_base(X3))
+# the row in front: a woman in a chadar dozing against the window, partly hidden by her seat back
+X3 = 230
 CH = tint(TERRA, .6)
-o.append(sitter(X3, CH, tint(SAFF, .45), SKIN,
-                f'<g transform="rotate(16 {X3 + 34} 420)">'
-                + head(X3 + 10, 420, 30, SKIN, hair='none', expr='flat', cover=CH) + shut_eyes(X3 + 10, 420, 30, SKIN) + '</g>',
-                limb([(X3 + 6, 484), (X3 - 10, 548), (X3 - 64, 566)], CH, 20, sw=2.4) + hand(X3 - 68, 568, 10, SKIN)))
+o.append(seat_base(X3))
+o.append(path(f'M{X3 + 34},606 L{X3 + 30},476 Q{X3 + 2},454 {X3 - 28},478 L{X3 - 40},560 L{X3 - 80},606 Z', fill=CH, sw=2.6))
+o.append(limb([(X3 + 10, 594), (X3 - 90, 592), (X3 - 96, 690)], tint(SAFF, .45), 32, sw=2.6))
+o.append(f'<ellipse cx="{X3 - 108}" cy="694" rx="20" ry="8" fill="{INK}"/>')
+o.append(limb([(X3 + 4, 490), (X3 - 30, 540), (X3 - 66, 576)], CH, 20, sw=2.4) + hand(X3 - 70, 578, 10, SKIN))
+o.append(f'<g transform="rotate(-22 {X3} 440)">' + head(X3 - 4, 428, 30, SKIN, hair='none', expr='flat', cover=CH)
+         + shut_eyes(X3 - 4, 428, 30, SKIN) + '</g>')
+o.append(seat_back(X3 - 26))                                                     # her seat back, in front of her shoulder
+
+# our pair: the window seat (further back, a little smaller and higher) and the aisle seat
+XY, XO = 600, 690
+o.append(f'<g transform="translate({XY} 600) scale(.92) translate({-XY} -620)">')
+o.append(seat_back(XY))
+o.append(seat_base(XY))
+kY = tint(TERRA, .32)
+o.append(limb([(XY + 10, 594), (XY - 90, 590), (XY - 96, 690)], PAPER, 32, sw=2.6))
+o.append(f'<ellipse cx="{XY - 108}" cy="694" rx="20" ry="8" fill="{INK}"/>')
+# body turned towards the window: shoulders angled away from us
+o.append(path(f'M{XY + 34},606 L{XY + 34},472 Q{XY + 8},446 {XY - 30},462 L{XY - 44},560 L{XY - 80},606 Z', fill=kY, sw=2.6))
+o.append(rect(XY - 106, 566, 56, 18, tint(TERRA, .4), sw=2.2, rx=2))          # the closed plain booklet on his knee
+o.append(line(XY - 102, 575, XY - 54, 575, stroke=PAPER, sw=1.4))
+o.append(limb([(XY + 4, 482), (XY - 12, 546), (XY - 70, 566)], kY, 20, sw=2.4) + hand(XY - 74, 568, 10, SKIN))   # his hand on it
+# head in profile, turned to the window, chin a little raised, eyes open on the village
+hx, hy = XY - 6, 408
+o.append(rect(hx - 6, 430, 26, 36, SKIN, sw=2.4))
+o.append(f'<g transform="rotate(8 {hx} {hy})">')
+o.append(circle(hx, hy, 32, SKIN, sw=2.4))
+o.append(path(f'M{hx - 30},{hy - 6} q-12,10 -1,18', fill=SKIN, stroke=INK, sw=2.4))      # nose, to the left
+o.append(path(f'M{hx - 26},{hy + 20} q4,2 8,0', stroke=INK, sw=2))                       # mouth
+o.append(circle(hx - 18, hy - 8, 3, INK, stroke='none', sw=0))                           # eye, open, looking out
+o.append(path(f'M{hx - 26},{hy - 17} q7,-4 14,-1', stroke=INK, sw=2))                    # brow
+o.append(path(f'M{hx - 30},{hy - 14} A32,32 0 0 1 {hx + 31},{hy + 6} Q{hx + 24},{hy - 4} {hx + 10},{hy - 6} Q{hx - 8},{hy - 20} {hx - 30},{hy - 14} Z', fill=INK, sw=2))   # hair
+o.append(f'<ellipse cx="{hx + 10}" cy="{hy + 4}" rx="6" ry="9" fill="{SKIN}" stroke="{INK}" stroke-width="2.2"/>')   # ear
+o.append('</g></g>')
+
+# the older man in the aisle seat, nearer to us: slumped, arms folded, head back against the seat, asleep
+o.append(seat_back(XO))
+o.append(seat_base(XO))
+kO = PAPER
+o.append(limb([(XO + 10, 600), (XO - 84, 604), (XO - 108, 692)], PAPER, 34, sw=2.6))
+o.append(f'<ellipse cx="{XO - 120}" cy="696" rx="20" ry="8" fill="{INK}"/>')
+o.append(path(f'M{XO + 40},612 L{XO + 46},486 Q{XO + 22},462 {XO - 12},480 L{XO - 36},566 L{XO - 76},612 Z', fill=kO, sw=2.6))
+o.append(limb([(XO + 26, 500), (XO - 2, 560), (XO + 36, 548)], kO, 20, sw=2.4))   # arms folded across his chest
+o.append(limb([(XO + 16, 498), (XO - 16, 540), (XO + 24, 534)], kO, 20, sw=2.4))
+o.append(hand(XO + 30, 532, 9, SKIN2))
+o.append(f'<g transform="rotate(24 {XO + 30} 450)">' + rect(XO + 10, 446, 26, 30, SKIN2, sw=2.4)
+         + head(XO + 26, 422, 30, SKIN2, hair='cap', expr='o') + beard(XO + 26, 422, 30, col=tint(INK, .2))
+         + shut_eyes(XO + 26, 422, 30, SKIN2) + '</g>')
 
 open(OUT + '/7.4-coach.svg', 'w').write(svg(W, H, ''.join(o)))
 print('ok')

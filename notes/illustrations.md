@@ -350,3 +350,23 @@ each. The source figures in `en/figures/ch7-*.svg` are unchanged.
 | 7.2 | The green common ground with the tick and its three results; one ink line rising and splitting into two mirror-image paths to two identical cream boxes; "You decide" between the paths. Both readings the same size, weight, height and colour. Wording as in the source | None |
 | 7.3 | The bookmark card with a punched hole, "Questions to carry" with a short rule, and the six questions on two lines each, numbers in a lighter ink tint. Ink on cream only | None |
 | 7.4 | Evening in a coach, seen across the aisle: three seats facing the way the coach is going. An older man in a cap dozing with his head against the seat; the young man in the middle, a closed plain booklet on his knee, turned to look out of the window at a distant village with a few lit windows; a woman in a chadar asleep. Curtains tied back, a luggage rack, a small reading light. Through the window: flat fields, a canal catching the last light, a line of trees, the sky from pale terracotta at the horizon to deep ink, a few faint stars. No sun, words or numbers | The young man is seen side-on, so his gaze reads from his head turn; check on a proof that he reads as thoughtful. The few faint stars are an addition the prompt did not ask for; remove them if unwanted |
+
+### Review of chapter 7 round 1
+
+| ID | Verdict | Still open |
+| --- | --- | --- |
+| 7.1 | Keep, with one minor fix. The setting is right (red-brick arches, banyan with aerial roots, long shadows) and the circle feels friendly and open. The young man asking, hands out, reads well | The young woman who disagrees reads as waving hello: a raised hand and a broad smile. Make the disagreement readable but friendly: palm turned outward at chest height, as in "wait, I'm not sure", head tilted, a small smile rather than a grin |
+| 7.2 | Keep. The two readings are mirror images, ink only, equal in every way; green only on the common ground | None |
+| 7.3 | Keep. Clean, generous spacing; looks worth keeping | None |
+| 7.4 | Redo the young man's pose, and one colour fix. (1) He looks straight at the viewer, not out of the window, so the scene loses its point: a person thinking while the journey goes on. Turn his head and shoulders towards the window, face in profile or three-quarter view looking out at the village, eyes open. (2) The three passengers sit in identical poses in three separate seats, which reads like a waiting room. Seat him by the window in a pair of seats, with the dozing older man in the aisle seat beside him, and the woman in a chadar in the row in front or behind. (3) The luggage rack and the reading light are a neutral grey, which the style rules out: use an ink tint | Check that the village lights stay small and the sky has only a few faint stars |
+
+### Chapter 7 round 2 result (7.1, 7.4)
+
+Built from the round 2 prompts in `notes/prompts/ch7-claude-design.md` by
+changing `lawn.py` and `coach.py`; SVG, PNG (2x) and the two canvas
+artboards updated. No change to 7.2 or 7.3.
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 7.1 | The young woman in the green headscarf now holds one flat hand out at chest height, palm turned towards the young man asking ("wait, I'm not sure"); her other hand rests in her lap, her head is tilted, and her smile is small. Everything else unchanged | None |
+| 7.4 | The young man and the older man now share a pair of seats: the young man in the window seat, a little further back, the older man in the aisle seat nearer to us, slumped with his arms folded and his head back against the seat, asleep. The woman in the chadar dozes in the row in front, her head against the window side, partly hidden by her seat back. The young man's head is drawn in profile, turned to the window, eyes open on the distant village; his hand rests on the closed booklet on his knee. The luggage rack and reading light are now a deep ink tint. The view, curtains and few faint stars unchanged | Seen side-on, the window seat sits slightly higher and smaller than the aisle seat to show depth; check on a proof that the pair reads as one row |

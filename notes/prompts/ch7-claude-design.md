@@ -220,3 +220,45 @@ The booklet's cover is plain, with no words or title. No logos, no
 words or numbers anywhere (no route boards, no signs). No lantern, tick
 or sun. No religious or other symbols.
 ```
+
+---
+
+## Round 2: revision prompts
+
+Use these in the chapter 7 Claude Design project, with the round 1 file
+open (`en/illustrations/ch7/`, SVG preferred), to change only what the
+review found (`notes/illustrations.md`). Paste the shared style block
+first. No round 2 for 7.2 and 7.3.
+
+### 7.1 revision
+
+```text
+Keep everything exactly as it is except the young woman in the green
+headscarf who disagrees (second from right).
+Her raised hand currently reads as waving hello. Change it so she clearly
+but kindly disagrees: her hand at chest height, palm turned outward
+towards the young man who is asking, as if saying "wait, I'm not sure";
+her head tilted slightly; a small, warm smile rather than a broad grin.
+```
+
+### 7.4 revision
+
+```text
+Keep the window, the view (fields, canal, trees, the village with a few
+lit windows, the dusk sky), the curtains and the overall palette.
+
+1. Seats: show a pair of seats seen from the aisle. The young man sits
+   in the window seat; the older man in the white cap dozes in the aisle
+   seat beside him, head against the seat. The woman in the chadar dozes
+   in the pair of seats in front of them, partly hidden by the seat back.
+   The three must not sit in identical poses.
+2. The young man: head and shoulders turned towards the window, face in
+   profile or three-quarter view, eyes open, looking out at the distant
+   village, thoughtful. He must NOT look at the viewer. The closed plain
+   booklet still rests on his knee under one hand.
+3. The luggage rack and the reading light: an ink tint, not neutral
+   grey.
+
+No sun, no words, no logos, no lantern, tick or sun icon. Only a few faint
+stars.
+```
