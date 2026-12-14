@@ -439,3 +439,5 @@ proportion (800 x 1132).
 | The explorer | Keep the figure; consider making it about one and a half times larger. At A5 the figure is about 3 mm tall, which is right for the idea but may disappear in print. Seen close, the silhouette with poles and pack is clear | Check on a printed proof |
 | Corner | Fix. A small cream triangle shows in the top right corner of the PNG, outside the sky | Claude Design |
 | Title, subtitle, note | Unchanged from round 4 and still good. The faint mosaic in the sky does not hurt the title's legibility | None |
+
+The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `tools/cover/cover.py` now writes there.
