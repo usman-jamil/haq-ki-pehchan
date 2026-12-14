@@ -214,7 +214,7 @@ def k2(x, y):
     snow = mix(mix(SNOW_DEEP, SNOW_SH, smooth(.2, .7, lam)), snow_lit, smooth(.25, .65, lit) * (.4 + .6 * sun))
     rk = mix(ROCK_SH, ROCK_SUN, smooth(.3, .8, lit))
     c = mix(snow, rk, rock)
-    return mix(c, tint(INK, .62), smooth(640, 820, y) * .6)   # the foot of the mountain, deep in shadow
+    return mix(c, tint(INK, .62), smooth(600, 800, y) * .45)  # the foot of the mountain, deep in shadow
 
 
 o.append(mosaic(K2, 6, k2, seed=4, var=.02))
@@ -233,32 +233,43 @@ def ridge(pts, seed, amp=12):
 
 
 # ---- the glacier, running from Concordia up to K2's foot, with dark medial moraines ---------------------
-GL = [(-10, 1030), (-10, 880), (200, 820), (660, 820), (810, 870), (810, 1030)]
+GL = [(-10, 1030), (-10, 990), (390, 826), (490, 826), (810, 968), (810, 1030)]
 VX, VY = 440, 760
 
 
 def glacier(x, y):
     u = (x - VX) / max(8., y - VY)                         # lane across the glacier, in perspective
     m = 0.
-    for c0, w in ((-2.4, .12), (-1.1, .09), (-.2, .07), (.75, .08), (1.9, .12)):
+    for c0, w in ((-2.4, .16), (-1.5, .12), (-.8, .09), (-.2, .07), (.4, .08), (1.1, .1), (1.9, .14), (2.8, .16)):
         m = max(m, 1 - smooth(0, w, abs(u - c0 - .25 * math.sin((y - 800) / 60) + .14 * (fbm(y / 30, x / 60, 2, 61) - .5))))
-    base = mix(tint(INK, .64), tint(INK, .84), fbm(x / 40, y / 6, 3, 71) * .8 + smooth(820, 960, y) * .3)
+    depth = 300 / max(6., y - VY)                          # rows of the ice surface crowd together with distance
+    swell = smooth(.2, .9, .5 + .5 * math.sin(depth * 5 + 2.4 * fbm(x / 50, y / 20, 2, 73)))   # bands across the ice, closer together far off
+    crev = smooth(.62, .8, fbm(u * 6, depth * 4, 3, 75))                        # crevasse fields, darker
+    base = mix(tint(INK, .64), tint(INK, .88), .35 * fbm(x / 26, y / 5, 3, 71) + .45 * swell + .3 * (1 - smooth(850, 950, y)))   # dimmer far off
+    base = mix(base, tint(INK, .9), crev * .7)
     rocky = mix(tint(INK, .92), tint(TERRA, .75), fbm(x / 8, y / 8, 2, 81) * .35)
-    return mix(base, rocky, m * smooth(.3, .7, fbm(x / 10, y / 10, 2, 91) + .3))
+    return mix(base, rocky, m * (.65 + .35 * fbm(x / 10, y / 10, 2, 91)))     # dark stripes of rock carried down the ice
 
 
 o.append(mosaic(GL, 8, glacier, seed=7, var=.02))
 # low moraine humps across the middle distance, hiding K2's foot and the far end of the glacier
-MID = [(150, 850)] + ridge([(150, 820), (220, 800), (290, 786), (360, 778), (430, 772), (500, 778), (570, 788), (640, 802),
-                            (700, 830)], 43, amp=5) + [(700, 850), (430, 838)]
-o.append(mosaic(MID, 7, lambda x, y: mix(tint(INK, .95), tint(INK, .8), smooth(.5, .75, fbm(x / 12, y / 8, 3, 111))), seed=9, var=.02))
+MID = ([(150, 860)] + ridge([(150, 822), (200, 792), (244, 802), (288, 758), (334, 778), (374, 742), (412, 768), (444, 754),
+                            (476, 780), (514, 746), (556, 770), (602, 762), (644, 792), (700, 832)], 43, amp=7)
+       + [(700, 900), (560, 900), (494, 852), (446, 842), (404, 850), (330, 900), (150, 900)])   # the glacier comes out narrow between the humps
+def mid(x, y):
+    c = mix(tint(INK, .95), tint(INK, .78), smooth(.45, .75, fbm(x / 12, y / 8, 3, 111)))
+    dust = smooth(.55, .7, fbm(x / 10, y / 6, 2, 113)) * (1 - smooth(745, 800, y))   # snow on the crests
+    return mix(c, tint(INK, .5), dust * .7)
+
+
+o.append(mosaic(MID, 7, mid, seed=9, var=.02))
 
 # ---- the peaks that frame K2 from Concordia, still in shadow: the ridges of Angelus and Marble Peak on the
 # ---- left, Broad Peak's western spur on the right
 LEFT = [(-10, 1030)] + ridge([(-10, 606), (34, 578), (66, 604), (100, 590), (136, 630), (180, 664), (222, 706), (262, 738),
-                              (300, 764), (336, 796), (330, 826), (260, 866), (120, 920), (-10, 960)], 41) + [(-10, 1030)]
+                              (300, 764), (336, 796), (372, 826), (398, 856), (330, 890), (200, 936), (60, 984), (-10, 1004)], 41) + [(-10, 1030)]
 RIGHT = [(810, 1030)] + ridge([(810, 556), (774, 578), (748, 566), (716, 606), (682, 636), (644, 672), (604, 708),
-                               (566, 744), (530, 780), (540, 818), (620, 856), (720, 884), (810, 896)], 42) + [(810, 1030)]
+                               (566, 744), (530, 780), (506, 820), (498, 856), (570, 890), (690, 934), (810, 976)], 42) + [(810, 1030)]
 
 
 
@@ -286,7 +297,7 @@ def moraine(x, y):
 o.append(mosaic(FG, 10, moraine, seed=8, var=.02))
 
 # ---- the explorer: very small, a real person seen from behind, on a boulder, looking up at K2 ----------------
-EX, EY, ES = 600, 932, .3                                 # feet position and scale (the figure is 100 units tall)
+EX, EY, ES = 600, 932, .45                                # feet position and scale (the figure is 100 units tall)
 FIG = ('M47,4 C52,1 58,3 58,9 C59,13 57,16 55,18 L60,20 C64,21 66,24 66,28 L67,44 C67,47 65,49 62,49 '
        'L61,56 C61,58 60,60 59,61 L61,78 L63,97 L67,99 L58,100 L56,82 L53,64 L49,64 L47,82 L45,100 L37,100 '
        'L40,97 L41,78 L41,61 C39,59 38,57 38,55 L37,49 C34,48 33,46 33,44 L34,28 C34,24 36,21 40,20 L45,18 '
@@ -315,6 +326,6 @@ for k, t in enumerate(NOTE):
     o.append(f'<text x="{W / 2}" y="{NB + 40 + k * 38}" text-anchor="middle" direction="rtl" unicode-bidi="embed" '
              f'font-size="20" fill="{tint(SAFF, .18)}" {URDU}>{t}</text>')
 
-o.insert(0, '<defs>' + ''.join(DEFS) + '</defs>')
+o.insert(0, '<defs>' + ''.join(DEFS) + '</defs>' + rect(-5, -5, W + 10, H + 10, INK, stroke='none', sw=0))
 open(OUT + '/cover.svg', 'w').write(svg(W, H, ''.join(o)))
 print('ok')
