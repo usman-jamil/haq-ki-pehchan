@@ -264,3 +264,42 @@ Only "Found" changes size. "Checked" and "True" must stay exactly as in
 3.6. No other icons, no robots or chips. Labels never sit on a boundary
 line. Cream background.
 ```
+
+---
+
+## Round 2: revision prompts
+
+Use these in the chapter 4 Claude Design project, with the round 1 file
+open (`en/illustrations/ch4/`, SVG preferred), to change only what the
+review found (`notes/illustrations.md`). Paste the shared style block
+first. No round 2 for 4.2, 4.3 or 4.5.
+
+### 4.1 revision
+
+```text
+Keep the covered phone market, the shelves, the tube lights, the blank
+signboards, the colours and the background shoppers.
+1. Draw the phone at its real size in the repairer's hand, held at eye
+   level. Show its screen enlarged in a round inset bubble beside it,
+   joined to the phone by a thin ink line: inside the bubble, only the
+   loading circle (a ring of small ink dots, one darker). Not saffron.
+2. Natural proportions for both men: arms reach to mid-thigh at most,
+   elbows bent naturally. The repairer holds the phone up with one hand;
+   his other hand rests on the counter.
+3. Put the customer across the counter from the repairer, facing him,
+   the same size as the repairer, leaning in a little to look at the
+   phone. Both faces visible.
+```
+
+### 4.4 revision
+
+```text
+Keep the night courtyard, the wall and door, the charpai, the hand pump,
+the buffalo, the two pools of light and their rims, which work well.
+1. Move the lantern pole to the boy's far side, held in both hands, so
+   that it crosses no part of his face.
+2. Dress the woman in a terracotta or cream shawl, not green: green means
+   checking in this booklet.
+3. Remove the hard round disc behind the lantern. Keep a soft saffron
+   glow that fades into the light on the ground.
+```

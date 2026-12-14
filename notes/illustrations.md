@@ -196,3 +196,14 @@ unchanged, and their wording is kept word for word.
 | 4.3 | Two equal panels; alternating paper and light-ink cards shrinking to "…", a last card and a firm stop line; a road in light ink tint runs into a striped barrier | None |
 | 4.4 | Night courtyard: mud wall and wooden door, charpai, hand pump, buffalo dozing by its trough. The woman on a stool in a green shawl with a clay diya (open saucer) and its small pool; the boy lifting the lantern (the 1.6 icon, larger) on a bamboo pole, its pool climbing the wall and touching the door, the trough and the buffalo's shadow. Inside each pool the scene is in daylight colours, outside in night ink, so the rims are crisp. Stars are tiny dots | Night ground and wall are large ink tints, as the brief asks for a deep ink-blue night. Faces are small at half width |
 | 4.5 | Same frame, sizes, sun and tick as 3.6. Found grown: old border dashed inside, four terracotta arrows, label in terracotta with a leader ending in a dot. "? unknown" on the Found/Checked border; "proven gap" pill joined to the Checked/True border, with "No machine closes this gap" outside | None |
+
+### Review of round 3 (3.2) and chapter 4 round 1
+
+| ID | Verdict | Still open |
+| --- | --- | --- |
+| 3.2 | Keep. The point now reads: the lanes are gaps between house walls, the man at the fork cannot see over them, and from the girl's roof the one way out to the road is plain. One viewpoint throughout | Agree with the note above: the man and cart are small. On the final proof, enlarge them about 1.5 times. The regular grid can stay; it reads as a puzzle of lanes, which suits the picture |
+| 4.1 | Redo the figures | The phone is drawn about three times the size of the repairer's head, which reads as a joke rather than a question. Both men's arms are far too long (the repairer's left arm bends down to the counter like a rope; the customer's hang to his knees), and the customer stands at the end of the counter, larger than the repairer. Keep the market, shelves, lights and colours. Draw the phone at its real size, and show the screen large in a round inset bubble beside it, joined by a thin line |
+| 4.2 | Keep. Same boxes and words; outcome boxes equal | None |
+| 4.3 | Keep. The list visibly ends; road and barrier calm | None |
+| 4.4 | Keep the idea; fix three things | (1) The lantern pole runs across the boy's face: move the pole to his far side so his face is clear. (2) The woman's shawl is green, the checking colour, set against the boy's lantern (finding); that could read as "checking is the small light". Use a terracotta or cream shawl. (3) The lantern sits in a large round disc, like a badge on a stick: keep the glow but soften it into the light, not a hard disc. The two pools and their rims work well |
+| 4.5 | Keep. Matches 3.6; only "Found" has grown; the proven gap and "No machine closes this gap" are clear | None |
