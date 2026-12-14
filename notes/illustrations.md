@@ -285,3 +285,17 @@ three canvas artboards updated. No change to 5.2 or 5.5.
 | 5.1 | Keep. The round glow is gone; the lamp throws a soft cone onto the desk. The joined hands now read as hands holding hands | Agree with the note above: check on a printed proof that the hands carry the picture at full width |
 | 5.3 | Keep. Her arm rests naturally | None |
 | 5.4 | Keep. A real street bike, the rider seated on it, his head turned up towards the blank signpost | Minor: two rounded blobs hang in the scene, a solid terracotta one in the air beside his head and a pale green one at the foot of the signpost. If they are meant as passing cars, draw them as cars, smaller and further down the road; otherwise remove them |
+
+### Chapter 6 sketches, round 1
+
+Built from `notes/prompts/ch6-claude-design.md` by `tools/ch6_illustrations/`
+(`desert.py`, `figures.py`, `mushaira.py`); SVG and PNG (2x) in
+`en/illustrations/ch6/`, and a chapter 6 Design canvas with one artboard
+each. The source figures in `en/figures/ch6-*.svg` are unchanged.
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 6.1 | Cholistan at night: low dunes in terracotta and saffron tints, three camels folded on the sand, a small thorn fire with a soft glow. The old herder in turban and chadar sits by the fire looking into it; the girl in kameez and dupatta lies back with her hands behind her head, face up to the sky. Most of the frame is ink sky with a soft Milky Way band and many small stars thinning to the edges, plus a few tiny four-point sparkles. No moon, crescent, beams or buildings | The figures are small against the sky (by design); check on a proof that both faces read. The girl is seen from above and side at once, a simplification |
+| 6.2 | The six stones in a row, 1 to 5 ink tint with a darker side, 6 cream with a dashed outline after the dashed "a gap" line. Pills told apart by shape: outline, solid (three), dashed, dotted. Ink only; wording as in the source | None |
+| 6.3 | The ink circle "What we can understand"; "True" overlaps it, solid saffron edge and pale fill inside, dashed edge and a fill fading to the right outside; a cream crescent on the left lies outside "True". Green "Proved" with the tick, the ink star "Beyond proof, yet understood", and the "Beyond comprehension?" label with a leader to a dot on the dashed edge. Labels moved off the boundary lines | None |
+| 6.4 | An evening courtyard: two strings of plain bulbs between the walls, a neem tree, plain chairs at the back (an older man on one), striped durries, cups of chai. The old poet in a green sherwani and cap on a low platform with a bolster, one hand raised, eyes half closed. Nearest to us, the young woman with her eyes closed and a hand at her heart, and the young man in kurta leaning forward, looking up at the poet; four more listeners behind them. No words, lanterns or symbols | The poet is small at half width; check on a proof that his raised hand and half-closed eyes read |
