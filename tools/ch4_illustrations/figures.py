@@ -8,6 +8,18 @@ NOTE = tint(INK, .78)
 BOX = tint(INK, .1)
 
 
+def ink_light(l):
+    """ink made lighter but keeping its blue: tint() fades towards the warm
+    paper, which at light strengths reads as a neutral grey"""
+    import colorsys
+    h, _, s = colorsys.rgb_to_hls(*(int(INK[i:i + 2], 16) / 255 for i in (1, 3, 5)))
+    return '#%02X%02X%02X' % tuple(round(c * 255) for c in colorsys.hls_to_rgb(h, l, s))
+
+
+# 4.3 after review: its notes, cards and road in ink that keeps its blue
+NOTE43, BOX43 = ink_light(.36), ink_light(.86)
+
+
 def text(x, y, s, size=15, col=INK, anchor='middle', bold=False):
     s = s.replace('&', '&amp;').replace('<', '&lt;')
     w = ' font-weight="700"' if bold else ''
@@ -74,25 +86,25 @@ def two_limits():
                            (440, 'Limits that time does not touch', 'A perfect checker')):
         o.append(rect(x0, 20, 400, 330, PAPER, sw=2.2, rx=16))
         o.append(text(x0 + 200, 56, title, 19, bold=True))
-        o.append(text(x0 + 200, 80, sub, 15, NOTE))
+        o.append(text(x0 + 200, 80, sub, 15, NOTE43))
     # cards shrinking into the distance, then "...", a last card and a firm stop line
     x, w, h = 44.0, 26.0, 38.0
     for i in range(14):
-        o.append(rect(x, 150 - h / 2, w, h, BOX if i % 2 else PAPER, stroke=INK, sw=1.6, rx=3))
+        o.append(rect(x, 150 - h / 2, w, h, BOX43 if i % 2 else PAPER, stroke=INK, sw=1.6, rx=3))
         x += w + 4
         w -= 1.18
         h -= 1.7
     o.append(text(371.5, 156, '…', 22, bold=True))
-    o.append(rect(387.5, 141, 12, 18, BOX, sw=1.6, rx=2))
+    o.append(rect(387.5, 141, 12, 18, BOX43, sw=1.6, rx=2))
     o.append(line(406, 128, 406, 172, sw=3.5))
     for ax, a, b in ((100, 'a slow machine', 'gets this far'), (250, 'a faster machine', 'gets this far')):
         o.append(arrow(ax, 198, ax, 174, sw=2))
         o.append(text(ax, 218, a, 14))
-        o.append(text(ax, 238, b, 14, NOTE))
+        o.append(text(ax, 238, b, 14, NOTE43))
     o.append(text(220, 296, 'A faster machine, or a cleverer', 15))
     o.append(text(220, 318, 'method, gets further.', 15))
     # a road running into a striped barrier
-    o.append(path('M470,252 L700,196 L700,164 L470,222 Z', fill=BOX, sw=2.2))
+    o.append(path('M470,252 L700,196 L700,164 L470,222 Z', fill=BOX43, sw=2.2))
     o.append(line(482, 236, 690, 182, stroke=PAPER, sw=3, extra='stroke-dasharray="12 10"'))
     for px in (714, 778):
         o.append(rect(px - 3, 130, 6, 104, INK, stroke='none', sw=0, rx=2))

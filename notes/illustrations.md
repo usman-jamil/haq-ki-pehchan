@@ -520,4 +520,10 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 | ID | Result | Open |
 | --- | --- | --- |
 | 2.6 | The inner label reads "Found quickly". The lantern moves left so the lantern and label sit centred on the inner region, clear of its border and of the "?" marker. Everything else unchanged; rendered in Noto Sans as before | None |
-| 4.3 | Headings now "Limits of time" (left) and "Limits that time does not touch" (right), centred over their panels and clear of the edges. Everything else unchanged | The subtitles, the shaded route cards and the road are ink tints faded towards the warm paper (`tint()`), which read as neutral grey, the same problem fixed in 3.7. Left as is because the prompt said to keep everything else; a later pass could use ink lightened with its blue kept |
+| 4.3 | Headings now "Limits of time" (left) and "Limits that time does not touch" (right), centred over their panels and clear of the edges. Everything else unchanged | Fixed below |
+
+### Revision: figure 4.3 colours
+
+| ID | Result | Open |
+| --- | --- | --- |
+| 4.3 | The subtitles and "gets this far" notes, the shaded route cards and the road read as neutral grey: they were ink faded towards the warm paper with `tint()`. They are now ink lightened with its blue kept (`ink_light()` in `tools/ch4_illustrations/figures.py`, as in 3.7): notes #384F7F, cards and road #CDD6E9. Only 4.3 changes; 4.2 and 4.5 keep their colours | 4.2 and 4.5 use the same faded tints for their notes and boxes; check whether they read as grey too |
