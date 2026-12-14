@@ -3,20 +3,14 @@
 Status: draft
 
 Artificial intelligence has begun to help solve mathematical problems that
-stood open for decades. Yet one of the most famous of them all, known as P
-versus NP, remains unsolved. I wanted to understand why. So I questioned an
-AI about it, back and forth, until I understood what the problem actually
-asks. The more I understood, the less it looked like just another
-mathematical problem, and the more it looked like a question of philosophy.
-One line stayed with me: is checking a correct answer fundamentally
-easier than finding one?
+stood open for decades, yet one of the most famous, P versus NP, remains
+unsolved. I questioned an AI about it until I understood what it asks. The
+more I understood, the more it looked like a question of philosophy: is
+checking a correct answer fundamentally easier than finding one?
 
-That question led to another discovery, one that surprised me more. In 1931
-a young logician named Kurt Gödel proved, with full mathematical rigour,
-that any system of mathematical rules that can be written down and
-checked step by step, if it is free of contradiction and rich enough for
-ordinary arithmetic, contains true statements it cannot prove. Truth, it
-turns out, is larger than proof.
+That question led me to a discovery that surprised me more. In 1931 a
+young logician, Kurt Gödel, proved that truth is larger than what any one
+set of rules can prove. Chapter 2 tells how, and under what conditions.
 
 This matters far beyond mathematics. We live in an age of extraordinary
 progress. We can measure more, build more and own more than any generation

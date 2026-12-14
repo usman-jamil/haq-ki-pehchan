@@ -52,9 +52,6 @@ Even with eight cities it takes a while.
 
 A friend hands you this route and says: "Mine is under 3,500 km."
 
-> **Figure 1.4 (diagram, half page).** The friend's route drawn on the map,
-> with the distance written on each leg: `en/figures/ch1-friends-route.svg`.
-
 Lahore → Multan → Sukkur → Karachi → Gwadar → Quetta → Islamabad →
 Peshawar → Lahore.
 
@@ -62,12 +59,6 @@ Is your friend right?
 
 This time you did not have to think hard. You read eight numbers from the
 chart and added them up. A minute, perhaps less.
-
-> **Illustration 1.5 (half width).** Two scenes side by side. Left: a girl
-> in school uniform (white shalwar kameez, dupatta) at a desk, surrounded
-> by crumpled paper and a map covered in crossed-out lines, chewing her
-> pencil: "Finding". Right: the same girl, relaxed, adding a column of
-> numbers with a cup of chai beside her: "Checking".
 
 ## The gap grows
 
@@ -115,18 +106,6 @@ booklet is about.
 > green ("check"), and the same map lit by a saffron morning sun, a route
 > already lying on it ("true"). These three icons return in later chapters.
 
-## It is everywhere
-
-The same puzzle hides in ordinary life: the school van that collects
-twenty children every morning, the delivery rider with a bag full of
-parcels, the courier truck that leaves the depot at dawn. In each case,
-checking a plan is quick, and finding a good one can be very slow.
-
-> **Illustration 1.7 (full width strip, three panels).** A school van in a
-> narrow street, children in uniform climbing in. A delivery rider on a
-> motorbike in a busy bazaar lane. A truck covered in bright truck art on
-> the GT Road at dawn.
-
 ## The question has a name
 
 Is the gap between finding and checking a law of nature, or have we simply
@@ -154,19 +133,12 @@ not. That is the whole question: **is P equal to NP?**
 It has been open since 1971. In the year 2000 a mathematics institute named
 seven of the hardest unsolved problems in mathematics and offered one
 million US dollars for each; this is one of them, and the prize is still
-unclaimed. AI has begun to help with other problems that stood open for
-decades. It has not solved this one.
+unclaimed.
 
 Most researchers believe the answer is no: that finding really is harder
 than checking. It certainly feels that way: you felt it yourself a few
-minutes ago. Yet nobody, not the best mathematicians and not the fastest computers, has
-been able to prove it. Belief is not proof.
-
-> **Illustration 1.9 (closing, half page).** Night on a flat rooftop in an
-> old city neighbourhood, water tanks and a kite caught on a wire. A young
-> person in shalwar kameez sits on a charpai looking up at the stars, a
-> notebook open on their lap with the map of Pakistan sketched in it and a
-> route drawn through the cities.
+minutes ago. Yet nobody, not the best mathematicians and not the
+fastest computers, has been able to prove it. Belief is not proof.
 
 So the question stays open, and nothing later in this booklet rests on it.
 It is a doorway, not a foundation. But it opens onto a larger question.

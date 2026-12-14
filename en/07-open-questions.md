@@ -16,7 +16,8 @@ Rules for this chapter:
   only. Here step E is described in plain words and labelled "widely
   agreed, not proven"; only step F, that it could point to a Creator, is
   labelled "a step of faith".
-- Rule 10: the question about machines is asked, not answered.
+- Rule 10: the question about machines was cut after the review of the
+  full draft (C5); chapter 4 already says the booklet leaves it open.
 - Quran by reference only, in the form (Quran 3:190); the text states the
   idea it is cited for (F64).
 - No puzzle: the outline gives this chapter none. The questions are the
@@ -110,30 +111,17 @@ proof?** That your memory of yesterday is real. That a friend means what
 she says. That justice matters. Make your own list. It may be longer
 than you expect.
 
-**4. Machines are tools we build to pursue our own goals. Do the limits
-in this booklet belong to the tools, to the people who build them, or to
-both?** This booklet has not answered that, on purpose. It is a real
-question, and thoughtful people answer it differently.
-
-**5. If measurable progress has not answered our deepest struggles, what
+**4. If measurable progress has not answered our deepest struggles, what
 might be missing?** The preface suggested one possibility: that we have
 come to trust only what can be verified. That suggestion may be wrong. If
 it is, what else could explain it?
 
-**6. What would you need to see to change your mind, in either
+**5. What would you need to see to change your mind, in either
 direction?** This question is for the believer and the sceptic alike. If
 the honest answer is "nothing", ask whether you are holding a conclusion
 or being held by one. What stands between a person and a true conclusion
 is not always missing information. Sometimes it is what we want to be
 true.
-
-> **Figure 7.3 (small, a bookmark).** The six questions, short, on a tall
-> card that can be copied and kept: `en/figures/ch7-bookmark.svg`.
-> Heading "Questions to carry", then: "What do I trust, and why?";
-> "Where does recognition come from?"; "What do I hold true without
-> proof?"; "Whose limits: the tools', the builders', or both?"; "What
-> might progress be missing?"; "What would change my mind?". Ink on
-> cream, a small punched hole at the top. No icons.
 
 ## Where this leaves you
 
@@ -160,22 +148,27 @@ to find.
 ## Further reading (for the further reading page)
 
 To be checked before print: author, title, year and whether an Urdu
-translation or a local edition is available (F65 to F69).
+translation or a local edition is available (F65, F67, F69).
 
 - Ernest Nagel and James R. Newman, *Gödel's Proof* (1958). A short,
   clear account of Gödel's theorems for readers without advanced
   mathematics.
-- Raymond Smullyan, *Forever Undecided: A Puzzle Guide to Gödel* (1987).
-  Gödel's ideas through logic puzzles.
 - Lance Fortnow, *The Golden Ticket: P, NP, and the Search for the
   Impossible* (2013). The P versus NP question for the general reader.
-- Charles Petzold, *The Annotated Turing* (2008). Turing's 1936 paper,
-  explained line by line.
 - Al-Ghazali, *Al-Munqidh min al-Dalal* (Deliverance from Error). A
   scholar's account of his own search for certainty, and of the limits of
   the senses and of reason. Available in Urdu translation.
 
+## Inside back cover (for the inside back cover)
+
+> **Figure 7.3 (small, a bookmark).** The five questions, short, on a
+> tall card that can be copied and kept: `en/figures/ch7-bookmark.svg`.
+> Heading "Questions to carry", then: "What do I trust, and why?";
+> "Where does recognition come from?"; "What do I hold true without
+> proof?"; "What might progress be missing?"; "What would change my
+> mind?". Ink on cream, a small punched hole at the top. No icons.
+
 ## Claims to verify
 
 See `notes/fact-check.md` rows tagged ch7: the Quran reference (F64) and
-the reading list (F65 to F69).
+the reading list (F65, F67, F69).

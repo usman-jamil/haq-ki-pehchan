@@ -4,15 +4,19 @@ Status: draft
 
 <!--
 Role in the argument: the second pillar (step C in OUTLINE.md, first half;
-chapter 4 adds machines). No system of rules can fully certify itself, and
-no collection can hold everything: from inside, the picture is never
-complete. Proven (Gödel's second theorem, Cantor). Wording rule: "beyond
-proof" only. Never "beyond comprehension".
+chapter 4 adds machines). No system of rules can fully certify itself:
+from inside, the picture is never complete. Proven (Gödel's second
+theorem). Wording rule: "beyond proof" only. Never "beyond
+comprehension".
 
 Rule 10: the chapter says the limit holds for anyone or anything that
 reasons by rules. It makes no claim about whether people or machines can
-step outside. Keep "subset" and "member" apart: never write that a set
-"contains itself".
+step outside.
+
+Cantor's theorem (sets, the teacher's slips, the set of everything) was
+cut after the review of the full draft (S3 in
+notes/reviews/fable-review-en-draft.md): a second idea and a second
+puzzle. The chapter's puzzle is now the notice on the wall.
 
 Picks up exactly where chapter 2 ends ("Can the rules prove it about
 themselves?") and hands over to chapter 4 (can a machine get past these
@@ -87,87 +91,23 @@ person working with pencil and paper or a machine. This booklet does not
 claim that people can always step outside, or that machines never can. It
 claims only this: from inside, no such system can fully certify itself.
 
-> **Illustration 3.2 (half page).** An old city neighbourhood at dusk,
-> seen from above. Down in a narrow lane, a man in shalwar kameez pushing
-> a handcart of fruit has stopped at a fork, looking left and right,
-> unable to see where the lanes lead. On a rooftop above him, a girl in a
-> dupatta leans on the parapet and can see the whole pattern of lanes laid
-> out below, the way out included. Further back, on a taller rooftop, a
-> boy in a cap looks across at her, and from there he can see what she
-> cannot: the stairway behind her, the roof under her own feet. Every view
-> from outside has an edge of its own.
+## A notice on a wall
 
-## Can a set contain everything?
-
-Mathematics has a simpler place where the same thing happens.
-
-A **set** is a collection of things, called its **members**. A
-**subset** is any selection of its members: some of them, all of them, or
-none at all.
-
-> **Puzzle.** Take the set {Lahore, Quetta, Gwadar}. It has three members.
-> How many subsets does it have?
->
-> Now the real question. Could there be a set that contains *everything*:
-> every city, every number, every set? Such a set would have all of its
-> own subsets among its members. Is that possible?
+> **Puzzle.** A notice on a wall says: "Every notice on this wall is
+> true." Does it give you any reason to trust the wall? What would?
 >
 > Take a few minutes before you read on.
 
-Three members give eight subsets. Four members give sixteen. The subsets
-always outnumber the members. But does that hold for an infinite set too?
-In 1891 the mathematician Georg Cantor showed that it always does. His
-idea fits in a classroom.
+> **Illustration 3.7 (half width).** A notice board in a college
+> corridor, paper notices pinned up in rows. One notice in the middle has
+> a bold border. A student in shalwar kameez, a bag over his shoulder,
+> stands reading it with his head tilted, unconvinced. No readable words
+> on any notice.
 
-> **Figure 3.3 (diagram, half page).** The eight subsets of {Lahore,
-> Quetta, Gwadar}, each drawn as a small bag holding its cities, from the
-> empty bag to the full one: `en/figures/ch3-subsets.svg`.
+## What this does not say
 
-Each student in a class hands in a slip with some classmates' names on
-it: any names, perhaps their own, perhaps none. Every student is now
-matched with one selection of the class. Can every possible selection be
-somebody's slip?
-
-The teacher writes one more slip, by a single rule: write down every
-student whose name is *not* on their own slip.
-
-Could this new slip be some student's slip? Take any student. If their
-name is on their own slip, the rule leaves it off the new one. If it is
-not, the rule puts it on. Either way, the new slip differs from theirs in
-at least one name. So it is nobody's slip.
-
-> **Illustration 3.4 (half width).** A school classroom in Pakistan,
-> morning light, a green blackboard. Students, clearly boys and girls (girls
-> in dupatta, one boy in a cap), pass folded paper slips forward along the
-> benches. At the front, a woman teacher in shalwar kameez and dupatta
-> holds the slips fanned out in one hand and, with a small smile, writes
-> one new slip of her own. No words on any slip.
-
-> **Figure 3.5 (diagram, half page).** The slips as a grid:
-> `en/figures/ch3-slips.svg`. One row per student's slip, one column per
-> name, a dot where the name is on the slip. The squares where each
-> student meets their own name run corner to corner. The teacher's slip,
-> as a last row, flips every one of those squares.
-
-However many students there are, even infinitely many, some selection is
-always left over. A set always has more subsets than members. That is how
-Cantor found that infinities come in sizes, and that above every infinity
-there is a larger one.
-
-Notice the teacher's rule. Her slip is built to disagree with each student
-about that very student. Gödel's statement used the same twist: it speaks
-about itself, and says the rules cannot prove it.
-
-Now the puzzle. A set of everything would have all of its own subsets
-among its members, so it would have at least as many members as subsets.
-That is impossible. In the set theory mathematicians ordinarily use, there
-is no set of everything.
-
-## The same pattern
-
-Two results, one pattern. The rules cannot vouch for themselves. A
-collection cannot hold every collection of its own members. Try to make
-the picture complete from inside, and something is always left outside.
+Try to make the picture complete from inside, and something is always
+left outside.
 
 None of this says mathematics is unreliable. Arithmetic works, and
 mathematicians have strong reasons to trust it. Its freedom from
@@ -177,25 +117,10 @@ trust never comes from the rules vouching for themselves.
 
 ## Back to the three layers
 
-In chapter 1 we said: whatever checks out is true. That sentence is the
-bridge between the middle layer and the outer one.
-
-Now we can see something about the bridge itself. It cannot be checked
-from inside the middle layer. A system of rules of this kind, free of
-contradiction, cannot prove that whatever it proves is true. We cross that
-bridge from outside, on an assumption. From inside, it stays beyond proof.
-That is a limit of proof, not of understanding: you have just followed
-every step.
-
-> **Figure 3.6 (diagram, half page).** The three layers from chapter 2,
-> with the bridge added: `en/figures/ch3-bridge.svg`. The bridge is the
-> border of "Checked (proved)" itself, drawn thick in ink and labelled
-> "Whatever checks out is true"; beside it, "This border cannot be proved
-> from inside the rules". A small eye outside all three layers looks at the
-> same border and marks "assumed from outside". As in figure 2.6, a "?"
-> marked "unknown" sits on the border between "Found" and "Checked". No
-> arrow runs out into the outer ring: that would suggest that proved
-> things turn into unproved truths.
+In chapter 1 we said: whatever checks out is true. For the rules of
+arithmetic, if they are free of contradiction, that sentence is one they
+cannot prove about themselves. We rely on it from outside. That is a limit of proof, not of
+understanding: you have just followed every step.
 
 Today many people hope that AI, given enough speed and data, will one day
 settle every question. But a computer also works by rules, only very fast.
@@ -207,15 +132,13 @@ That is the next chapter.
 
 ## Answers (for the answers page)
 
-- The puzzle, part one. {Lahore, Quetta, Gwadar} has eight subsets: the
-  empty one; {Lahore}; {Quetta}; {Gwadar}; {Lahore, Quetta}; {Lahore,
-  Gwadar}; {Quetta, Gwadar}; and {Lahore, Quetta, Gwadar}. Each member is
-  either in or out of a subset, so three members give 2 × 2 × 2 = 8.
-- The puzzle, part two. No. A set of everything would have every one of
-  its subsets among its members, so it would have at least as many members
-  as subsets. But Cantor showed that every set has more subsets than
-  members. So, in the set theory mathematicians ordinarily use, there is
-  no set of everything.
+- The puzzle. No. If the wall held a false notice, this notice could say
+  exactly the same thing, so its words alone tell you nothing; and if it
+  is false itself, it is just one more false notice. It is like the twist
+  in Gödel's second theorem: a system that contains a contradiction can
+  still prove that it has none. What would give you a reason is something
+  outside the wall: checking some of the notices against what you can see
+  for yourself, or against a source you already trust.
 
 ## Claims to verify
 

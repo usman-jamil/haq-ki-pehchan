@@ -66,7 +66,7 @@ step-by-step procedure can do. Every computer since, and every AI that
 runs on one, works within his description. Then he showed that no
 perfect checker can exist.
 
-His argument uses the twist you have already met twice. Suppose someone
+His argument uses the twist you met in chapter 2. Suppose someone
 had a perfect checker. Programs are written as text, so one program can
 be given another to read, even itself. Using the checker, build a
 contrary program. Call it *Ulta*. Ulta reads a program, asks the checker
@@ -88,8 +88,7 @@ checker says about Ulta, it is wrong. So a perfect checker cannot exist.
 > Below: "Give Ulta its own text: it does the opposite of whatever the
 > checker says about it."
 
-Ulta is built to disagree with the checker about Ulta itself, just as the
-teacher's slip disagreed with each student about that student, and
+Ulta is built to disagree with the checker about Ulta itself, just as
 Gödel's statement spoke about its own proof.
 
 This does not mean we can never tell whether a program will finish. For
@@ -116,14 +115,6 @@ wait for.
 > "No method exists, however fast the machine or long the wait". Ink
 > only: neither side is about finding, checking or truth.
 
-The second kind reaches into proof as well. Imagine a program that works
-through every possible proof from the rules of arithmetic, one after
-another, and stops only if it finds a contradiction. If the rules are
-free of contradiction, as mathematicians have strong reasons to believe,
-this program never finishes. But by Gödel's second theorem, the rules
-cannot prove that. "This program never finishes" is then a true
-statement about a machine, and it is beyond proof by those rules.
-
 ## And AI?
 
 AI is a tool that people build to pursue their own goals. However it was
@@ -146,40 +137,15 @@ faster machine is still a machine.
 
 None of this makes AI small. It searches faster than any person and
 spots patterns nobody had noticed. It has already helped mathematicians
-settle problems that stood open for decades. The circle of what we know
+settle problems that stood open for decades. What we know
 is growing quickly.
-
-But as a circle grows, so does its edge. The more ground we light, the
-longer the border where the light meets what we have not yet seen.
-
-> **Illustration 4.4 (half width).** Night in a village courtyard: a
-> charpai, a hand pump, a buffalo dozing by its trough. A woman in a
-> shawl has a small clay oil lamp at her feet, lighting a small circle of
-> ground. Beside her, a boy in shalwar kameez lifts a bright lantern high
-> on a pole, and its circle of light is far wider. Around both circles,
-> dark ground. The rim of the large circle is plainly much longer: it
-> touches far more of the dark.
 
 ## Back to the three layers
 
-So here is what this means for AI. AI
-can widen what we find, and widen it fast. That is the inner layer
-growing.
-
-But the layers around it do not move. What the rules can prove is fixed
-by the rules, not by the speed of whoever searches. And the gap between
-what can be proved and what is true binds every machine that works by
-rules, however fast. AI can extend our search. It cannot close the gap
-between truth and proof.
-
-> **Figure 4.5 (diagram, half page).** The three layers once more:
-> `en/figures/ch4-ai-layers.svg`. The "Found" region has grown: its old
-> border is a faint dashed line, its new border a firm terracotta line,
-> with small arrows pushing outwards, labelled "AI widens what we find".
-> "Checked (proved)" and "True" are unchanged, with the marker from
-> figure 2.6, "No one set of rules reaches all of it", labelled "No
-> machine closes this gap". The "?
-> unknown" marker stays on the border between Found and Checked.
+In the picture of the three layers, AI can widen what we find, the inner
+layer, and widen it fast. But what the rules can prove is fixed by the
+rules, not by the speed of whoever searches. AI can extend our search; it
+cannot close the gap between truth and proof.
 
 So far every limit has been inside mathematics, where a statement can at
 least be written down exactly. Most of what matters in a life cannot be

@@ -42,14 +42,10 @@ tools/ch6_figures.py.
 
 ## The path so far
 
-We have come a long way from a route through eight cities.
-
-In chapter 1 we met a question nobody has answered: is finding really
-harder than checking? In chapter 2 we saw that truth is larger than
-proof, and that this is proven. In chapter 3, that no system of rules can
-fully vouch for itself. In chapter 4, that no machine escapes these
-limits, however fast. In chapter 5 we left mathematics and saw a
-parallel: the things we live by most reach beyond measurement.
+We have come a long way from a route through eight cities, and the steps
+were not all of one kind. Some are proven, one is open, one is a parallel,
+and the last two are different again: you should know that before you
+take them.
 
 > **Figure 6.2 (diagram, half page).** The path as seven stepping stones:
 > `en/figures/ch6-path.svg`. Each stone carries one line and its standing:
@@ -60,10 +56,6 @@ parallel: the things we live by most reach beyond measurement.
 > not a theorem); 7, "This could point to a Creator" (a step of faith).
 > The standings are set apart clearly; the seventh stone stands a little
 > apart, across a gap.
-
-Notice the labels. Some of these steps are proven. One is open. One is a
-parallel. The last two are different again, and you should know that
-before you take them.
 
 ## A rule that fails its own test
 

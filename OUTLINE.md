@@ -21,7 +21,7 @@ illustrations, puzzles, answers and further reading.
 | 0 | Preface | Intention | Why this was written | |
 | 1 | A puzzle and a question | Doorway | Checking and finding are different; nobody knows why (unproven). Finding, checking and truth are linked but not the same | A shortest route through eight Pakistani cities |
 | 2 | The shock | Pillar 1 | Truth is larger than proof (proven, Gödel) | "This statement cannot be proved" |
-| 3 | Seeing from outside | Pillar 2 | No system can fully certify itself | Can a set contain everything? |
+| 3 | Seeing from outside | Pillar 2 | No system can fully certify itself | A notice on a wall: "Every notice on this wall is true." |
 | 4 | Can AI escape? | Closes the escape route | The limits bind machines too | What can a machine never compute? |
 | 5 | What cannot be measured | Bridge to life | What matters most to us is not measurable; progress alone has not been enough | Prove that cruelty is wrong |
 | 6 | The turn | Step E argued; step F, the step faith takes | A truth beyond comprehension could point to a Creator | Can "only the verified is true" be verified? |

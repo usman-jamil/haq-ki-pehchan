@@ -7,8 +7,10 @@ Role in the argument: the bridge from mathematics to life (step D in
 OUTLINE.md). The things that matter most to us are not measurable, and
 progress alone has not been enough. This is a PARALLEL, not a theorem:
 Gödel's theorem is about systems of rules for arithmetic and says nothing
-by itself about justice or meaning. The text says so twice, at the start
-and in "A parallel, not a proof".
+by itself about justice or meaning. The text says so once, plainly, in
+"A parallel, not a proof" (the separate "Leaving mathematics" section was
+merged into it after the review of the full draft). Nothing before that
+section links life to Gödel.
 
 Wording rule: "beyond measurement" for this chapter. Do not use "beyond
 proof" for life, and never "beyond comprehension".
@@ -47,18 +49,6 @@ what it means to him.
 
 Both matter. Only one of them can be measured.
 
-## Leaving mathematics
-
-Until now we have stayed inside mathematics, where a statement can be
-written down exactly and a proof can be checked line by line. There we
-found something surprising: truth is larger than proof.
-
-Now we step outside, into ordinary life. Here we must slow down, because
-this step is not a proof. Gödel's theorem is about systems of rules for
-arithmetic. By itself it says nothing about kindness or justice. What
-follows is a parallel: a similar shape, seen in a different place. Look
-at it, and judge for yourself whether it holds.
-
 ## Things we are sure of
 
 Some things almost everyone treats as real, though no instrument measures
@@ -88,13 +78,6 @@ reading on an instrument.
 > wrong.
 >
 > Take a few minutes before you read on.
-
-> **Illustration 5.3 (half width).** A student's desk by a window, seen
-> from above. Laid out neatly: a ruler, a thermometer, a small kitchen
-> scale, a stopwatch, a measuring tape. In the middle, a blank card (left
-> blank for the Urdu "Cruelty is wrong"). A girl in school uniform and
-> dupatta rests her chin on her hand and looks from the instruments to the
-> card. None of the instruments fits it.
 
 You can measure a great deal about cruelty: the pain it causes, the fear
 it leaves behind, the harm it does over years. Every one of those
@@ -153,6 +136,12 @@ by itself.
 > inside a larger region "What we live by", both in ink tints, marked "A
 > parallel". Between them, a dashed line and the words "Similar shape, not
 > a proof".
+
+Until now we stayed inside mathematics, where a statement can be written
+down exactly. Gödel's theorem is about systems of rules for arithmetic. By
+itself it says nothing about kindness or justice. What this chapter
+offers is a parallel: a similar shape, seen in a different place. Look at
+it, and judge for yourself whether it holds.
 
 In mathematics, the tool we trust most, proof, reaches less far than
 truth. In life, the tool we trust most, measurement, reaches less far

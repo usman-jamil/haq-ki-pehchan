@@ -39,13 +39,6 @@ mathematics could, at least in principle, be settled. The greatest
 mathematician of the day, David Hilbert, gave the hope its motto: "We must
 know. We will know."
 
-> **Illustration 2.2 (half page).** An old printing press in a narrow
-> lane of a book bazaar, a printer in a kurta feeding sheets in. Out of
-> the press comes a neat stack of printed sheets, each marked with a green
-> tick. Behind the press, far larger than the stack, a hillside of
-> sheets glows in saffron light, untouched by the press. The press is
-> proof; the hillside is truth. No words on the sheets.
-
 He spoke those words at a meeting in Königsberg in September 1930. In the
 same city, a day earlier, at a smaller conference held alongside that
 meeting, a quiet young logician from Vienna, Kurt Gödel, had already
