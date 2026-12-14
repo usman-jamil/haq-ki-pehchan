@@ -481,3 +481,9 @@ The cover's files moved to `en/figures/cover.svg` and `en/figures/cover.png`; `t
 | ID | Result | Open |
 | --- | --- | --- |
 | 4.5 | The ink pill that read "proven gap" now reads, on two lines, "No one set of rules" / "reaches all of it", styled like the pill in 2.6 (156 x 46, 13 px bold), as in `en/figures/ch4-ai-layers.svg`. Too tall for the saffron band, it moves up into the cream corner outside True, its lower-left corner clear of True's edge; its leader still runs to the dot on the border between Checked and True, and a short line still joins it to "No machine closes this gap", which moves right to sit beside it. Everything else unchanged | None |
+
+### Review of figure 4.5 after the relabel
+
+| ID | Verdict | Open |
+| --- | --- | --- |
+| 4.5 | Keep. The pill now matches 2.6 word for word and in style; its leader still ends on the border between "Checked (proved)" and "True", and the short line to "No machine closes this gap" is kept. Moving the pill up into the cream corner was the right way to make room | Minor: the pill's lower-left corner comes very close to True's outer edge, and "closes this gap" runs close to the right margin; check both on a proof |
