@@ -30,7 +30,8 @@ WIDTHS = {"full width": "100%", "half page": "82%", "half width": "58%",
 
 ANSWERS = "## جوابات"
 READING = "## مزید مطالعہ"
-BACK = "## پچھلے سرورق"
+# The inside-back-cover section; the translation has used both names.
+BACK = ("## پچھلے سرورق", "## سرورقِ آخر")
 DEDICATION = "انتساب"
 
 
