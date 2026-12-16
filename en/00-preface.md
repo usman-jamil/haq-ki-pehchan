@@ -29,7 +29,7 @@ did not expect.
 
 Artificial intelligence has begun to help solve mathematical problems that
 stood open for decades, yet one of the most famous, P versus NP, remains
-unsolved. I questioned an AI about it until I understood what it asks: is
+unsolved. I kept asking about it until I understood what it asks: is
 checking a correct answer fundamentally easier than finding one? The more
 I understood, the more it looked like a question about knowing itself.
 And it led me to a discovery that surprised me more. In 1931 a young
