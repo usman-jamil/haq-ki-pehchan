@@ -14,20 +14,32 @@ its brief is no longer in a chapter file, and its files stay in
 recovered from git (the chapter files before commit "chapters: take the
 illustrations out for now").
 
-Still in the text:
+Still in the text, after the revision of 16 December 2026
+(`notes/reviews/revision-proposal-2026-12.md`): the summary diagrams left
+the introduction and sit in the chapters they explain. The `ch5-*`
+figures and the chapter 5 illustrations left the text with the social
+argument; their files and scripts are kept.
 
 | ID | Where | Kind | Subject | File |
 | --- | --- | --- | --- | --- |
-| I.1 | Introduction | Figure | The three layers (was 2.6) | `en/figures/ch2-three-layers.svg` |
-| I.2 | Introduction | Figure | The path as seven stepping stones (was 6.2) | `en/figures/ch6-path.svg` |
-| I.3 | Introduction | Figure | The bridge: "whatever checks out is true", assumed from outside (was 3.6; inner label now "Found quickly", as in I.1) | `en/figures/ch3-bridge.svg` |
-| I.4 | Introduction | Figure | Measured, and not measured (was 5.2) | `en/figures/ch5-measured.svg` |
-| I.5 | Introduction | Figure | The parallel, mathematics and life (was 5.5) | `en/figures/ch5-parallel.svg` |
-| I.6 | Introduction | Figure | Beyond proof and beyond comprehension (was 6.3) | `en/figures/ch6-step.svg` |
-| I.7 | Introduction | Figure | Common ground, two readings (was 7.2) | `en/figures/ch7-readings.svg` |
 | 1.2 | Chapter 1 | Figure | Eight cities on the map; the puzzle needs it | `en/figures/ch1-map-cities.svg` |
 | 1.3 | Chapter 1 | Figure | Distance chart; the puzzle needs it | `en/figures/ch1-distance-chart.svg` |
-| 7.3 | Inside back cover | Figure | Bookmark with the five questions | `en/figures/ch7-bookmark.svg` |
+| 2.1 | Chapter 2 | Figure | The three layers (was I.1, before that 2.6). Middle relabelled "Checked (step by step)"; note "if the rules never prove anything false" on the outer border; caption "A picture of how the ideas sit, not a theorem" | `en/figures/ch2-three-layers.svg` |
+| 3.1 | Chapter 3 | Figure | The bridge (was I.3, before that 3.6); wording unchanged | `en/figures/ch3-bridge.svg` |
+| 6.1 | Chapter 6 | Figure | Beyond proof and beyond comprehension (was I.6, before that 6.3). Star "Beyond proof, recognised for a reason"; right label "Beyond comprehension: held by many, not a theorem" | `en/figures/ch6-step.svg` |
+| 7.1 | Chapter 7 | Figure | The path as seven stepping stones (was I.2, before that 6.2). Stone 3 "Rules cannot prove they are consistent"; stone 5 "A method's limit is not truth's limit", "Argued"; stone 6 "Some truth may be beyond comprehension", "Widely held" | `en/figures/ch6-path.svg` |
+| 7.2 | Chapter 7 | Figure | Common ground, two readings (was I.7). Middle item "No such system proves its own consistency" | `en/figures/ch7-readings.svg` |
+| 7.3 | Inside back cover | Figure | Bookmark with the five questions; question 4 now "Where does my method stop?" | `en/figures/ch7-bookmark.svg` |
+
+Dropped from the text on 16 December 2026 (social argument removed;
+files kept, nothing deleted): I.4 measured and not measured
+(`ch5-measured.svg`, was 5.2), I.5 the parallel of mathematics and life
+(`ch5-parallel.svg`, was 5.5), and illustrations 5.1 (hospital ward),
+5.3 (desk of instruments) and 5.4 (motorbike and blank signpost). The
+figure and illustration IDs in the rounds below are historical: the
+chapter illustrations will be chosen afresh when the text is complete.
+The Urdu copies in `ur/figures/` of 2.1, 6.1, 7.1, 7.2 and 7.3 still
+carry the old labels and must be redrawn before the Urdu is typeset.
 
 The style rules below apply when illustrations return.
 
