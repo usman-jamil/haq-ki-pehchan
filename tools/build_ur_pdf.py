@@ -167,8 +167,7 @@ def split(path):
 TITLE = """<div class="cover">
 <h1>کیا حق کی پہچان ثبوت کی محتاج ہے؟</h1>
 <div class="sub">ریاضی اور جدید تحقیق کی روشنی میں</div>
-<div>فکر: محمد عثمان جمیل بھٹی</div>
-<div>تحریر: Claude</div>
+<div>محمد عثمان جمیل بھٹی</div>
 <div class="note">Urdu reading draft. Picture IDs in small grey type are for
 reviewers and will not be printed.</div>
 </div>"""

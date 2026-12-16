@@ -6,21 +6,13 @@ Status: draft
 
 اپنے والدین کے نام، جن کی رہنمائی اور محبت نے میری زندگی کے ہر پہلو کو سنوارا ہے۔
 
-## یہ کتابچہ کیسے لکھا گیا
-
-اس کتابچے کے الفاظ Claude نے لکھے ہیں، جو Anthropic کی بنائی ہوئی AI ہے۔ ان الفاظ کے پیچھے فکر محمد عثمان جمیل بھٹی کی ہے: وہ سوالات جن سے اس کا آغاز ہوا، وہ راستہ جس پر یہ چلتا ہے، اور وہ یقین جس کی بدولت اسے لکھنے کا مقصد ملا۔ [۱]
-
-انہوں نے سمت متعین کی؛ Claude نے لکھنے کا کام کیا۔ دونوں نے مل کر ایک ایک باب پر کام کیا۔ ہر مسودے کو آگے بڑھانے سے پہلے انہوں نے پڑھا، اس پر سوال اٹھائے اور اس کی اصلاح کی۔ خاکے بھی Claude کی مدد سے بنائی گئیں۔ پیش لفظ ان کے اپنے بیان کی بنیاد پر، ان ہی کی آواز میں لکھا گیا ہے۔
-
-وہ اسے مفت تقسیم کر رہے ہیں، اس امید کے ساتھ کہ اس سے دیانت دارانہ گفتگو کا آغاز ہو۔
-
 ---
 
 ## Translator’s notes (editorial — not for print)
 
 | # | Place (heading, paragraph) | Type | English | Urdu used | Doubt or options |
 | --- | --- | --- | --- | --- | --- |
-| 1 | How this booklet was written, block 6 | NAME | Claude, an AI made by Anthropic | Claude؛ Anthropic؛ محمد عثمان جمیل بھٹی | Author attribution and product names retained exactly as the source and cover. |
+| 1 | How this booklet was written | NAME | (section removed at the author's request, 17 Dec 2026) | — | — |
 
 ## Self-check (draft)
 

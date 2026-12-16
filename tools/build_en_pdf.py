@@ -5,8 +5,8 @@ Writes build/en/book.html and build/haq-ki-pehchan-en-draft.pdf (build/ is
 ignored by git).
 
 What the reader sees, and nothing else:
-- the title page, then the dedication and the note on how the booklet
-  was written (en/front-matter.md), each on its own page;
+- the title page, then the dedication (en/front-matter.md) on its own
+  page;
 - the preface, the introduction and chapters 1 to 7, each starting on a
   new page;
 - each illustration brief replaced by the accepted picture from
@@ -201,8 +201,7 @@ figcaption { font: 7pt Helvetica, Arial, sans-serif; color: #8a8f9c;
 COVER = """<div class="cover">
 <h1>Does the recognition of truth depend on proof?</h1>
 <div class="sub">In the light of mathematics and modern research</div>
-<div>From the thinking of Muhammad Usman Jamil Bhatti</div>
-<div>Written by Claude</div>
+<div>Muhammad Usman Jamil Bhatti</div>
 <div class="note">English reading copy. The booklet is printed in Urdu;
 English titles are working translations. Picture IDs in small grey type
 are for reviewers and will not be printed.</div>
@@ -210,7 +209,7 @@ are for reviewers and will not be printed.</div>
 
 
 def front_matter():
-    """The dedication page, then the note on how the booklet was written."""
+    """The dedication page."""
     lines = split(os.path.join(ROOT, "en", "front-matter.md"))[0]
     text = "\n".join(lines)
     out = []
