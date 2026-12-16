@@ -199,3 +199,16 @@ three senses of "truth" (see item 1).
    chapter 6's step, because your seven diagrams include it. Rule 6 in
    `CLAUDE.md` is updated to allow this preview, and to let the preface
    state your own belief in truth beyond comprehension, as your belief.
+
+## Second brief (16 December 2026)
+
+See `notes/reviews/revision-proposal-2026-12b.md`. Chapter 6 now turns to
+the recognition of Allah through what is observed and examined, not
+through what is not understood: look (10:101, 29:20, 3:190 to 3:191,
+41:53, 51:20 to 51:21), examine (6:75 to 6:79, with the reading that it
+was an argument put to Ibrahim's people), ask for grounds (27:64, 17:36,
+with burhan kept apart from formal proof), and ask again after believing
+(2:260). For the scholar's reading before print: the 2:260 summary
+(F104), the 6:75 to 6:79 sentence (F78), the paraphrases of 3:191 and
+10:101 (F105, F106), the burhan note (F76), and the framing of fitra,
+ghayb and knowledge in measure (F107, F108).

@@ -81,7 +81,10 @@ confirm.
 | set of everything | ہر چیز کا سیٹ (?) | Ch3 puzzle. Not used since Cantor was cut from ch3 |
 | slip (of paper) | پرچی | Ch3 classroom argument. Not used since Cantor was cut from ch3 |
 | al-Haqq (the Truth, a name of Allah) | الحق | Preface and introduction. The title word حق carries both senses; the text says so once, in the preface |
-| proof, evidence (Quranic sense) | برہان (?) | Ch6, Quran 27:64. Kept apart from ثبوت, the formal proof of ch2 |
+| proof, evidence (Quranic sense) | برہان (?) | Ch6, Quran 27:64. The text says burhan is clear evidence in the Quran's own sense, not the formal proof of ch2. Kept apart from ثبوت, the formal proof of ch2 |
+| reassurance (of the heart) | اطمینانِ قلب (?) | Ch6, Quran 2:260: "so that his heart might be at rest" |
+| justification | (?) | Ch5: whether the basis of a recognition is good enough. جواز is a candidate; proofreaders to choose |
+| a claim about the world / a claim about knowledge / advice / a method | (?) | Ch5: the four kinds of rule the verification principle may be |
 | sign | آیت / نشانی (?) | Ch6 and preface, "signs in the horizons and in themselves". نشانی is plainer where آیت could be read as a verse |
 | to recognise | پہچاننا | Same root as the title word |
 | to comprehend, to encompass | احاطہ کرنا / ادراک (?) | Ch6 and introduction: "recognised, but not comprehended". Never used for پہچان |

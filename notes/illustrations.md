@@ -27,9 +27,9 @@ argument; their files and scripts are kept.
 | 2.1 | Chapter 2 | Figure | The three layers (was I.1, before that 2.6). Middle relabelled "Checked (step by step)"; note "if the rules never prove anything false" on the outer border; caption "A picture of how the ideas sit, not a theorem" | `en/figures/ch2-three-layers.svg` |
 | 3.1 | Chapter 3 | Figure | The bridge (was I.3, before that 3.6); wording unchanged | `en/figures/ch3-bridge.svg` |
 | 6.1 | Chapter 6 | Figure | Beyond proof and beyond comprehension (was I.6, before that 6.3). Star "Beyond proof, recognised for a reason"; right label "Beyond comprehension: held by many, not a theorem" | `en/figures/ch6-step.svg` |
-| 7.1 | Chapter 7 | Figure | The path as seven stepping stones (was I.2, before that 6.2). Stone 3 "Rules cannot prove they are consistent"; stone 5 "A method's limit is not truth's limit", "Argued"; stone 6 "Some truth may be beyond comprehension", "Widely held" | `en/figures/ch6-path.svg` |
-| 7.2 | Chapter 7 | Figure | Common ground, two readings (was I.7). Middle item "No such system proves its own consistency" | `en/figures/ch7-readings.svg` |
-| 7.3 | Inside back cover | Figure | Bookmark with the five questions; question 4 now "Where does my method stop?" | `en/figures/ch7-bookmark.svg` |
+| 7.1 | Chapter 7 | Figure | The path as seven stepping stones (was I.2, before that 6.2). Stone 3 "Rules cannot prove they are consistent"; stone 5 "A method's limit is not truth's limit", "Argued"; stone 6 "Some truth may be beyond comprehension", "Widely held"; stone 7 "Signs could point to a Creator" (second brief) | `en/figures/ch6-path.svg` |
+| 7.2 | Chapter 7 | Figure | Common ground, two readings (was I.7). Middle item "No such system proves its own consistency"; believer box "Signs of a Creator, recognised, not comprehended" (second brief) | `en/figures/ch7-readings.svg` |
+| 7.3 | Inside back cover | Figure | Bookmark with the five questions: "What do I recognise, and why?"; "Where does recognition come from?"; "Can I recognise what I cannot comprehend?"; "Where does my method stop?"; "What would change my mind?" | `en/figures/ch7-bookmark.svg` |
 
 Dropped from the text on 16 December 2026 (social argument removed;
 files kept, nothing deleted): I.4 measured and not measured
