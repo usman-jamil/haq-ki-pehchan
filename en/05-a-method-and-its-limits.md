@@ -20,24 +20,33 @@ Wording rule: "beyond conclusive proof" for this chapter. Never "beyond
 comprehension" (chapter 6), and "beyond proof" only when pointing back to
 chapters 2 to 4.
 
-The verification puzzle moved here from chapter 6. Its four readings are
-kept apart: the self-refuting one, the too-strict one, the method, and
-"believe in proportion to the evidence", which the booklet accepts.
+The verification puzzle moved here from chapter 6. Second brief (16 Dec
+2026): it is presented as a difficulty, not a refutation. What
+self-application shows depends on the kind of rule (a claim about the
+world, a claim about knowledge, advice, a method); "believe in proportion
+to the evidence" is shared, not defeated. The opening keeps apart three
+cases: unprovable within the rules, recognised by a conditional proof
+from outside, and recognised on evidence without proof.
 
 Picks up from chapter 4 ("is the reach of a method the reach of truth?")
-and hands over to chapter 6 (is anything true that no human mind could
-understand?).
+and hands over to chapter 6 (what other grounds let us recognise
+something, and must we comprehend it first?).
 -->
 
 ## How did we recognise it?
 
-In chapter 2 you recognised that Gödel's statement is true. Not by a
-proof inside the rules: there was none. You reasoned about the rules from
-outside, on an assumption that, as chapter 3 showed, is accepted for good
-reasons rather than proved.
+In chapter 2 you recognised that Gödel's statement is true. Three
+different things were going on, and it is worth keeping them apart.
 
-That is not a strange corner of mathematics. It is the shape of most of
-what any of us knows.
+1. The statement cannot be proved *within* the rules.
+2. You recognised its truth by reasoning *about* the rules from outside.
+   That reasoning is itself a proof, from a wider standpoint, given one
+   assumption: that the rules never prove anything false.
+3. Most of what any of us knows is different again. It is recognised on
+   evidence and reasons, with no proof from any standpoint.
+
+The third does not follow from the first two. It is what this chapter is
+about.
 
 ## A method and what it reaches
 
@@ -49,36 +58,43 @@ good method, and it has a reach.
 Every way of knowing is like this. Proof reaches what follows from its
 starting points; observation, what can be seen; measurement, what an
 instrument can read. Each is excellent within its reach. The question is
-whether the limit of a method is also the limit of what is true. In mathematics we saw that it is not: truth went on past proof.
-Outside mathematics no theorem tells us so, and Gödel's theorem, which is
-about systems of rules for arithmetic, says nothing by itself about
-anything else. What follows is argument, not proof. Test it.
+whether the limit of a method is also the limit of what is true. In
+mathematics we saw that it is not: truth went on past proof. Outside
+mathematics no theorem tells us so, and Gödel's theorem, which is about
+systems of rules for arithmetic, says nothing by itself about anything
+else. What follows is argument.
 
 ## Proof, evidence and reasons
 
-Three words are easily confused. Here they are with an example each.
+Some words are easily confused. Here they are, each with an example.
 
-- **Proof** reaches a conclusion that cannot fail, given its starting
-  points, as when we settled that the little game of chapter 2 could
-  never write 10.
+- **Proof** establishes a conclusion from stated starting points by
+  agreed rules, as when we settled that the little game of chapter 2
+  could never write 10.
 - **Evidence** is what makes something more likely, or less. You may never
   have been to Gwadar, yet you are sure it is on the coast: maps,
   photographs, people who have been there all agree. That is not a proof;
   it is very strong evidence. Science stands on evidence gathered with
   great care, and that is its strength.
-- **Reasoning** is the work of putting what you have together. Nobody has
-  proved the axioms of arithmetic, such as "after every whole number comes
-  another". They are starting points. Yet we recognise them as true, for
-  reasons: they describe the numbers we count with.
+- **Reasoning** is the work of putting what you have together. The axioms
+  of arithmetic, such as "after every whole number comes another", are
+  not proved *within* arithmetic, because they are where its proofs
+  start. They are accepted for good reasons: they describe the numbers we
+  count with.
 
-Where proof does not reach, reasons often still do. The absence of proof
-is not the absence of reasons. This is what "beyond conclusive proof"
-means in this booklet: recognised for good reasons, though no method
-settles it once and for all.
+Three more words follow from these. To **recognise** something is to come
+to regard it as true, on some basis. Whether that basis is good enough is
+a question of **justification**. And how fully we grasp what we have
+recognised is a question of **comprehension**.
 
-That cuts both ways. The fact that something cannot be proved does not
-make it true. Nor does the absence of proof necessarily make it false. We
-must still ask what reasons we have for recognising it as true.
+Where proof does not reach, reasons often still do. This is what "beyond
+conclusive proof" means in this booklet: recognised for good reasons,
+though no method settles it once and for all. Four cautions go with it.
+
+- The absence of proof is not the absence of evidence.
+- The absence of evidence does not make a claim true.
+- That a claim cannot be disproved does not make it reasonable to believe.
+- Feeling certain does not make a thing true.
 
 ## Kinds of truth
 
@@ -99,47 +115,39 @@ argument can mislead by sliding between them.
 
 Chapter 6 adds the kind of truth that faith speaks of, and al-Haqq.
 
-## A rule that tests itself
+## A rule applied to itself
 
 > **Puzzle.** Many people say: "Believe only what can be verified." Can
 > that rule itself be verified?
 >
 > Take a few minutes before you read on.
 
-Some rules fail their own test at a glance. A sign in a shop says: "Do
-not believe any sign in this shop." If you obey it, you must not believe
-it. This one is quieter, so test it step by step.
+Apply the rule to itself, and a difficulty appears. What would count as
+verifying it? That depends on what kind of rule it is.
 
-- **Can it be observed or measured?** No instrument gives a reading for a
-  rule about belief.
-- **Can it be proved?** A proof would need starting points that are
-  themselves accepted, not verified. So the rule would break its own
-  standard at the very start.
+- **A claim about the world:** "only what can be verified can be true".
+  Then it would need verifying like any other claim about the world, and
+  it is hard to see what observation could do that.
+- **A claim about knowledge:** "only what is conclusively verified may be
+  believed". Then it is a philosophical position, defended by argument
+  rather than by observation, and one may ask whether its own defence
+  meets its own standard.
+- **Advice** on how to form beliefs. Advice is judged by whether it serves
+  us well, not checked as true or false.
+- **A method** for finding things out: checking, testing, measuring,
+  asking for evidence. Used as a method, it is one of the best tools
+  people have, and it does not claim to settle every question.
 
-So if the rule means "a statement is true only if it can be verified",
-it fails its own test: by its own standard, it is not true.
+There is a further rule that many careful people live by: **believe in
+proportion to the evidence.** This booklet shares it. What it leaves
+open is the question this chapter has been circling: what counts as
+evidence and as a good reason, and does justified recognition always need
+the certainty of proof?
 
-But the words can mean four different things, and it matters which.
-
-1. **"Only what can be verified can be true."** This is the version that
-   fails its own test.
-2. **"Only what is conclusively verified may be believed."** This fails
-   its own test too: the rule is not itself conclusively verified, so by
-   its own standard it may not be believed. And nobody lives by it. Your
-   memory of yesterday, a friend's report, the minds of other people, the
-   sun rising tomorrow: none is conclusively verified, and all are
-   reasonably believed.
-3. **Verification as a method.** Checking, testing, measuring, asking for
-   evidence: this is one of the best things people have ever learned to
-   do. Nothing in this booklet argues against it.
-4. **"Believe in proportion to the evidence."** This is a sound rule, and
-   this booklet does not argue against it either. It leaves one question
-   open: what counts as evidence and as a reason, and is conclusive proof
-   the only basis on which a truth can be recognised?
-
-So nobody lives by conclusive verification alone. Everyone recognises
-some truths for reasons that fall short of proof. The real question is
-not whether to do so, but which reasons are good ones.
+Much of our ordinary knowledge rests on evidence and reasoning that fall
+short of conclusive proof: your memory of yesterday, a friend's report,
+the minds of other people, the sun rising tomorrow. We often have good
+reasons to accept something as true without a formal proof of it.
 
 ## Knowing *that*, understanding *what*
 
@@ -151,28 +159,24 @@ code opens it. You do not know *which*. In the same way, the sand on the
 beach at Gwadar is made of some exact number of grains. You know *that*
 there is such a number. Nobody knows *what* it is.
 
-Recognising that something is, is not the same as understanding what it
+Recognising that something is, is not the same as comprehending what it
 is. The first can be firm while the second is missing.
 
-## What this chapter does not show
-
-It does not show that any particular belief is true, and it does not
-turn Gödel's theorem into a theorem about life. It shows only that the
-limit of a method is not, by itself, the limit of truth.
-
-We can know *that* something is, without understanding *what* it is. Is
-there anything true that no human mind could understand at all?
+If formal proof is not the only way we arrive at justified beliefs, what
+other grounds let us recognise something as true? And must we comprehend
+a thing before we can recognise it?
 
 *Answers are at the back of the booklet.*
 
 ## Answers (for the answers page)
 
-- The puzzle. No. The rule cannot be observed or measured, and a proof of
-  it would need starting points that are accepted, not verified. So the
-  strict versions, "only what can be verified can be true" and "only what
-  is conclusively verified may be believed", fail their own test. The milder rule, "believe in
-  proportion to the evidence", does not fail it; it is a good rule. The
-  puzzle shows only that nobody lives by conclusive verification alone.
+- The puzzle. Applied to itself, the rule meets a difficulty: what would
+  verify it? How serious that is depends on how the rule is read: as a
+  claim about the world, a claim about knowledge, advice, or a method. As
+  a method it is excellent, and as advice ("believe in proportion to the
+  evidence") it is sound. The puzzle does not show that verification is
+  wrong. It asks whether conclusive proof is the only ground on which a
+  truth can be recognised.
 
 ## Claims to verify
 
