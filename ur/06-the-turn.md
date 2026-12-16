@@ -2,77 +2,95 @@
 
 Status: draft
 
-## اب تک کا سفر
+## چار سوال
 
-ہم آٹھ شہروں سے گزرنے والے ایک راستے سے بہت آگے آ چکے ہیں، اور سارے قدم ایک جیسے نہیں تھے۔ کچھ ثابت شدہ ہیں، ایک حل طلب ہے، ایک مماثلت ہے، اور آخری دو پھر مختلف ہیں: انہیں اٹھانے سے پہلے آپ کو یہ معلوم ہونا چاہیے۔ تعارف میں پورے سفر کو سات پتھروں کی صورت میں دکھایا گیا تھا (شکل I.2)، جن پر قدم رکھ کر آگے بڑھا جا سکتا ہے؛ اب ہم چھٹے اور ساتویں قدم پر ہیں۔ [1] [2]
+پانچویں باب نے پوچھا تھا کہ ثبوت کے علاوہ کون سی بنیادیں ہمیں کسی بات کا درست ہونا پہچاننے دیتی ہیں، اور کیا کسی چیز کو پہچاننے سے پہلے اس کا مکمل فہم ضروری ہے؟ جب موضوع خالق ہو، تو یہ چار سوال بن جاتے ہیں، اور انہیں ایک دوسرے میں ملا دینا آسان ہے۔
 
-## ایک قاعدہ جو اپنی ہی کسوٹی پر پورا نہیں اترتا
+1. کیا کوئی خالق موجود ہے؟
+2. کون سی وجوہات کسی شخص کو خالق کی پہچان تک لے جا سکتی ہیں؟
+3. کیا کوئی انسانی ذہن خالق کی ذات کا مکمل احاطہ کر سکتا ہے؟
+4. کیا خالق کی پہچان کے لیے ایسا فہم ضروری ہے؟
 
-ایک سادہ قاعدے کے مطابق زندگی گزارنے کا خیال دل کو بھاتا ہے: صرف اسی بات کو مانیں جس کی تصدیق کی جا سکے۔
+کوئی تھیورم پہلے سوال کا فیصلہ نہیں کرتا۔ یہ باب باقی تین سوالوں کے بارے میں ہے۔ [۱]
 
-> **پہیلی۔** کیا ”صرف اسی بات کو مانیں جس کی تصدیق کی جا سکے“ کے قاعدے کی خود تصدیق کی جا سکتی ہے؟
+## جس کا ہم احاطہ نہیں کر سکتے
+
+ہمارا فہم محدود ہے: دماغ محدود ہے اور زندگی مختصر۔ تقریباً ہر شخص اس بات سے اتفاق کرتا ہے۔ مگر ”فہم سے ماورا (beyond comprehension)“ کے تین بالکل مختلف مطلب ہو سکتے ہیں۔ [۲]
+
+- **جس کا ابھی علم نہیں۔** دوسرے باب میں گولڈ باخ (Goldbach) کا سوال، اور چوتھے باب میں پروگرام C، آج بھی حل طلب ہیں، حالانکہ دونوں کو سمجھنا آسان ہے۔ ان میں ثبوت کا سوال حل طلب ہے، فہم کا نہیں، اور ممکن ہے کل ہی ان کا فیصلہ ہو جائے۔
+- **جسے شاید کبھی سمجھا نہ جائے۔** ایک شخص اپنی زندگی میں محدود تعداد میں جملے پڑھ سکتا ہے، اور دنیا میں کبھی زندہ رہنے والے لوگوں کی تعداد بھی محدود ہے۔ لیکن غیر منفی صحیح اعداد کے بارے میں لامحدود (infinite) درست بیانات ہیں۔ لہٰذا ان میں سے زیادہ تر کو کوئی کبھی پڑھے گا بھی نہیں، سمجھنا تو دور کی بات ہے۔ یہ نتیجہ گنتی سے نکلتا ہے۔
+- **جسے سمجھنا ممکن ہی نہ ہو۔** ایسی سچائیاں جن کا کوئی انسانی ذہن اصولی طور پر بھی احاطہ نہ کر سکے، اسے چاہے جتنا وقت ملے۔ بہت سے لوگ، اہلِ ایمان اور دوسرے بھی، سمجھتے ہیں کہ ایسی سچائیاں موجود ہیں؛ بعض فلسفی اس پر شک کرتے ہیں۔ یہ ایک موقف ہے، کوئی تھیورم نہیں۔ [۳] [۴] [۵] [۶]
+
+ان میں سے کسی بات سے ایک نتیجہ نہیں نکلتا۔ کسی چیز کا ہمارے فہم سے ماورا ہونا، اپنے آپ میں نہ یہ دکھاتا ہے کہ وہ موجود ہے، نہ یہ بتاتا ہے کہ وہ کیا ہے۔
+
+> **Figure 6.1 (diagram, half page).** Beyond proof and beyond
+> comprehension: `en/figures/ch6-step.svg`. A circle "What we can
+> understand", holding the green "Proved" region and, outside it but
+> still inside the circle, a star: "Beyond proof, recognised for a
+> reason". The saffron "True" region reaches past the circle, its edge
+> dashed and fading: "Beyond comprehension: held by many, not a theorem".
+
+| Figure | English label | Urdu label | Notes |
+| --- | --- | --- | --- |
+| 6.1 | What we can understand | جو ہم سمجھ سکتے ہیں | See note [۷] |
+| 6.1 | Proved | ثابت شدہ |  |
+| 6.1 | Beyond proof, | ثبوت سے ماورا، |  |
+| 6.1 | recognised | پہچانا گیا |  |
+| 6.1 | for a reason | ایک دلیل کی بنا پر |  |
+| 6.1 | True | درست |  |
+| 6.1 | Beyond comprehension: | فہم سے ماورا: |  |
+| 6.1 | held by many, | بہت سے لوگ مانتے ہیں، |  |
+| 6.1 | not a theorem | تھیورم نہیں |  |
+
+ستارہ گوڈل کے بیان کی نمائندگی کرتا ہے: ان قواعد کے ثبوت سے ماورا، پھر بھی ایک وجہ کی بنا پر پہچانا گیا۔ ٹوٹی ہوئی سرحد ایک مزید قدم ہے۔ [۸]
+
+## وہ عدد جسے کوئی کبھی نہیں لکھے گا
+
+> **پہیلی۔** کیا کوئی ایسا غیر منفی صحیح عدد ہے جس کے ہندسے کوئی انسان کبھی لکھے یا پڑھے گا نہیں؟ اگر ہے، تو کیا آپ اسے لکھ سکتے ہیں؟
 >
-> آگے پڑھنے سے پہلے چند منٹ سوچیں۔
+> آگے پڑھنے سے پہلے چند منٹ سوچیں۔ [۹]
 
-کچھ قواعد پہلی نظر میں ہی اپنی کسوٹی پر پورے نہیں اترتے۔ ایک دکان میں ایک تختی پر لکھا ہے: ”اس دکان کی کسی تختی پر لکھی بات نہ مانیں۔“ اگر آپ اس کی بات مانتے ہیں تو اس کی بات بھی نہیں مان سکتے، کیونکہ یہ بھی دکان کی ایک تختی ہے۔ ایک استاد اعلان کرتا ہے: ”کبھی بھی لفظ ”کبھی نہیں“ نہ کہیں۔“ قاعدہ کہے جاتے ہی خود ٹوٹ جاتا ہے۔ یہ دوسرے باب کے ”یہ جملہ غلط ہے“ سے ملتے جلتے ہیں: ایسے قواعد جو پلٹ کر خود پر لاگو ہوتے ہیں۔ [3]
+دنیا میں محدود تعداد میں لوگ کبھی زندہ رہیں گے، اور ہر شخص اپنی زندگی میں محدود تعداد میں اعداد لکھتا ہے۔ تعداد چاہے کتنی ہی ہو، یہ ایک محدود فہرست ہے۔ غیر منفی صحیح اعداد کبھی ختم نہیں ہوتے۔ لہٰذا ایسے اعداد ہیں جو کسی کی فہرست میں نہیں: درحقیقت تقریباً تمام اعداد ایسے ہیں۔ [۱۰] [۱۱] [۱۲]
 
-”صرف اسی بات کو مانیں جس کی تصدیق کی جا سکے“ کا قاعدہ اتنا نمایاں نہیں، اس لیے اسے مرحلہ وار جانچیں۔
+کیا آپ ان میں سے کوئی ایک لکھ سکتے ہیں؟ نہیں۔ جس لمحے آپ اسے لکھ دیں گے، وہ ان میں شامل نہیں رہے گا۔ آپ ایسے ایک عدد کی ٹھیک ٹھیک تعریف بھی کر سکتے ہیں: ”وہ سب سے چھوٹا غیر منفی صحیح عدد جس کے ہندسے کوئی کبھی نہیں لکھے گا۔“ پھر بھی آپ نہیں بتا سکتے کہ وہ کون سا عدد ہے، اور کوئی کبھی اس کے ہندسے نہیں دیکھے گا۔ [۱۳]
 
-- **کیا اس کی پیمائش کی جا سکتی ہے؟** آپ کیا ناپیں گے؟ کوئی آلہ اس کی کوئی مقدار نہیں دکھاتا۔
-- **کیا اسے دیکھا جا سکتا ہے؟** آپ گھڑیاں، راستے اور ترازو دیکھ سکتے ہیں۔ آپ یہ نہیں دیکھ سکتے کہ کسی بات کو ماننے کا قاعدہ درست ہے۔
-- **کیا اسے ثابت کیا جا سکتا ہے؟** ثبوت کسی ایسی بات سے شروع ہونا چاہیے جو پہلے ہی قبول کی گئی ہو، جیسے دوسرے باب کا چھوٹا کھیل اپنے بنیادی اصول سے شروع ہوا۔ اس نقطۂ آغاز کی بھی تصدیق درکار ہوگی، اور یہ سلسلہ کبھی ختم نہیں ہوگا۔ [4]
+غور کریں کہ آپ کو اس کی موجودگی کا علم کیسے ہے۔ اس لیے نہیں کہ آپ اس کا احاطہ نہیں کر سکتے، بلکہ ایک دلیل کی بنا پر: گنتی۔ آپ ایک وجہ کی بنا پر پہچانتے ہیں *کہ* وہ موجود ہے، اور آپ کبھی اس کا احاطہ نہیں کر سکیں گے کہ وہ *کیا* ہے۔ پہچان اور فہم ایک دوسرے سے الگ ہو گئے ہیں، اور پہچان کی بنیاد دلیل ہے، وہ فرق نہیں۔ [۱۴]
 
-یہ قاعدہ اپنی ہی کسوٹی سے جانچا نہیں جا سکتا۔ لہٰذا جو بھی اسے مانتا ہے، پہلے ہی کم از کم ایک ایسی بات مانتا ہے جس کی تصدیق نہیں کی جا سکتی: خود یہ قاعدہ۔ [5]
+## قرآن پہچان کی دعوت کیسے دیتا ہے؟
 
-یہ بات نہیں دکھاتی کہ ایمان درست ہے۔ یہ ایک چھوٹی بات دکھاتی ہے جس سے بچنا مشکل ہے: کوئی بھی صرف تصدیق کے مطابق زندگی نہیں گزارتا۔ ہر شخص کسی ایسی بات پر بھروسا کرتا ہے جسے وہ جانچ نہیں سکتا۔ اصل سوال یہ نہیں کہ بھروسا کریں یا نہیں، بلکہ کس پر کریں، اور کیوں۔
+اسلامی روایت میں اس بارے میں بہت کچھ ہے کہ خالق کو کیسے پہچانا جاتا ہے، اور اس کی ابتدا ان چیزوں سے نہیں ہوتی جنہیں لوگ سمجھ نہیں پاتے۔ اس کی ابتدا ان چیزوں سے ہوتی ہے جنہیں وہ دیکھ سکتے ہیں۔
 
-ایک محتاط شک کرنے والا (sceptic) جواب دے گا: میرا قاعدہ کبھی یہ نہیں تھا کہ ”صرف وہی مانو جو ثابت ہو“۔ میرا قاعدہ ہے کہ ”شواہد (evidence) کے تناسب سے یقین رکھو“، اور اس قاعدے نے اپنے نتائج کے ذریعے اپنی جگہ بنائی ہے۔ یہ کہیں بہتر قاعدہ ہے، اور یہ کتابچہ اس کے خلاف دلیل پیش نہیں کرتا۔ بس دو باتوں پر غور کریں۔ خود یہ قاعدہ اس لیے قبول کیا جاتا ہے کہ یہ کام کرتا ہے، اس لیے نہیں کہ اسے ثابت کیا گیا ہے۔ اور یہ سوال کھلا چھوڑ دیتا ہے کہ ان باتوں کے لیے شواہد کسے کہا جائے جنہیں کوئی آلہ نہیں بتاتا: یہ کہ انسان کی قدر ہے، اور یہ کہ ظلم غلط ہے۔ [6] [7]
+**دیکھیں۔** قرآن لوگوں کو آسمانوں اور زمین میں موجود چیزوں کو دیکھنے (قرآن 10:101)، اور زمین میں سفر کر کے دیکھنے کی دعوت دیتا ہے کہ تخلیق کا آغاز کیسے ہوا (قرآن 29:20): جا کر دیکھنے کی، نہ کہ محض قبول یا رد کرنے کی۔ وہ ان لوگوں کی بات کرتا ہے جو اللہ کو یاد کرتے ہیں اور آسمانوں اور زمین کی تخلیق اور رات اور دن کی گردش پر غور و فکر کرتے ہیں (قرآن 3:190 تا 3:191)۔ وہ لوگوں کے گرد موجود دنیا میں اور خود ان کے اندر نشانیوں کی طرف توجہ دلاتا ہے (قرآن 41:53، قرآن 51:20 تا 51:21)۔ کسی چیز کا مشاہدہ کرنا اور اس کی اہمیت کو سمجھنا دو الگ قدم ہیں؛ قرآن دونوں کی دعوت دیتا ہے۔ [۱۵] [۱۶]
 
-## ثبوت سے ماورا، اور فہم سے ماورا
+**غور سے پرکھیں۔** ابراہیم نے ایک ستارے، پھر چاند، پھر سورج کی طرف اشارہ کیا، اور ہر ایک کو اس کے غروب ہو جانے کی بنا پر رد کیا، اور اس ذات کی طرف متوجہ ہوئے جس نے آسمانوں اور زمین کو بنایا (قرآن 6:75 تا 6:79)۔ بہت سے مفسرین، جن میں ابن کثیر (Ibn Kathir) بھی شامل ہیں، اسے ابراہیم کے اپنے شک سے نکلنے کا سفر نہیں، بلکہ ان کی قوم کے سامنے پیش کی گئی ایک دلیل سمجھتے ہیں۔ ان کی قوم اجرامِ فلکی (celestial bodies) کی عبادت کرتی تھی۔ دونوں صورتوں میں یہ استدلال اس بات سے شروع ہوتا ہے جو نظر آتی ہے، اور دیکھتا ہے کہ وہ کس بات کی تائید کر سکتی ہے اور کس کی نہیں۔ یہ بنائی گئی چیزوں اور ان کے بنانے والے کو الگ کرتا ہے۔ [۱۷] [۱۸]
 
-ریاضی ہمیں *ثبوت سے ماورا* (beyond proof) تک لے گئی۔ گوڈل (Gödel) کا بیان قواعد سے ثابت نہیں کیا جا سکتا، پھر بھی آپ نے سمجھ لیا کہ یہ کیوں درست ہے۔ ثبوت سے ماورا ہونا سمجھ سے باہر ہونا نہیں ہے۔ [8] [9]
+**دلیل طلب کریں۔** قرآن دعویٰ کرنے والوں سے ان کے شواہد طلب کرتا ہے (قرآن 27:64)، اور لوگوں کو اس بات کے پیچھے چلنے سے روکتا ہے جس کا انہیں علم نہیں (قرآن 17:36)۔ شواہد کے لیے وہ جو لفظ استعمال کرتا ہے، برہان، اس سے مراد اپنے معنی میں واضح دلیل ہے، نہ کہ دوسرے باب کا باقاعدہ منطقی ثبوت۔ چنانچہ عنوان کا سوال ”ثبوت یا ایمان؟“ نہیں ہے۔ سوال یہ ہے کہ کیا باقاعدہ منطقی ثبوت ہی سچائی کی پہچان کا واحد راستہ ہے؟ [۱۹] [۲۰]
 
-اس سے آگے ایک اور قدم ہے: یہ کہ کچھ سچائی مکمل طور پر ہمارے فہم سے ماورا (beyond comprehension) ہے۔ ریاضی یہ قدم نہیں اٹھاتی۔ [10] [11]
+**ایمان لانے کے بعد بھی دوبارہ سوال کریں۔** ابراہیم، جو پہلے ہی ایمان رکھتے تھے، نے یہ دکھائے جانے کی درخواست کی کہ مُردوں کو زندگی کیسے دی جاتی ہے، تاکہ ان کے دل کو اطمینان حاصل ہو۔ انہیں چار پرندے لینے کی ہدایت کی گئی، اور انہیں ایک نشانی دکھائی گئی (قرآن 2:260)۔ یہ ایک نبی کو عطا کی گئی نشانی تھی، ایسا تجربہ نہیں جسے کوئی بھی دہرا سکے۔ اس سے یہ بات سامنے آتی ہے کہ ایمان سوالوں کو ختم نہیں کرتا۔ کوئی شخص کسی سچائی کو پہچاننے کے بعد بھی پوچھ سکتا ہے کہ ایسا کیسے ہوتا ہے، اور مزید اطمینانِ قلب (reassurance) حاصل کرنے کی کوشش کر سکتا ہے۔ [۲۱] [۲۲] [۲۳]
 
-کوئی یہ قدم کیوں اٹھائے گا؟ اس لیے نہیں کہ ریاضی وہاں لے جاتی ہے۔ ابواب 2 سے 4 میں جو کچھ قواعد کے ایک مجموعے سے باہر تھا، اس تک ایک وسیع تر مجموعے سے پہنچا جا سکتا تھا، اور ہم اسے سمجھتے تھے۔ یہ ترتیب بس ایک ایسی تصویر ہے جو اگلے سوال کو فطری بناتی ہے: کیا کچھ ایسا ہے جس تک کسی بھی توسیع سے نہ پہنچا جا سکے؟ ریاضی اس بارے میں خاموش ہے۔ مگر ہم میں سے زیادہ تر مانیں گے کہ ہمارا فہم محدود ہے۔ اگر ایسا ہے، تو عجیب ہوگا کہ کوئی بھی سچائی اس سے آگے نہ ہو۔ یہ کوئی تھیورم نہیں، مگر اس سے انکار کرنا مشکل ہے، اور بہت سے ایسے لوگ بھی اس سے اتفاق کریں گے جو ایمان نہیں رکھتے۔ [12]
+## پہچان، مگر مکمل فہم نہیں
 
-## ایمان کا قدم کہاں ہے؟
+اسی روایت میں پہچان کی ایک سے زیادہ بنیادیں ہیں۔ قرآن **فطرت (fitra)** کی بات کرتا ہے، یعنی خالق کو پہچاننے کا پیدائشی میلان (inborn disposition) (قرآن 30:30، قرآن 7:172): یہ انسانی فطرت کے بارے میں ایک تعلیم ہے، کوئی سائنسی دریافت نہیں۔ وہ **ایمان بالغیب (belief in the unseen)**، یعنی غیب پر ایمان کی بات کرتا ہے (قرآن 2:3): غیب وہ ہے جو دکھائی نہیں دیتا، نہ کہ وہ جس کی کوئی بنیاد نہیں، اور اوپر بیان کردہ نشانیاں ان بنیادوں میں سے ہیں۔ اور وہ اپنی بنیاد پر، گوڈل کی بنیاد پر نہیں، یہ تعلیم دیتا ہے کہ انسانی علم حقیقی ہے، مگر ایک حد تک دیا گیا ہے (قرآن 17:85، قرآن 2:255)۔ [۲۴] [۲۵] [۲۶]
 
-ایمان کا قدم (a step of faith) وہ ہے جو اس کے بعد آتا ہے: یہ کہ جو کچھ ہم سے ماورا ہے وہ محض ایک محدود ذہن (finite mind) کی آخری حد نہیں، بلکہ اس ایک ہستی کی نشانی ہے جو وہ جانتی ہے جو ہم نہیں جانتے۔ [13] [14] [15]
+یوں خالق کو پہچانا جا سکتا ہے، مگر اس کی ذات کا احاطہ نہیں کیا جا سکتا: کوئی نگاہ اس کا ادراک نہیں کرتی (قرآن 6:103)، اور انسانی علم اس کا احاطہ نہیں کرتا (قرآن 20:110)۔ یہ پہچاننا *کہ* وہ موجود ہے، اس کا احاطہ کرنے کے برابر نہیں کہ وہ *کیا* ہے۔ اوپر کی پہیلی میں چھوٹے پیمانے پر یہی صورت نظر آتی ہے، اگرچہ مماثلت (analogy) صرف صورت میں ہے: وہ عدد عملی طور پر ہماری پہنچ سے باہر ہے، جبکہ اسلامی روایت اس حقیقت کی بات کرتی ہے جس کا کسی مخلوق کا ذہن احاطہ نہیں کر سکتا۔ [۲۷]
 
-بہت سے اہلِ ایمان اس قدم کو معقول سمجھتے ہیں۔ یہ بات کہ دنیا کو سمجھا جا سکتا ہے، اور یہ کہ ہم قدر، معنی اور ذمہ داری کو پہچانتے ہیں اور انہیں اپنی بنائی ہوئی باتوں کے بجائے اپنے لیے لازم محسوس کرتے ہیں، انہیں اپنے سے ماورا کسی چیز کی طرف اشارہ کرتی محسوس ہوتی ہے۔ انہیں اپنے فہم کی حد ایک اتفاق سے کم اور ایک نشانی سے زیادہ مشابہ لگتی ہے۔ نہ ہی وہ نشانی کو صرف اس جگہ دیکھتے ہیں جہاں سمجھ ختم ہوتی ہے۔ جس نظم کو ہم سمجھ سکتے ہیں، وہ بھی ان کے لیے اتنی ہی نشانی ہے جتنی فہم کی حد، اس لیے علم بڑھنے سے نشانی چھوٹی نہیں ہوتی۔ [16]
+## ایک ہی نظم کی دو تشریحات
 
-بہت سے لوگ جو ایمان نہیں رکھتے اسے مختلف انداز سے دیکھتے ہیں۔ ان کا کہنا ہے کہ ہمارے ذہن دنیا میں زندگی گزارنے کے لیے تشکیل پائے ہیں، پوری دنیا کا احاطہ کرنے کے لیے نہیں، اس لیے یہ حیرت کی بات نہیں کہ بہت کچھ ان کی پہنچ سے باہر ہے۔ اس حد کے لیے کسی مزید وضاحت کی ضرورت نہیں: یہ وہ جگہ ہے جہاں ایک محدود ذہن کی پہنچ ختم ہوتی ہے، ایک ایسی دنیا میں جو بس موجود ہے۔ اور جو کچھ ہم سمجھتے ہیں، وہ مزید کہتے ہیں، اس کی وضاحت دنیا کی ساخت اور ہمارے ذہنوں کی تشکیل سے ہو جاتی ہے؛ اسے کسی مزید ماخذ کی ضرورت نہیں۔ [17]
+[۲۸]
 
-دونوں تشریحات (interpretations) ایک ہی حقائق سے شروع ہوتی ہیں۔ ریاضی ان میں سے کسی ایک کا انتخاب نہیں کرتی۔ [18]
+بہت سے اہلِ ایمان نشانیوں سے ان کے بنانے والے تک جانے کے قدم کو معقول سمجھتے ہیں۔ وہ پوچھتے ہیں کہ دنیا میں قوانین موجود ہی کیوں ہیں، اور ہمارے ذہن انہیں سمجھ کیوں سکتے ہیں۔ انہیں اس میں ایک ایسا سوال نظر آتا ہے جسے سائنس اٹھاتی ہے مگر اس کا جواب نہیں دیتی۔ یہ ایک فلسفیانہ تشریح (philosophical interpretation) ہے، سائنسی دریافت نہیں۔ اور وہ نشانی کو صرف وہاں نہیں رکھتے جہاں فہم کی حد ختم ہو جاتی ہے۔ اگر ایسا کریں، تو ہر نئی دریافت اس نشانی کا دائرہ گھٹا دے گی، اور استدلال وہی بن جائے گا جسے ”علم کے خلا میں خدا“ (God of the gaps) کہتے ہیں: خدا کو وہاں رکھ دینا جہاں علم ابھی نہیں پہنچا۔ ان کے لیے وہ نظم جسے ہم سمجھ سکتے ہیں، اتنا ہی ایک نشانی ہے جتنی ہمارے فہم کی آخری حد؛ یوں علم بڑھنے سے نشانی کا دائرہ نہیں گھٹتا۔ [۲۹] [۳۰]
 
-## اسلامی روایت کا ایک جواب
+بہت سے لوگ جو ایمان نہیں رکھتے، اسے مختلف انداز سے دیکھتے ہیں۔ ان کا کہنا ہے کہ ہمارے ذہن دنیا میں زندگی گزارنے کے لیے تشکیل پائے ہیں، اس پوری دنیا کا احاطہ کرنے کے لیے نہیں، لہٰذا یہ حیرت کی بات نہیں کہ بہت کچھ ان کی پہنچ سے باہر ہے۔ ان کے نزدیک قوانینِ فطرت ہی سب سے بنیادی حقائق ہیں، جن کے لیے کسی اور سرچشمے کی ضرورت نہیں، اور ایسی دنیا میں وجود میں آنے والے ذہنوں سے توقع کی جا سکتی ہے کہ وہ اس کے بہت سے پہلوؤں کو سمجھ سکیں گے۔ ان کے نزدیک آخری حد وہ مقام ہے جہاں ایک محدود ذہن کی پہنچ ختم ہو جاتی ہے، ایک ایسی دنیا میں جو بس موجود ہے۔ [۳۱]
 
-اسلامی روایت مدت سے اس حد کے بارے میں بات کرتی آئی ہے۔ آگے جو کچھ ہے وہ ایک جواب کے طور پر، اور ایک مماثلت کے طور پر پیش کیا جا رہا ہے۔ اسے ریاضی سے اخذ نہیں کیا گیا۔
+دونوں تشریحات ایک ہی حقائق سے آغاز کرتی ہیں۔ اس کتابچے کا مصنف صاحبِ ایمان کا قدم اٹھاتا ہے، اور پیش لفظ بتاتا ہے کہ کیوں۔ [۳۲]
 
-پہلی بات یہ کہ روایت بغیر وجوہات کے ایمان کا مطالبہ نہیں کرتی۔ قرآن دعویٰ کرنے والوں سے ان کی برہان (proof in the Quranic sense) پیش کرنے کو کہتا ہے (قرآن 27:64)۔ وہ آسمان اور زمین میں، اور خود انسانوں کے اندر موجود نشانیوں کی طرف اشارہ کرتا ہے (قرآن 41:53، قرآن 51:20 تا 51:21)۔ وہ ابراہیم کا ذکر کرتا ہے، جنہوں نے ایک ستارے کو، پھر چاند کو، پھر سورج کو دیکھا، اور ہر ایک سے اس لیے رخ موڑا کہ وہ غروب ہو گیا، اس سے پہلے کہ وہ اس ہستی کی طرف متوجہ ہوئے جس نے ان سب کو بنایا (قرآن 6:75 تا 6:79)۔ یوں اس کتابچے کے عنوان کا سوال ایمان کے مقابل ثبوت کا سوال نہیں۔ سوال یہ ہے کہ کیا باقاعدہ منطقی ثبوت (formal proof)، جیسا دوسرے باب میں دیکھا، سچائی کی پہچان کا واحد راستہ ہے۔ [19] [20] [21] [22]
-
-یہ **فطرت (fitra)** کی بات کرتی ہے، یعنی خالق کو پہچاننے کا پیدائشی میلان (قرآن 30:30، قرآن 7:172)، اور کہتی ہے کہ روح کو غلط اور درست کا احساس دیا گیا (قرآن 91:7 تا 91:8)۔ پانچویں باب میں ہم نے دیکھا کہ ہم اس بات کی پیمائش نہیں کرتے کہ ظلم غلط ہے؛ ہم اسے پہچانتے ہیں۔ کچھ لوگوں کو یہاں ایک مماثلت دکھائی دیتی ہے۔ [23] [24] [25]
-
-یہ **ایمان بالغیب (belief in the unseen)** کی بات کرتی ہے، یعنی اس پر ایمان جو ہماری نظر سے آگے ہے (قرآن 2:3)۔ اور یہ کہتی ہے کہ انسانی علم حقیقی ہے، مگر ایک حد تک دیا گیا ہے (قرآن 17:85، قرآن 2:255)۔ [26] [27] [28]
-
-آخر میں یہ ایک ایسی حد واضح کرتی ہے جس کے گرد یہ کتابچہ بات کرتا رہا ہے۔ روایت میں خالق کو پہچانا جا سکتا ہے، مگر اس کی ذات کا احاطہ نہیں کیا جا سکتا: کوئی نظر اس کا ادراک (perception) نہیں کرتی (قرآن 6:103)، اور انسانی علم اس کا احاطہ نہیں کرتا (قرآن 20:110)۔ کسی چیز کا احاطہ کیے بغیر اسے پہچاننا وہ بات ہے جو ابواب 2 اور 5 میں چھوٹے پیمانے پر سامنے آئی: ایک ایسا بیان جسے ثبوت کی پہنچ سے آگے درست پہچانا گیا، ایک ایسا غلط کام جسے کسی پیمائش کے بغیر غلط پہچانا گیا۔ یہ بھی ایک مماثلت ہے، کوئی اخذ کردہ نتیجہ (derivation) نہیں، اور یہ مماثلت اس کتابچے کی اپنی ہے، روایت کی تعلیم کا حصہ نہیں۔ [29] [30] [31] [32]
-
-## یہ کیا دعویٰ نہیں کرتا؟
-
-اسلامی روایت استدلال کو رد نہیں کرتی؛ وہ اس کا مطالبہ کرتی ہے۔ یہاں دعویٰ اس سے محدود ہے: استدلال کی ایک حد ہے، اور ممکن ہے سچائی اس سے آگے بھی ہو۔
-
-ہمارے فہم سے ماورا کوئی حقیقت کسی خالق کی طرف اشارہ ہو سکتی ہے۔ یہ کسی خالق کے وجود کا ریاضیاتی ثبوت نہیں۔ ریاضی اللہ کے وجود کو ثابت نہیں کرتی، اور یہ کتابچہ یہ دعویٰ نہیں کرتا کہ وہ کرتی ہے۔ اوپر پیش کی گئی دوسری تشریح بھی آپ کے لیے کھلی ہے۔ [33]
-
-قاری خود فیصلہ کرتا ہے، یہ جانتے ہوئے کہ کون سے قدم ثابت شدہ تھے اور کون سے نہیں۔ [34]
-
-اب جو باقی ہے وہ کوئی جواب نہیں۔ یہ غور کرنے کے لیے چند سوالات ہیں۔
+نشانیاں، وجوہات، فطرت، اطمینانِ قلب: یہ مختلف نوعیت کی بنیادیں ہیں۔ ان میں سے کون سی بنیاد آپ کے نزدیک وزن رکھتی ہے، اگر کوئی رکھتی ہے؟ [۳۳] [۳۴]
 
 *جوابات کتابچے کے آخر میں ہیں۔*
 
 ## جوابات (جوابات کے صفحے کے لیے)
 
-- پہیلی۔ نہیں۔ اس قاعدے کی پیمائش نہیں کی جا سکتی، اور اس کے ثبوت کو کسی ایسی بات سے شروع ہونا پڑے گا جو پہلے ہی قبول کی گئی ہو، جس کی پھر تصدیق درکار ہوگی۔ لہٰذا قاعدہ اپنی ہی کسوٹی پر پورا نہیں اترتا: جو بھی اسے مانتا ہے کم از کم ایک ایسی بات مانتا ہے جس کی تصدیق نہیں کی جا سکتی۔ اس سے یہ ظاہر نہیں ہوتا کہ کوئی مخصوص عقیدہ درست ہے؛ یہ ظاہر ہوتا ہے کہ کوئی بھی صرف تصدیق کے مطابق زندگی نہیں گزارتا۔
+- پہیلی۔ ہاں، ایسا عدد ہے، اور درحقیقت تقریباً ہر غیر منفی صحیح عدد ایسا ہے: لوگ صرف محدود تعداد میں اعداد لکھیں گے، اور غیر منفی صحیح اعداد کبھی ختم نہیں ہوتے۔ نہیں، آپ ان میں سے کوئی ایک نہیں لکھ سکتے: ایک بار لکھا جائے تو وہ ان میں شامل نہیں رہتا۔ آپ ایسے ایک عدد کی ٹھیک ٹھیک تعریف کر سکتے ہیں (”وہ سب سے چھوٹا غیر منفی صحیح عدد جس کے ہندسے کوئی کبھی نہیں لکھے گا“)، یوں آپ ایک دلیل کی بنا پر جانتے ہیں کہ وہ موجود ہے، اس کا تعین کیے بغیر کہ وہ کون سا عدد ہے، یا اس کے ہندسے کبھی دیکھے بغیر۔ [۳۵] [۳۶]
 
 ---
 
@@ -80,50 +98,52 @@ Status: draft
 
 | # | Place (heading, paragraph) | Type | English | Urdu used | Doubt or options |
 | --- | --- | --- | --- | --- | --- |
-| 1 | اب تک کا سفر, block 1 | TERM | route | راستہ | Original repository provisional route term; retained from master glossary. |
-| 2 | اب تک کا سفر, block 1 | STANDING | Standing / beyond phrase | See text | Keep mathematical, analogical and faith claims at their source strength; do not merge these labels. |
-| 3 | ایک قاعدہ جو اپنی ہی کسوٹی پر پورا نہیں اترتا, block 3 | PUZZLE | Never say never | کبھی بھی ”کبھی نہیں“ نہ کہیں | Urdu quotes the forbidden expression so the instruction remains self-defeating. Review naturalness. |
-| 4 | ایک قاعدہ جو اپنی ہی کسوٹی پر پورا نہیں اترتا, block 5 | TERM | route; measure | راستہ؛ ناپنا | Original repository provisional route term; retained from master glossary. Repository provisional spelling; use ناپنا. |
-| 5 | ایک قاعدہ جو اپنی ہی کسوٹی پر پورا نہیں اترتا, block 6 | STANDING | nobody lives by verification alone | کوئی بھی صرف تصدیق کے مطابق زندگی نہیں گزارتا | Philosophical argument rather than mathematical theorem; preserve competing sceptical view. |
-| 6 | ایک قاعدہ جو اپنی ہی کسوٹی پر پورا نہیں اترتا, block 8 | TERM | sceptic; evidence | شک کرنے والا؛ شواہد | Evidence distinguished from proof according to master glossary. Review sceptic phrasing. |
-| 7 | ایک قاعدہ جو اپنی ہی کسوٹی پر پورا نہیں اترتا, block 8 | TERM | sceptic; evidence | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 8 | ثبوت سے ماورا، اور فہم سے ماورا, block 1 | STANDING | Beyond proof, and beyond comprehension | ثبوت سے ماورا، اور فہم سے ماورا | English explicitly revisits both expressions here despite general prompt restriction. Keep contrast; do not conflate. |
-| 9 | ثبوت سے ماورا، اور فہم سے ماورا, block 1 | TERM | beyond proof | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 10 | ثبوت سے ماورا، اور فہم سے ماورا, block 2 | STANDING | could point to a Creator | کسی خالق کی طرف اشارہ ہو سکتی ہے | Possibility, not proof. |
-| 11 | ثبوت سے ماورا، اور فہم سے ماورا, block 2 | TERM | beyond comprehension | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 12 | ثبوت سے ماورا، اور فہم سے ماورا, block 3 | STANDING | not a theorem, hard to deny | کوئی تھیورم نہیں، مگر اس سے انکار کرنا مشکل ہے | Author’s philosophical classification retained, not independently verified. |
-| 13 | ایمان کا قدم کہاں ہے؟, block 1 | STANDING | a step of faith | ایمان کا قدم | Both believing and non-believing interpretations retained with equal room. |
-| 14 | ایمان کا قدم کہاں ہے؟, block 1 | TERM | sign | نشانی | Repository alternatives آیت/نشانی; use نشانی to avoid implying a quoted verse. |
-| 15 | ایمان کا قدم کہاں ہے؟, block 1 | TERM | a step of faith; finite mind | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 16 | ایمان کا قدم کہاں ہے؟, block 2 | TERM | sign | نشانی | Repository alternatives آیت/نشانی; use نشانی to avoid implying a quoted verse. |
-| 17 | ایمان کا قدم کہاں ہے؟, block 3 | TERM | comprehend / encompass / perceive | احاطہ کرنا / ادراک | Original glossary provisional choices; preserve distinction from پہچان. |
-| 18 | ایمان کا قدم کہاں ہے؟, block 4 | TERM | interpretations | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 19 | اسلامی روایت کا ایک جواب, block 2 | TERM | proof (Quranic sense); Ibrahim | برہان؛ ابراہیم | Quranic برہان deliberately differs from mathematical ثبوت. Name uses standard form. All references need scholar review. |
-| 20 | اسلامی روایت کا ایک جواب, block 2 | QURAN | Quran references | قرآن 27:64؛ قرآن 41:53؛ قرآن 51:20 تا 51:21؛ قرآن 6:75 تا 6:79 | Reference numbers and ranges retained; surrounding explanation follows English, not an independent ayah translation. Scholar verification remains required. |
-| 21 | اسلامی روایت کا ایک جواب, block 2 | TERM | route; sign | راستہ؛ نشانی | Original repository provisional route term; retained from master glossary. Repository alternatives آیت/نشانی; use نشانی to avoid implying a quoted verse. |
-| 22 | اسلامی روایت کا ایک جواب, block 2 | TERM | proof in the Quranic sense; formal proof | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 23 | اسلامی روایت کا ایک جواب, block 3 | TERM | fitra; inborn disposition | فطرت؛ پیدائشی میلان | Preserve explanation and author’s cautious parallel. |
-| 24 | اسلامی روایت کا ایک جواب, block 3 | QURAN | Quran references | قرآن 30:30؛ قرآن 7:172؛ قرآن 91:7 تا 91:8 | Reference numbers and ranges retained; surrounding explanation follows English, not an independent ayah translation. Scholar verification remains required. |
-| 25 | اسلامی روایت کا ایک جواب, block 3 | TERM | fitra | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 26 | اسلامی روایت کا ایک جواب, block 4 | TERM | iman bil-ghayb | ایمان بالغیب | Preserve explanation. |
-| 27 | اسلامی روایت کا ایک جواب, block 4 | QURAN | Quran references | قرآن 2:3؛ قرآن 17:85؛ قرآن 2:255 | Reference numbers and ranges retained; surrounding explanation follows English, not an independent ayah translation. Scholar verification remains required. |
-| 28 | اسلامی روایت کا ایک جواب, block 4 | TERM | belief in the unseen | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 29 | اسلامی روایت کا ایک جواب, block 5 | MEANING | recognised, but not comprehended; likeness not derivation | پہچانا جا سکتا ہے، مگر ذات کا احاطہ نہیں کیا جا سکتا؛ مماثلت | No mathematical inference about Allah; source’s analogy remains explicitly the booklet’s own. |
-| 30 | اسلامی روایت کا ایک جواب, block 5 | QURAN | Quran references | قرآن 6:103؛ قرآن 20:110 | Reference numbers and ranges retained; surrounding explanation follows English, not an independent ayah translation. Scholar verification remains required. |
-| 31 | اسلامی روایت کا ایک جواب, block 5 | TERM | comprehend / encompass / perceive | احاطہ کرنا / ادراک | Original glossary provisional choices; preserve distinction from پہچان. |
-| 32 | اسلامی روایت کا ایک جواب, block 5 | TERM | perception; derivation | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 33 | یہ کیا دعویٰ نہیں کرتا؟, block 2 | STANDING | Standing / beyond phrase | See text | Keep mathematical, analogical and faith claims at their source strength; do not merge these labels. |
-| 34 | یہ کیا دعویٰ نہیں کرتا؟, block 3 | STANDING | Standing / beyond phrase | See text | Keep mathematical, analogical and faith claims at their source strength; do not merge these labels. |
+| 1 | Four questions, block 6 | STANDING | No theorem settles the first | کوئی تھیورم پہلے سوال کا فیصلہ نہیں کرتا | The chapter distinguishes existence, grounds, comprehension and need for comprehension; theological argument is not a mathematical theorem. |
+| 2 | What we cannot comprehend, block 8 | TERM | beyond comprehension | فہم سے ماورا | Approved expression; keep separate from mathematical unprovability. |
+| 3 | What we cannot comprehend, block 9 | MEANING | only so many people will ever live | محدود تعداد؛ لامحدود درست بیانات | Finitude of all future human life/writing is assumed, not established. Reading each statement is not equivalent to understanding a general class. |
+| 4 | What we cannot comprehend, block 9 | STANDING | Could not possibly be understood | جسے سمجھنا ممکن ہی نہ ہو | Philosophical position, not a theorem; the hedge and dissent are preserved. |
+| 5 | What we cannot comprehend, block 9 | PUZZLE | Only so many people will ever live | وہ عدد جسے کوئی کبھی نہیں لکھے گا | Counting argument is conditional on a finite total list. Full decimal representation vs comprehension remains unresolved in source. |
+| 6 | What we cannot comprehend, block 9 | TERM | whole numbers; infinitely; Not known yet | غیر منفی صحیح عدد / اعداد؛ لامحدود؛ ابھی علم نہیں؛ شاید کبھی سمجھا نہ جائے؛ سمجھنا ممکن ہی نہ ہو | Whole numbers use 0 and positive integers, as in source. Use same concept for infinitely many numbers; no rounding. NEW: preserve three levels of epistemic limitation. |
+| 7 | What we cannot comprehend, block 11 | FIGURE | Figure 6.1: ch6-step.svg | ur/figures/ch6-step.svg | The hypothetical dashed region retains the source label; do not turn a philosophical position into a theorem. |
+| 8 | What we cannot comprehend, block 12 | TERM | beyond proof | ثبوت سے ماورا | Approved expression; system-relative when mathematical. |
+| 9 | The number nobody will ever write, block 14 | TERM | whole number | غیر منفی صحیح عدد / اعداد | Whole numbers use 0 and positive integers, as in source. |
+| 10 | The number nobody will ever write, block 15 | MEANING | only so many people will ever live | محدود تعداد؛ لامحدود درست بیانات | Finitude of all future human life/writing is assumed, not established. Reading each statement is not equivalent to understanding a general class. |
+| 11 | The number nobody will ever write, block 15 | PUZZLE | Only so many people will ever live | وہ عدد جسے کوئی کبھی نہیں لکھے گا | Counting argument is conditional on a finite total list. Full decimal representation vs comprehension remains unresolved in source. |
+| 12 | The number nobody will ever write, block 15 | TERM | whole numbers | غیر منفی صحیح عدد / اعداد | Whole numbers use 0 and positive integers, as in source. |
+| 13 | The number nobody will ever write, block 16 | TERM | whole number | غیر منفی صحیح عدد / اعداد | Whole numbers use 0 and positive integers, as in source. |
+| 14 | The number nobody will ever write, block 17 | MEANING | not because you cannot grasp it | پہچان اور فہم ایک دوسرے سے الگ | Writing or identifying numerals is distinct from comprehending a number; the English inference still needs review. |
+| 15 | How the Quran asks people to recognise, block 20 | QURAN | 10:101; 29:20; 3:190 to 3:191; 41:53; 51:20 to 51:21 | قرآن 10:101؛ قرآن 29:20؛ قرآن 3:190 تا 3:191؛ قرآن 41:53؛ قرآن 51:20 تا 51:21 | References match source in order and range. Surrounding prose translates author’s account only; scholarly review of context and interpretation remains required. |
+| 16 | How the Quran asks people to recognise, block 20 | TERM | signs | نشانی / نشانیاں | Chosen glossary term, rather than آیت; not a quoted verse. |
+| 17 | How the Quran asks people to recognise, block 21 | NAME | Many commentators, Ibn Kathir | ابراہیم؛ ابن کثیر (Ibn Kathir) | Quran 6:75–79 commentary attribution retained; verify named tafsir and nuance with a scholar. |
+| 18 | How the Quran asks people to recognise, block 21 | QURAN | 6:75 to 6:79 | قرآن 6:75 تا 6:79 | References match source in order and range. Surrounding prose translates author’s account only; scholarly review of context and interpretation remains required. |
+| 19 | How the Quran asks people to recognise, block 22 | QURAN | 27:64; 17:36 | قرآن 27:64؛ قرآن 17:36 | References match source in order and range. Surrounding prose translates author’s account only; scholarly review of context and interpretation remains required. |
+| 20 | How the Quran asks people to recognise, block 22 | TERM | burhan; evidence | برہان؛ واضح دلیل؛ شواہد | Quranic evidence sense, distinct from formal mathematical ثبوت. Master glossary; distinct from ثبوت. |
+| 21 | How the Quran asks people to recognise, block 23 | MEANING | not an experiment that | ایک نبی کو عطا کی گئی نشانی؛ ایسا تجربہ نہیں | 2:260 kept as prophetic sign; no invented details of four birds and no translation of ayah. |
+| 22 | How the Quran asks people to recognise, block 23 | QURAN | 2:260 | قرآن 2:260 | References match source in order and range. Surrounding prose translates author’s account only; scholarly review of context and interpretation remains required. |
+| 23 | How the Quran asks people to recognise, block 23 | TERM | heart might be at rest; sign | اطمینانِ قلب / دل کا اطمینان؛ نشانی / نشانیاں | New Quranic concept; confirm contextual Urdu with scholar. Chosen glossary term, rather than آیت; not a quoted verse. |
+| 24 | Recognised, not comprehended, block 25 | TERM | fitra | فطرت؛ پیدائشی میلان | Preserve teaching as a theological account of innate disposition, not empirical finding. |
+| 25 | Recognised, not comprehended, block 25 | QURAN | 30:30; 7:172; 2:3; 17:85; 2:255 | قرآن 30:30؛ قرآن 7:172؛ قرآن 2:3؛ قرآن 17:85؛ قرآن 2:255 | References match source in order and range. Surrounding prose translates author’s account only; scholarly review of context and interpretation remains required. |
+| 26 | Recognised, not comprehended, block 25 | TERM | signs | نشانی / نشانیاں | Chosen glossary term, rather than آیت; not a quoted verse. |
+| 27 | Recognised, not comprehended, block 26 | QURAN | 6:103; 20:110 | قرآن 6:103؛ قرآن 20:110 | References match source in order and range. Surrounding prose translates author’s account only; scholarly review of context and interpretation remains required. |
+| 28 | Two readings of the same order (heading) | TERM | readings | تشریح / تشریحات | Approved terminology; not تعبیر. |
+| 29 | Two readings of the same order, block 28 | TERM | God of the | علم کے خلا میں خدا (God of the gaps) | NEW: explanatory rendering of the established English expression, not an additional argument. |
+| 30 | Two readings of the same order, block 28 | TERM | signs | نشانی / نشانیاں | Chosen glossary term, rather than آیت; not a quoted verse. |
+| 31 | Two readings of the same order, block 29 | STANDING | Many who do not believe | دو تشریحات | Naturalist position and conditional reasoning remain distinct from mathematical proof. |
+| 32 | Two readings of the same order, block 30 | TERM | readings | تشریح / تشریحات | Approved terminology; not تعبیر. |
+| 33 | Two readings of the same order, block 31 | TERM | fitra | فطرت؛ پیدائشی میلان | Preserve teaching as a theological account of innate disposition, not empirical finding. |
+| 34 | Two readings of the same order, block 31 | TERM | heart at rest; Signs | اطمینانِ قلب / دل کا اطمینان؛ نشانی / نشانیاں | New Quranic concept; confirm contextual Urdu with scholar. Chosen glossary term, rather than آیت; not a quoted verse. |
+| 35 | Answers (for the answers page), block 34 | PUZZLE | The puzzle. Yes | غیر منفی صحیح عدد؛ گنتی | Answer mirrors source puzzle. It does not establish inherent incomprehensibility; flagged rather than corrected. |
+| 36 | Answers (for the answers page), block 34 | TERM | whole number | غیر منفی صحیح عدد / اعداد | Whole numbers use 0 and positive integers, as in source. |
 
 ## Self-check (draft)
 
-1. Yes — source heading count 8; draft 8. Body, lists and tables translated in source order; writer comments and Claims to verify intentionally excluded. Final paragraph-level bilingual proofread pending.
-2. Draft review: standing and hedges preserved; see STANDING rows 2, 5, 8, 10, 12, 13, 33, 34 and MEANING/TONE rows 3, 29.
-3. Draft review: glossary distinctions retained; natural face recognition kept where explicitly used by source. See TERM rows 1, 4, 6, 7, 9, 11, 14, 15, 16, 17, 18, 19, 21, 22, 23, 25, 26, 28, 31, 32.
-4. Exception: source itself recalls beyond proof outside Chapters 2–4; see STANDING rows 2, 5, 8, 10, 12, 13, 33, 34.
-5. Yes — Quran reference sequences compared including ranges (12 references). No Arabic ayah quotation or independent verse translation added; QURAN rows 20, 24, 27, 30 require scholar review.
-6. Draft check: Self-reference retained; translation of Never say never flagged. External numerical claims and dates not independently verified. See relevant notes.
-7. Yes — AI retained, prohibited translated form not used in manuscript.
-8. Yes — no new civilisational comparison or anti-science argument introduced.
-9. Draft review — approved master glossary takes precedence. Provisional terms and recorded choices are listed (TERM rows 1, 4, 6, 7, 9, 11, 14, 15, 16, 17, 18, 19, 21, 22, 23, 25, 26, 28, 31, 32); exhaustive independent glossary audit pending.
-10. Draft review — complex terms glossed in English at their first specialised occurrence where practical; precise Urdu prioritised. Final bilingual proofreading required, not a print-ready sign-off.
+1. Yes — 34 source content blocks mapped in order, including 8 headings and 1 unchanged figure briefs. Editorial HTML comments and Claims to verify omitted intentionally. Label tables and notes are non-print editorial additions.
+2. Draft check — hedges and standing retained; review STANDING/MEANING rows 1, 3, 4, 10, 14, 21, 31 before final approval.
+3. Draft check — approved distinctions retained: پہچان for recognition, جانچنا for checking, تصدیق for verification, ثبوت for proof, استدلال for reasoning, شواہد for evidence. Source face/pattern recognition examples use ordinary Urdu where applicable.
+4. Source explicitly revisits mathematical beyond proof in the philosophical/theological discussion and diagrams; preserve this comparison, not the older chapter restriction.
+5. Yes — 16 Quran reference occurrences, including ranges, match source exactly. No independent ayah translation or Arabic quotation added. QURAN rows 15, 18, 19, 22, 25, 27 need scholarly review.
+6. Draft check — source numerical values preserved. See PUZZLE rows 5, 11, 35. Arithmetic, where applicable, checked separately; contemporary research bounds and historical claims are not independently fact-checked.
+7. Yes — AI retained; مصنوعی ذہانت not used in printable text.
+8. Yes — no comparison of civilisations, anti-science argument, or removed social argument added.
+9. Draft check — master glossary takes precedence over older repository variants. Provisional/new choices are in TERM rows 2, 6, 8, 9, 12, 13, 16, 20, 23, 24, 26, 28, 29, 30, 32, 33, 34, 36; final independent terminology review pending.
+10. Draft check — English glosses accompany complex terms on introduction where practical. Fluency and meaning reviewed; final professional bilingual proofreading still required.

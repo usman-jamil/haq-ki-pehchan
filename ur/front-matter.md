@@ -8,9 +8,9 @@ Status: draft
 
 ## یہ کتابچہ کیسے لکھا گیا
 
-اس کتابچے کے الفاظ Claude نے لکھے ہیں، جو Anthropic کی بنائی ہوئی AI ہے۔ ان الفاظ کے پیچھے فکر محمد عثمان جمیل بھٹی کی ہے: وہ سوالات جن سے اس کا آغاز ہوا، وہ راستہ جس پر یہ چلتا ہے، اور وہ یقین جس کی بدولت اسے لکھنے کا مقصد ملا۔ [1]
+اس کتابچے کے الفاظ Claude نے لکھے ہیں، جو Anthropic کی بنائی ہوئی AI ہے۔ ان الفاظ کے پیچھے فکر محمد عثمان جمیل بھٹی کی ہے: وہ سوالات جن سے اس کا آغاز ہوا، وہ راستہ جس پر یہ چلتا ہے، اور وہ یقین جس کی بدولت اسے لکھنے کا مقصد ملا۔ [۱]
 
-انہوں نے سمت متعین کی؛ Claude نے لکھنے کا کام کیا۔ دونوں نے مل کر ایک ایک باب پر کام کیا۔ ہر مسودے کو آگے بڑھانے سے پہلے انہوں نے پڑھا، اس پر سوال اٹھائے اور اس کی اصلاح کی۔ تصویریں بھی Claude کی مدد سے بنائی گئیں۔ پیش لفظ ان کے اپنے بیان کی بنیاد پر، ان ہی کی آواز میں لکھا گیا ہے۔
+انہوں نے سمت متعین کی؛ Claude نے لکھنے کا کام کیا۔ دونوں نے مل کر ایک ایک باب پر کام کیا۔ ہر مسودے کو آگے بڑھانے سے پہلے انہوں نے پڑھا، اس پر سوال اٹھائے اور اس کی اصلاح کی۔ خاکے بھی Claude کی مدد سے بنائی گئیں۔ پیش لفظ ان کے اپنے بیان کی بنیاد پر، ان ہی کی آواز میں لکھا گیا ہے۔
 
 وہ اسے مفت تقسیم کر رہے ہیں، اس امید کے ساتھ کہ اس سے دیانت دارانہ گفتگو کا آغاز ہو۔
 
@@ -20,17 +20,17 @@ Status: draft
 
 | # | Place (heading, paragraph) | Type | English | Urdu used | Doubt or options |
 | --- | --- | --- | --- | --- | --- |
-| 1 | یہ کتابچہ کیسے لکھا گیا, block 1 | NAME | Claude; Anthropic; Muhammad Usman Jamil Bhatti | Claude؛ Anthropic؛ محمد عثمان جمیل بھٹی | Brand names retained; author name follows supplied cover wording. Preface voice attributed as in source. |
+| 1 | How this booklet was written, block 6 | NAME | Claude, an AI made by Anthropic | Claude؛ Anthropic؛ محمد عثمان جمیل بھٹی | Author attribution and product names retained exactly as the source and cover. |
 
 ## Self-check (draft)
 
-1. Yes — source heading count 3; draft 3. Body, lists and tables translated in source order; writer comments and Claims to verify intentionally excluded. Final paragraph-level bilingual proofread pending.
-2. Draft review: standing and hedges preserved; see STANDING rows none and MEANING/TONE rows none.
-3. Draft review: glossary distinctions retained; natural face recognition kept where explicitly used by source. See TERM rows none.
-4. Yes, as applicable; source wording and contextual distinctions retained.
-5. Yes — Quran reference sequences compared including ranges (0 references). No Arabic ayah quotation or independent verse translation added; QURAN rows none require scholar review.
-6. Draft check: No numerical puzzle. External numerical claims and dates not independently verified. See relevant notes.
-7. Yes — AI retained, prohibited translated form not used in manuscript.
-8. Yes — no new civilisational comparison or anti-science argument introduced.
-9. Draft review — approved master glossary takes precedence. Provisional terms and recorded choices are listed (TERM rows none); exhaustive independent glossary audit pending.
-10. Draft review — complex terms glossed in English at their first specialised occurrence where practical; precise Urdu prioritised. Final bilingual proofreading required, not a print-ready sign-off.
+1. Yes — 8 source content blocks mapped in order, including 3 headings and 0 unchanged figure briefs. Editorial HTML comments and Claims to verify omitted intentionally. Label tables and notes are non-print editorial additions.
+2. Draft check — hedges and standing retained; review STANDING/MEANING rows none before final approval.
+3. Draft check — approved distinctions retained: پہچان for recognition, جانچنا for checking, تصدیق for verification, ثبوت for proof, استدلال for reasoning, شواہد for evidence. Source face/pattern recognition examples use ordinary Urdu where applicable.
+4. Yes, as applicable — current three expressions retained in their source contexts; obsolete beyond measurement not introduced.
+5. Yes — 0 Quran reference occurrences, including ranges, match source exactly. No independent ayah translation or Arabic quotation added. QURAN rows none need scholarly review.
+6. Draft check — source numerical values preserved. See PUZZLE rows none. Arithmetic, where applicable, checked separately; contemporary research bounds and historical claims are not independently fact-checked.
+7. Yes — AI retained; مصنوعی ذہانت not used in printable text.
+8. Yes — no comparison of civilisations, anti-science argument, or removed social argument added.
+9. Draft check — master glossary takes precedence over older repository variants. Provisional/new choices are in TERM rows none; final independent terminology review pending.
+10. Draft check — English glosses accompany complex terms on introduction where practical. Fluency and meaning reviewed; final professional bilingual proofreading still required.

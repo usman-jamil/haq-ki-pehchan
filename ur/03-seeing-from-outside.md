@@ -4,69 +4,82 @@ Status: draft
 
 ## قواعد کی ضمانت کون دیتا ہے؟
 
-دوسرا باب ایک سوال پر ختم ہوا تھا۔ ہم نے کہا تھا کہ گوڈل (Gödel) کا بیان درست ہے، *اگر قواعد کبھی کوئی غلط بات ثابت نہیں کرتے*۔ مگر ہمیں قواعد کے بارے میں یہ کیسے معلوم ہے؟ [1]
+دوسرا باب ایک سوال پر ختم ہوا تھا۔ ہم نے کہا تھا کہ گوڈل (Gödel) کا بیان درست ہے، *اگر قواعد کبھی کوئی غلط بات ثابت نہیں کرتے*۔ مگر ہمیں قواعد کے بارے میں یہ کیسے معلوم ہے؟
 
-فطری امید یہ ہے کہ قواعد کو خود اپنے بارے میں جواب دینے دیں۔ گوڈل نے ابھی دکھایا تھا کہ حساب کے قواعد اپنے ثبوتوں کے بارے میں بات کر سکتے ہیں۔ یقیناً وہ اپنے بارے میں ایک سادہ بات بھی ثابت کر سکتے ہوں گے: ”ہم کبھی اپنے آپ سے تضاد نہیں رکھتے۔“
+فطری امید یہ ہے کہ قواعد کو خود اپنے بارے میں جواب دینے دیں۔ گوڈل نے ابھی دکھایا تھا کہ حساب کے قواعد اپنے ثبوتوں کے بارے میں بات کر سکتے ہیں۔ یقیناً وہ اپنے بارے میں ایک سادہ بات بھی ثابت کر سکتے ہوں گے: ”ہم کبھی اپنے آپ سے متصادم نہیں ہوتے۔“
 
-1931 کے اسی تحقیقی مقالے میں گوڈل نے ثبوت کے خاکے کے ساتھ بتایا کہ وہ ایسا نہیں کر سکتے۔ یہ ان کا **دوسرا تھیورم (second theorem)** ہے: اگر قواعد کے کسی نظام کو مرحلہ وار جانچا جا سکتا ہو، وہ تضاد سے پاک (consistent) ہو، اور عام حساب کے لیے کافی وسعت رکھتا ہو، تو وہ یہ ثابت نہیں کر سکتا کہ وہ تضاد سے پاک ہے۔ [2] [3]
+1931 کے اسی مقالے میں گوڈل نے بتایا کہ وہ ایسا نہیں کر سکتے۔ یہ ان کا **دوسرا تھیورم (second theorem)** ہے: اگر قواعد کے کسی نظام کو مرحلہ وار جانچا جا سکے، وہ تضاد سے پاک ہو، اور عام حساب کے لیے کافی وسیع ہو، تو وہ یہ ثابت نہیں کر سکتا کہ وہ تضاد سے پاک ہے۔ [۱] [۲]
 
-یہاں ایک عجیب بات ہے۔ ایسا نظام جس میں واقعی تضاد ہو، کوئی بھی بات ثابت کر سکتا ہے، یہاں تک کہ یہ بھی کہ اس میں کوئی تضاد نہیں۔ یہ عجیب لگتا ہے، اس لیے دیکھیں کہ ایسا کیسے ہوتا ہے۔ فرض کریں قواعد کی ایک کتاب آپ کو ”بارش ہو رہی ہے“ اور ”بارش نہیں ہو رہی“ دونوں ثابت کرنے دیتی ہے۔ دیکھیں: [4]
+یہاں ایک عجیب بات ہے۔ ایسا نظام جس میں واقعی تضاد ہو، کوئی بھی بات ثابت کر سکتا ہے، یہاں تک کہ یہ بھی کہ اس میں کوئی تضاد نہیں۔ یہ عجیب لگتا ہے، اس لیے دیکھیں کہ ایسا کیسے ہوتا ہے۔ فرض کریں قواعد کی ایک کتاب آپ کو ”بارش ہو رہی ہے“ اور ”بارش نہیں ہو رہی“ دونوں ثابت کرنے دیتی ہے۔ دیکھیں:
 
 1. بارش ہو رہی ہے۔ (قواعد کی کتاب اسے ثابت کرتی ہے۔)
 2. لہٰذا یہ جملہ درست ہے: ”بارش ہو رہی ہے، یا چاند پنیر سے بنا ہے۔“ ”یا“ سے جڑے ہوئے جملے کا کوئی ایک حصہ درست ہو تو پورا جملہ درست ہوتا ہے، اور پہلا حصہ درست ہے۔
 3. بارش نہیں ہو رہی۔ (قواعد کی کتاب یہ بھی ثابت کرتی ہے۔)
-4. لہٰذا ”یا“ والے جملے کا پہلا حصہ درست نہیں، اور دوسرا حصہ لازماً درست ہوگا: چاند پنیر سے بنا ہے۔
+4. لہٰذا ”یا“ والے جملے کا پہلا حصہ درست نہیں، اور دوسرا حصہ لازماً درست ہوگا: چاند پنیر سے بنا ہے۔ [۳]
 
 ان اقدامات میں کوئی بات چاند یا پنیر پر منحصر نہیں تھی۔ وہاں کوئی بھی جملہ رکھ دیں اور یہی چار قدم اسے ثابت کر دیں گے۔ ایک تضاد ہو، اور قواعد کی کتاب ہر بات، درست اور غلط دونوں، ثابت کر سکتی ہے، یہاں تک کہ یہ جملہ بھی: ”قواعد کی اس کتاب میں کوئی تضاد نہیں۔“
 
-یوں اس قسم کے نظاموں میں صرف وہی نظام ثابت کر سکتے ہیں کہ وہ تضاد سے پاک ہیں جو درحقیقت تضاد سے پاک نہیں ہیں۔
+یوں اس قسم کے نظاموں میں صرف وہی نظام ثابت کر سکتے ہیں کہ وہ تضاد سے پاک ہیں جو درحقیقت تضاد سے پاک نہیں ہیں۔ [۴]
 
-اور اپنے آپ سے کبھی تضاد نہ رکھنا وہ کم سے کم وعدہ ہے جو قواعد کر سکتے ہیں۔ ”کبھی کوئی غلط بات ثابت نہ کرنا“ اس سے بڑا وعدہ ہے۔ اگر قواعد اپنے بارے میں چھوٹا وعدہ ثابت نہیں کر سکتے تو بڑا بھی ثابت نہیں کر سکتے۔
+اور اپنے آپ سے کبھی متصادم نہ ہونا وہ کم سے کم وعدہ ہے جو قواعد کر سکتے ہیں۔ ”کبھی کوئی غلط بات ثابت نہ کرنا“ اس سے بڑا وعدہ ہے۔ اگر قواعد اپنے بارے میں چھوٹا وعدہ ثابت نہیں کر سکتے تو بڑا بھی ثابت نہیں کر سکتے۔ [۵]
 
-اپنے بارے میں بتانا اور اپنی ضمانت دینا ایک ہی بات نہیں۔ [5]
+اس قسم کے قواعد کے لیے اپنے بارے میں بیان دینا، اپنے تضاد سے پاک ہونے (consistency) کی ضمانت دینے کے برابر نہیں۔ [۶]
 
 ## گھڑی خود کو نہیں جانچ سکتی
 
 دیوار پر لگی گھڑی آپ کو یہ نہیں بتا سکتی کہ وہ درست ہے یا نہیں۔ وہ اپنے بارے میں جو کچھ بھی دکھاتی ہے، وہ اسی گھڑی کا ایک اور بتایا ہوا وقت ہے۔ اسے جانچنے کے لیے اس سے باہر کسی چیز کی ضرورت ہے: دوسری گھڑی، یا ریڈیو پر بتایا گیا وقت۔
 
-روزمرہ زندگی میں یہی ترتیب بہت جگہ دکھائی دیتی ہے۔
+ایک شخص جو آپ سے کہتا ہے ”میں ہمیشہ سچ بولتا ہوں“، اسی حالت میں ہے: جھوٹ بولنے والا بھی یہی الفاظ کہے گا۔ یہ صرف مماثلتیں ہیں۔ تھیورم خود ایک ہی بات کے بارے میں ہے: کسی نظام کا اپنے تضاد سے پاک ہونے کو ثابت کرنا۔ گھڑی کے ساتھ یہ بات واضح ہے۔ ریاضی کے قواعد کے ساتھ، جو اپنے بارے میں بات کر سکتے ہیں، یہ بالکل واضح نہیں تھی۔ [۷]
 
-- ایک آدمی آپ سے کہتا ہے: ”میں ہمیشہ سچ بولتا ہوں۔“ سچا آدمی بھی یہی الفاظ کہے گا اور جھوٹا بھی۔ محض یہ الفاظ نہیں بتا سکتے کہ آپ کس سے بات کر رہے ہیں۔
-- ایک طالبہ خود اپنا امتحانی پرچہ جانچتی ہے اور خود کو پورے نمبر دیتی ہے۔ ممکن ہے نمبر درست بھی ہوں۔ لیکن ان نمبروں سے کسی کو، خود طالبہ کو بھی، یہ معلوم نہیں ہوتا کہ وہ درست ہیں یا نہیں۔ اس کے لیے کسی اور کو پرچہ پڑھنا پڑے گا۔
+تو دوسرے باب میں ہم نے کیسے دیکھا کہ گوڈل کا بیان درست ہے؟ چھوٹے کھیل کی طرح ہم قواعد کے باہر کھڑے ہوئے اور فرض کیا کہ وہ کبھی کوئی غلط بات ثابت نہیں کرتے۔ اس مفروضے کی بنیاد پر اس کا درست ہونا واضح تھا۔
 
-آپ دوسرے باب میں یہ دیکھ چکے ہیں۔ چھوٹے کھیل میں کبھی 10 نہیں لکھا جا سکتا تھا، اور یہ بات درست تھی، مگر کھیل خود یہ بات نہیں کہہ سکتا تھا۔ ہم نے اسے باہر سے دیکھا۔
+کیا ہم اس مفروضے کو ایک نئے قاعدے کے طور پر لکھ سکتے ہیں؟ لکھ سکتے ہیں۔ مگر تب ہمارے پاس ایک نیا، وسیع تر نظام ہوگا، اور گوڈل کا دوسرا تھیورم اس پر بھی لاگو ہوگا۔ اس کے بارے میں یقین حاصل کرنے کے لیے ہمیں دوبارہ باہر نکلنا ہوگا۔ [۸]
 
-گھڑی یا امتحان کے معاملے میں یہ بات واضح ہے۔ ریاضی کے قواعد کے معاملے میں یہ بالکل واضح نہیں تھی۔ قواعد اپنے بارے میں بات کر سکتے ہیں، پھر بھی اپنی ضمانت نہیں دے سکتے۔
-
-تو دوسرے باب میں ہم نے کیسے دیکھا کہ گوڈل کا بیان درست ہے؟ ہم قواعد سے باہر کھڑے ہوئے اور فرض کیا کہ وہ کبھی کوئی غلط بات ثابت نہیں کرتے۔ اندر سے قواعد بیان کو ثابت نہیں کر سکتے تھے۔ باہر سے، اس مفروضے (assumption) کے تحت، اس کا درست ہونا واضح تھا۔ [6]
-
-کیا ہم اس مفروضے کو ایک نئے قاعدے کے طور پر لکھ سکتے ہیں؟ لکھ سکتے ہیں۔ مگر تب ہمارے پاس ایک نیا، وسیع تر نظام ہوگا، اور گوڈل کا دوسرا تھیورم اس پر بھی لاگو ہوگا۔ اس کے بارے میں یقین حاصل کرنے کے لیے ہمیں دوبارہ باہر نکلنا ہوگا۔
-
-یہ بات ہر اس شخص یا چیز پر لاگو ہوتی ہے جو مقررہ قواعد کے مطابق استدلال (reasoning) کرتی ہے، چاہے پنسل اور کاغذ سے کام کرنے والا انسان ہو یا مشین۔ یہ کتابچہ دعویٰ نہیں کرتا کہ انسان ہمیشہ باہر نکل سکتے ہیں، یا مشینیں کبھی نہیں نکل سکتیں۔ اس کا دعویٰ صرف یہ ہے: ایسا کوئی نظام اپنے اندر رہ کر خود اپنے معتبر ہونے کی مکمل سند (certification) نہیں دے سکتا۔ [7] [8] [9]
+یہ ہر اس شخص یا چیز پر لاگو ہوتا ہے جو مقررہ قواعد کے مطابق استدلال کرتی ہے، چاہے پنسل اور کاغذ سے یا مشین کے ذریعے: اس قسم کا کوئی نظام اپنے اندر سے ثابت نہیں کر سکتا کہ وہ تضاد سے پاک ہے۔ [۹]
 
 ## دیوار پر ایک اعلان
 
 > **پہیلی۔** دیوار پر ایک اعلان ہے: ”اس دیوار پر ہر اعلان درست ہے۔“ کیا یہ اعلان آپ کو دیوار پر بھروسا کرنے کی کوئی وجہ دیتا ہے؟ کیا چیز وجہ دے سکتی ہے؟
 >
-> اشارہ: دو دیواروں کا تصور کریں۔ پہلی پر ہر اعلان درست ہے۔ دوسری پر کچھ اعلانات غلط ہیں۔ کیا یہ اعلان دونوں پر لگا ہو سکتا ہے؟ [10]
+> اشارہ: دو دیواروں کا تصور کریں۔ پہلی پر ہر اعلان درست ہے۔ دوسری پر کچھ اعلانات غلط ہیں۔ کیا یہ اعلان دونوں پر لگا ہو سکتا ہے؟
 
-## اس کا کیا مطلب نہیں ہے؟
+## قواعد پر بھروسا
 
-اندر سے تصویر مکمل کرنے کی کوشش کریں، تو ہمیشہ کچھ نہ کچھ باہر رہ جاتا ہے۔
+ان باتوں کا مطلب یہ نہیں کہ ریاضی ناقابلِ اعتماد ہے۔ حساب درست کام کرتا ہے، اور ماہرینِ ریاضی کے پاس اس پر بھروسا کرنے کی مضبوط وجوہات ہیں: اس کے بنیادی اصول ان غیر منفی صحیح اعداد کے بارے میں سادہ باتیں بیان کرتے ہیں جن سے ہم سب واقف ہیں، اور اسے صدیوں سے استعمال کیا جا رہا ہے، کسی تضاد کے سامنے آئے بغیر۔ اس کا تضاد سے پاک ہونا ثابت بھی کیا جا سکتا ہے، مگر اس کے باہر نکل کر، دوسرے قواعد کی مدد سے، جنہیں پھر اسی سوال کا سامنا ہوتا ہے۔ اصل نکتہ اس سے محدود ہے: بھروسا کبھی قواعد کی اپنی ضمانت سے نہیں آتا۔ [۱۰]
 
-ان باتوں کا مطلب یہ نہیں کہ ریاضی ناقابلِ اعتماد ہے۔ حساب کام کرتا ہے، اور ماہرینِ ریاضی کے پاس اس پر بھروسا کرنے کی مضبوط وجوہات ہیں۔ اس کے تضاد سے پاک ہونے کو ثابت بھی کیا جا سکتا ہے، لیکن صرف اس سے باہر نکل کر، دوسرے قواعد کے ذریعے، جن کے سامنے پھر یہی سوال آتا ہے۔ اصل نکتہ محدود ہے: بھروسا کبھی قواعد کی اپنی ضمانت سے نہیں آتا۔
+یہ بات دوسرے باب کے لیے اہم ہے۔ ہم نے گوڈل کے بیان کو قواعد پر باہر سے بھروسا کر کے درست پہچانا۔ یہ پہچان اتنی ہی مضبوط ہے جتنی اس بھروسے کی وجوہات۔ عام حساب کے قواعد کے لیے یہ وجوہات بہت مضبوط ہیں۔ ماہرینِ ریاضی کے استعمال میں آنے والے کچھ کہیں زیادہ وسیع نظاموں کے بارے میں کسی کو اتنا یقین نہیں ہو سکتا، اور یوں ان کے گوڈل بیانات کے بارے میں بھی اتنا یقین نہیں ہو سکتا۔ باہر سے کیا گیا استدلال اپنے آپ میں ایک ثبوت ہے، مگر ایسا ثبوت جو قواعد پر بھروسے سے شروع ہوتا ہے، اور وہ بھروسا وجوہات پر قائم ہے۔ [۱۱] [۱۲]
 
-## تین دائروں کی طرف واپسی
+تین دائروں کی تصویر میں یہ ”جانچے گئے“ اور ”درست“ کے درمیان کی سرحد ہے۔
 
-پہلے باب میں ہم نے کہا تھا: جو جانچ میں درست نکلے، وہ سچ ہے۔ حساب کے قواعد کے بارے میں، اگر وہ تضاد سے پاک ہیں، تو یہ جملہ ایسی بات ہے جسے وہ اپنے بارے میں ثابت نہیں کر سکتے۔ ہم باہر سے اس پر بھروسا کرتے ہیں: یہی وہ پل ہے جو تعارف کی شکل I.3 میں بنایا گیا ہے۔ یہ ثبوت کی حد ہے، سمجھ کی نہیں۔ [11]
+> **Figure 3.1 (diagram, half page).** The bridge:
+> `en/figures/ch3-bridge.svg`. The three layers again. The border of
+> "checked", where it meets "true", is marked: "Whatever checks out is
+> true. This border cannot be proved from inside the rules." An eye
+> outside all the layers looks at it: "Assumed from outside."
 
-آج بہت سے لوگوں کو امید ہے کہ AI کافی رفتار اور ڈیٹا ملنے پر ایک دن ہر سوال حل کر دے گی۔ مگر کمپیوٹر بھی قواعد کے مطابق ہی کام کرتا ہے، بس بہت تیزی سے۔ کیا کوئی مشین ان حدود سے نکل سکتی ہے؟
+| Figure | English label | Urdu label | Notes |
+| --- | --- | --- | --- |
+| 3.1 | True | درست | See note [۱۳] |
+| 3.1 | Checked (proved) | جانچے گئے (ثابت شدہ) |  |
+| 3.1 | Found quickly | تیزی سے تلاش کیے گئے |  |
+| 3.1 | ? | ؟ |  |
+| 3.1 | unknown | نامعلوم |  |
+| 3.1 | Whatever checks out | جو جانچ میں درست نکلے |  |
+| 3.1 | is true | وہ درست ہے |  |
+| 3.1 | This border cannot be | اس سرحد کو قواعد کے |  |
+| 3.1 | proved from inside the rules | اندر سے ثابت نہیں کیا جا سکتا |  |
+| 3.1 | Assumed | فرض کیا گیا |  |
+| 3.1 | from outside | باہر سے |  |
+
+یہ ثبوت کی حد ہے، فہم کی نہیں۔
+
+آج بہت سے لوگوں کو امید ہے کہ AI کافی رفتار اور ڈیٹا ملنے پر ایک دن ہر سوال کا فیصلہ کر دے گی۔ کمپیوٹر بھی قواعد کے مطابق کام کرتا ہے، بس بہت تیزی سے۔ کیا کوئی کافی تیز مشین باہر سے کیے جانے والے اس بھروسے کو غیر ضروری بنا سکتی ہے؟
 
 *جوابات کتابچے کے آخر میں ہیں۔*
 
 ## جوابات (جوابات کے صفحے کے لیے)
 
-- پہیلی۔ نہیں۔ اگر دیوار پر کوئی غلط اعلان ہو تو یہ اعلان عین یہی بات کہہ سکتا ہے، لہٰذا اس کے الفاظ اکیلے آپ کو کچھ نہیں بتاتے؛ اور اگر یہ خود غلط ہے تو یہ بس ایک اور غلط اعلان ہے۔ یہ گوڈل کے دوسرے تھیورم کی عجیب بات جیسا ہے: ایسا نظام جس میں تضاد ہو، پھر بھی یہ ثابت کر سکتا ہے کہ اس میں کوئی تضاد نہیں۔ آپ کو بھروسا کرنے کی وجہ دیوار سے باہر کسی چیز سے ملے گی: کچھ اعلانات کو اس کے مقابل جانچنا جو آپ خود دیکھ سکتے ہیں، یا کسی ایسے ماخذ کے مقابل جس پر آپ پہلے ہی بھروسا کرتے ہیں۔
+- پہیلی۔ نہیں۔ اگر دیوار پر کوئی غلط اعلان ہو تو یہ اعلان عین یہی بات کہہ سکتا ہے، لہٰذا اس کے الفاظ اکیلے آپ کو کچھ نہیں بتاتے؛ اور اگر یہ خود غلط ہے تو یہ بس ایک اور غلط اعلان ہے۔ یہ گوڈل کے دوسرے تھیورم کی عجیب بات جیسا ہے: ایسا نظام جس میں تضاد ہو، پھر بھی یہ ثابت کر سکتا ہے کہ اس میں کوئی تضاد نہیں۔ آپ کو بھروسا کرنے کی وجہ دیوار سے باہر کسی چیز سے ملے گی: کچھ اعلانات کو اس کے مقابل جانچنا جو آپ خود دیکھ سکتے ہیں، یا کسی ایسے ماخذ کے مقابل جس پر آپ پہلے ہی بھروسا کرتے ہیں۔ [۱۴] [۱۵]
 
 ---
 
@@ -74,27 +87,31 @@ Status: draft
 
 | # | Place (heading, paragraph) | Type | English | Urdu used | Doubt or options |
 | --- | --- | --- | --- | --- | --- |
-| 1 | قواعد کی ضمانت کون دیتا ہے؟, block 1 | NAME | Gödel | گوڈل | Confirm spelling. |
-| 2 | قواعد کی ضمانت کون دیتا ہے؟, block 3 | STANDING | second theorem; consistency | دوسرا تھیورم؛ تضاد سے پاک | Preserves source hypotheses; mathematical reviewer should confirm formal conditions. |
-| 3 | قواعد کی ضمانت کون دیتا ہے؟, block 3 | TERM | second theorem; consistent | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 4 | قواعد کی ضمانت کون دیتا ہے؟, block 4 | MEANING | explosion in classical logic | تضاد والا نظام کوئی بات ثابت کر سکتا ہے | The four steps use classical inference. Do not broaden to non-classical/paraconsistent systems; source scope retained. |
-| 5 | قواعد کی ضمانت کون دیتا ہے؟, block 9 | TERM | vouch for oneself | اپنی ضمانت دینا | Approved term; distinguished from تصدیق. |
-| 6 | گھڑی خود کو نہیں جانچ سکتی, block 6 | TERM | assumption | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 7 | گھڑی خود کو نہیں جانچ سکتی, block 8 | TERM | certify itself | معتبر ہونے کی مکمل سند | Older glossary marks سند دینا provisional. Neutral claim about people/machines retained. |
-| 8 | گھڑی خود کو نہیں جانچ سکتی, block 8 | TERM | certify | سند دینا | Repository provisional term; distinguish from تصدیق. |
-| 9 | گھڑی خود کو نہیں جانچ سکتی, block 8 | TERM | reasoning; certification | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 10 | دیوار پر ایک اعلان, block 1 | PUZZLE | Every notice on this wall is true | اس دیوار پر ہر اعلان درست ہے | Preserves self-inclusion; both example walls possible as inscriptions. |
-| 11 | تین دائروں کی طرف واپسی, block 1 | MEANING | free of contradiction; whatever checks out is true | تضاد سے پاک؛ جو جانچ میں درست نکلے، وہ سچ ہے | Consistency and soundness are not identical; source phrasing retained for expert review. |
+| 1 | Who vouches for the rules?, block 6 | STANDING | second theorem | دوسرا تھیورم؛ تضاد سے پاک | Conditions of second incompleteness theorem retained; review exact internal formal consistency claim. |
+| 2 | Who vouches for the rules?, block 6 | TERM | free of contradiction | تضاد سے پاک / تضاد سے پاک ہونا | Approved consistent; nominal form follows glossary. |
+| 3 | Who vouches for the rules?, block 8 | MEANING | the moon is made of cheese | چاند پنیر سے بنا ہے | Source explosion illustration speaks of truth as well as derivability. Translation preserves it; distinguish proven-in-system from true in final source. |
+| 4 | Who vouches for the rules?, block 10 | TERM | free of contradiction | تضاد سے پاک / تضاد سے پاک ہونا | Approved consistent; nominal form follows glossary. |
+| 5 | Who vouches for the rules?, block 11 | MEANING | never proving anything false | کبھی کوئی غلط بات ثابت نہ کرنا | Internal soundness assertion needs care; appropriate soundness condition would imply consistency. |
+| 6 | Who vouches for the rules?, block 12 | TERM | consistency | تضاد سے پاک / تضاد سے پاک ہونا | Approved consistent; nominal form follows glossary. |
+| 7 | A clock cannot check itself, block 15 | TERM | freedom from contradiction | تضاد سے پاک / تضاد سے پاک ہونا | Approved consistent; nominal form follows glossary. |
+| 8 | A clock cannot check itself, block 17 | STANDING | second theorem | دوسرا تھیورم؛ تضاد سے پاک | Conditions of second incompleteness theorem retained; review exact internal formal consistency claim. |
+| 9 | A clock cannot check itself, block 18 | TERM | free of contradiction | تضاد سے پاک / تضاد سے پاک ہونا | Approved consistent; nominal form follows glossary. |
+| 10 | Trusting the rules, block 22 | TERM | freedom from contradiction; whole numbers | تضاد سے پاک / تضاد سے پاک ہونا؛ غیر منفی صحیح عدد / اعداد | Approved consistent; nominal form follows glossary. Whole numbers use 0 and positive integers, as in source. |
+| 11 | Trusting the rules, block 23 | STANDING | The reasoning from outside is a | باہر سے کیا گیا استدلال اپنے آپ میں ایک ثبوت ہے | Conditional proof from wider standpoint explicitly retained. |
+| 12 | Trusting the rules, block 23 | TERM | reasoning | استدلال | Approved; distinct from دلیل and ثبوت. |
+| 13 | Trusting the rules, block 25 | FIGURE | Figure 3.1: ch3-bridge.svg | ur/figures/ch3-bridge.svg | Source soundness/consistency illustration retained; check final label sizes and line spacing. |
+| 14 | Answers (for the answers page), block 30 | STANDING | second theorem | دوسرا تھیورم؛ تضاد سے پاک | Conditions of second incompleteness theorem retained; review exact internal formal consistency claim. |
+| 15 | Answers (for the answers page), block 30 | PUZZLE | It is like the twist | اس دیوار پر ہر اعلان درست ہے | The notice can occur on either wall; no self-validation. Preserve self-reference. |
 
 ## Self-check (draft)
 
-1. Yes — source heading count 7; draft 7. Body, lists and tables translated in source order; writer comments and Claims to verify intentionally excluded. Final paragraph-level bilingual proofread pending.
-2. Draft review: standing and hedges preserved; see STANDING rows 2 and MEANING/TONE rows 4, 10, 11.
-3. Draft review: glossary distinctions retained; natural face recognition kept where explicitly used by source. See TERM rows 3, 5, 6, 7, 8, 9.
-4. Yes, as applicable; source wording and contextual distinctions retained.
-5. Yes — Quran reference sequences compared including ranges (0 references). No Arabic ayah quotation or independent verse translation added; QURAN rows none require scholar review.
-6. Draft check: Notice self-reference reviewed. External numerical claims and dates not independently verified. See relevant notes.
-7. Yes — AI retained, prohibited translated form not used in manuscript.
-8. Yes — no new civilisational comparison or anti-science argument introduced.
-9. Draft review — approved master glossary takes precedence. Provisional terms and recorded choices are listed (TERM rows 3, 5, 6, 7, 8, 9); exhaustive independent glossary audit pending.
-10. Draft review — complex terms glossed in English at their first specialised occurrence where practical; precise Urdu prioritised. Final bilingual proofreading required, not a print-ready sign-off.
+1. Yes — 30 source content blocks mapped in order, including 6 headings and 1 unchanged figure briefs. Editorial HTML comments and Claims to verify omitted intentionally. Label tables and notes are non-print editorial additions.
+2. Draft check — hedges and standing retained; review STANDING/MEANING rows 1, 3, 5, 8, 11, 14 before final approval.
+3. Draft check — approved distinctions retained: پہچان for recognition, جانچنا for checking, تصدیق for verification, ثبوت for proof, استدلال for reasoning, شواہد for evidence. Source face/pattern recognition examples use ordinary Urdu where applicable.
+4. Yes, as applicable — current three expressions retained in their source contexts; obsolete beyond measurement not introduced.
+5. Yes — 0 Quran reference occurrences, including ranges, match source exactly. No independent ayah translation or Arabic quotation added. QURAN rows none need scholarly review.
+6. Draft check — source numerical values preserved. See PUZZLE rows 15. Arithmetic, where applicable, checked separately; contemporary research bounds and historical claims are not independently fact-checked.
+7. Yes — AI retained; مصنوعی ذہانت not used in printable text.
+8. Yes — no comparison of civilisations, anti-science argument, or removed social argument added.
+9. Draft check — master glossary takes precedence over older repository variants. Provisional/new choices are in TERM rows 2, 4, 6, 7, 9, 10, 12; final independent terminology review pending.
+10. Draft check — English glosses accompany complex terms on introduction where practical. Fluency and meaning reviewed; final professional bilingual proofreading still required.

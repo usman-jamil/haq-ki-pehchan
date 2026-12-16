@@ -2,82 +2,117 @@
 
 Status: draft
 
-ہم نے آٹھ شہروں سے گزرنے والے ایک راستے اور ایک ایسے سوال سے آغاز کیا جس کا جواب کسی نے نہیں دیا۔ ہم سوالات ہی پر ختم کرتے ہیں۔ [1]
+ہم نے آٹھ شہروں سے گزرنے والے ایک راستے اور ایک ایسے سوال سے آغاز کیا جس کا جواب کسی نے نہیں دیا۔ ہم سوالات ہی پر ختم کرتے ہیں۔ [۱]
 
-یہ کسی نتیجے تک نہ پہنچنے کی ناکامی نہیں۔ یہ سب سے دیانت دارانہ اختتام ہے جو یہ کتابچہ پیش کر سکتا ہے۔ اب تک ہر بات اس طرح سامنے رکھی گئی ہے کہ آپ ہر قدم کو خود پرکھ سکیں۔ اگلا قدم آپ کا ہے۔
+## اب تک کا سفر
 
-## کیا دکھایا گیا، اور کیا نہیں
-
-سوالات سے پہلے یہ دیکھ لینا اچھا ہوگا کہ اب آپ کے پاس کیا ہے۔
-
-**ثابت شدہ۔** سچائی کا دائرہ ثبوت سے وسیع ہے: قواعد کا کوئی بھی مجموعہ جسے مرحلہ وار جانچا جا سکتا ہو، جو تضاد سے پاک ہو اور حساب کے لیے کافی وسعت رکھتا ہو، ایسے درست بیانات رکھتا ہے جنہیں وہ ثابت نہیں کر سکتا۔ ہر ایک کو وسیع تر قواعد سے ثابت کیا جا سکتا ہے، مگر کوئی ایک مجموعہ ان سب کو ثابت نہیں کرتا۔ ایسا کوئی نظام پوری طرح اپنی ضمانت نہیں دے سکتا۔ کوئی مشین ان حدود سے نہیں نکل سکتی، چاہے کتنی تیز چلے، کم از کم ہر اس کمپیوٹر کے لیے جسے بنانا ہم جانتے ہیں۔ یہ تھیورمز (theorems) ہیں، اتنے ہی پختہ جتنی ریاضی کی کوئی بھی ثابت شدہ بات۔ [2] [3]
-
-**حل طلب۔** کیا تلاش کرنا واقعی جانچنے سے زیادہ مشکل ہے؟ کوئی نہیں جانتا، اور اس کتابچے کی کوئی بات اس پر منحصر نہیں۔
-
-**دلیل کی بنیاد پر پیش کیا گیا۔** یہ کہ ”غلط“ ہونے کا فیصلہ صرف پیمائش سے نہیں نکل سکتا (باب 5)، اور یہ کہ ”صرف اسی بات کو مانیں جس کی تصدیق کی جا سکے“ کا قاعدہ اپنی ہی کسوٹی پر پورا نہیں اترتا (باب 6)۔ یہ دلائل ہیں، تھیورمز نہیں۔ ممکن ہے آپ کو ان میں کوئی خامی ملے؛ اسے تلاش کریں۔
-
-**ایک مماثلت۔** ریاضی میں ثبوت کی پہنچ سچائی سے کم ہے، اور زندگی میں پیمائش کی پہنچ ان باتوں سے کم ہے جن کے مطابق ہم زندگی گزارتے ہیں۔ یہ کوئی تھیورم نہیں۔ یہ صورت کی مماثلت ہے، اور پانچویں باب نے دکھایا کہ یہ کہاں برقرار رہتی ہے اور کہاں ٹوٹتی ہے۔
-
-**عمومی طور پر تسلیم شدہ، مگر ثابت شدہ نہیں۔** یہ کہ کچھ سچائی انسانی فہم کی پہنچ سے آگے ہے۔ یہ کوئی تھیورم نہیں، مگر کم ہی لوگ اس سے انکار کریں گے۔ [4]
-
-**ایمان کا قدم۔** یہ کہ یہ کسی خالق کی طرف اشارہ ہو سکتا ہے۔ چھٹے باب نے اسے ایک دعوت کے طور پر پیش کیا، کبھی کسی نتیجے کے طور پر نہیں، اور دوسری تشریح بھی اس کے ساتھ رکھی۔ [5]
-
-لہٰذا اگر کوئی آپ سے کہے کہ اس کتابچے نے اللہ کا وجود ثابت کر دیا، تو اس نے اسے غلط سمجھا ہے۔ اگر کوئی کہے کہ اس نے ثابت کر دیا کہ ایمان غیر معقول ہے، تو اس نے بھی اسے غلط سمجھا ہے۔
-
-تعارف کی آخری تصویر (شکل I.7) دوبارہ دیکھیں۔ ایک صاحبِ ایمان اور ایک ایسا شخص جو ایمان نہیں رکھتا، ایک ہی ثابت شدہ بنیاد پر کھڑے ہو سکتے ہیں۔ تھیورمز ان دونوں میں سے کسی کا انتخاب نہیں کرتے۔ وہ جس بات کا انتخاب کرتے ہیں، اس کا فیصلہ ثبوت سے ہوتا ہی نہیں۔ [6]
-
-## غور کرنے کے لیے سوالات
-
-[7]
-
-**1. کوئی بھی صرف ثبوت کے مطابق زندگی نہیں گزارتا۔ تو آپ کس پر بھروسا کرتے ہیں، اور کیوں؟** چھٹے باب نے دلیل پیش کی کہ کوئی بھی صرف تصدیق کے مطابق زندگی نہیں گزارتا۔ لہٰذا سوال یہ نہیں کہ آپ بھروسا کرتے ہیں یا نہیں، بلکہ کس پر، اور کیوں۔ اگر کوئی اور آپ کو آپ ہی کی وجوہات بتائے تو کیا آپ انہیں قبول کریں گے؟
-
-**2. جب آپ کسی بات کو سچ پہچان لیتے ہیں، اس سے پہلے کہ اس کی وجہ بیان کر سکیں، تو وہ پہچان کہاں سے آتی ہے؟** پانچویں باب میں کسی کے وجہ بتانے سے پہلے ہی آپ کو یقین تھا کہ ظلم غلط ہے۔ کبھی آپ کو یقین ہوا ہے کہ کوئی چہرہ جانا پہچانا ہے، اس سے پہلے کہ آپ بتا سکیں کہ کس کا ہے۔ کچھ لوگ کہیں گے پرورش اور ہمارے ذہنوں کی تشکیل۔ کچھ کہیں گے فطرت۔ کچھ کہیں گے دونوں۔ آپ کا جواب جو بھی ہو، غور کریں کہ ایسا ہوتا ہے۔ [8]
-
-**3. اپنی زندگی میں کن باتوں کو آپ بغیر ثبوت کے سچ مانتے ہیں؟** یہ کہ کل کی آپ کی یاد حقیقی ہے۔ یہ کہ کوئی دوست جو کہتی ہے، دل سے کہتی ہے۔ یہ کہ انصاف اہم ہے۔ اپنی فہرست بنائیں۔ ممکن ہے وہ آپ کی توقع سے طویل ہو۔
-
-**4. اگر قابلِ پیمائش ترقی (measurable progress) نے ہماری گہری ترین مشکلات کا جواب نہیں دیا، تو کیا چیز کم ہو سکتی ہے؟** پیش لفظ نے ایک امکان پیش کیا تھا: یہ کہ ہم صرف اسی بات پر بھروسا کرنے لگے ہیں جس کی تصدیق ہو سکے۔ یہ خیال غلط ہو سکتا ہے۔ اگر غلط ہے، تو اور کیا اس کی وضاحت کر سکتا ہے؟ [9]
-
-**5. کسی بھی سمت میں اپنی رائے بدلنے کے لیے آپ کو کیا دیکھنے کی ضرورت ہوگی؟** یہ سوال صاحبِ ایمان اور شک کرنے والے (sceptic) دونوں کے لیے ہے۔ اگر دیانت دارانہ جواب ”کچھ بھی نہیں“ ہے، تو پوچھیں کہ کیا آپ نے کسی نتیجے کو تھام رکھا ہے، یا کسی نتیجے نے آپ کو تھام رکھا ہے۔ انسان اور درست نتیجے کے درمیان ہمیشہ معلومات کی کمی حائل نہیں ہوتی۔ کبھی وہ بات حائل ہوتی ہے جسے ہم سچ ہوتے دیکھنا چاہتے ہیں۔ [10]
-
-## اب آپ کہاں کھڑے ہیں؟
-
-ان سوالات پر بات کریں۔ دوستوں، اساتذہ، والدین اور ان لوگوں سے پوچھیں جو آپ سے اختلاف کرتے ہیں۔ اختلاف اچھے انداز میں کریں: جواب دینے سے پہلے دوسرے نقطۂ نظر (perspective) کی مضبوط ترین صورت کو سنیں۔ قرآن خود اپنے پڑھنے والوں سے بار بار کہتا ہے کہ جو کچھ وہ اپنے گرد دیکھتے ہیں اس پر غور و فکر کریں (قرآن 3:190)، اور کہتا ہے کہ دین میں کوئی جبر نہیں (قرآن 2:256)۔ یہ کتابچہ صرف یہ چاہتا ہے کہ آپ غور کریں، اور انتخاب آپ پر چھوڑ دیتا ہے۔ [11] [12]
-
-اس کتابچے کا آغاز ایک ایسے سوال سے ہوا جس کا جواب میں نہیں دے سکا، اور میں نے آپ کے لیے اس کا جواب نہیں دیا۔ کیا حق کی پہچان ثبوت کی محتاج ہے؟ آپ اس سوال کے ساتھ یہاں تک آئے ہیں۔ یہاں سے یہ کہاں لے جاتا ہے، یہ تلاش کرنا آپ کا کام ہے۔ [13]
-
-## مزید مطالعہ (مزید مطالعے کے صفحے کے لیے)
-
-طباعت سے پہلے جانچنا ہے: مصنف، عنوان، سال اور یہ کہ اردو ترجمہ یا مقامی ایڈیشن دستیاب ہے یا نہیں (F65، F67، F69)۔
-
-- ارنسٹ نیگل (Ernest Nagel) اور جیمز آر نیومن (James R. Newman)، *Gödel's Proof* (1958)۔ اعلیٰ ریاضی سے واقف نہ ہونے والے قارئین کے لیے گوڈل کے تھیورمز کا مختصر، واضح بیان۔
-- لانس فورٹنو (Lance Fortnow)، *The Golden Ticket: P, NP, and the Search for the Impossible* (2013)۔ عام قاری کے لیے P بمقابلہ NP کا سوال۔
-- امام غزالی (Al-Ghazali)، *Al-Munqidh min al-Dalal* (Deliverance from Error)۔ یقین کی اپنی تلاش، اور حواس (senses) اور عقل کی حدود کے بارے میں ایک عالم کا بیان۔ اردو ترجمہ دستیاب ہے۔ [14] [15] [16] [17]
-
-## پچھلے سرورق کا اندرونی حصہ (اس حصے کے لیے)
-
-> **Figure 7.3 (small, a bookmark).** The five questions, short, on a
-> tall card that can be copied and kept: `en/figures/ch7-bookmark.svg`.
-> Heading "Questions to carry", then: "What do I trust, and why?";
-> "Where does recognition come from?"; "What do I hold true without
-> proof?"; "What might progress be missing?"; "What would change my
-> mind?". Ink on cream, a small punched hole at the top. No icons.
+> **Figure 7.1 (diagram, half page).** The path as seven stepping stones:
+> `en/figures/ch6-path.svg`. Each stone carries its step and its
+> standing; the seventh stands a little apart, across a gap.
 
 | Figure | English label | Urdu label | Notes |
 | --- | --- | --- | --- |
-| 7.3 | Questions to carry | غور کرنے کے لیے سوالات | |
-| 7.3 | What do I trust, | میں کس پر بھروسا کرتا ہوں، | |
-| 7.3 | and why? | اور کیوں؟ | |
-| 7.3 | Where does recognition | پہچان کہاں سے | |
-| 7.3 | come from? | آتی ہے؟ | |
-| 7.3 | What do I hold true | میں کیا سچ مانتا ہوں | |
-| 7.3 | without proof? | بغیر ثبوت کے؟ | |
-| 7.3 | What might progress | ترقی میں کیا چیز | |
-| 7.3 | be missing? | کم ہو سکتی ہے؟ | |
-| 7.3 | What would change | میری رائے کس چیز سے | |
-| 7.3 | my mind? | بدل سکتی ہے؟ | |
-| 7.3 | Numeric labels and symbols | Unchanged | 1, 2, 3, 4, 5 |
-| 7.3 | Layout | — | Question text and numbering moved to the right; preserve the order of the five questions. Draft: `ur/figures/ch7-bookmark.svg`. |
+| 7.1 | Finding may be | تلاش کرنا شاید | See note [۲] |
+| 7.1 | harder than checking | جانچنے سے مشکل ہے |  |
+| 7.1 | Unproven | غیر ثابت شدہ |  |
+| 7.1 | In mathematics, truth | ریاضی میں سچائی |  |
+| 7.1 | is larger than proof | ثبوت سے وسیع ہے |  |
+| 7.1 | Proven | ثابت شدہ |  |
+| 7.1 | Rules cannot prove | قواعد ثابت نہیں کر سکتے |  |
+| 7.1 | they are consistent | کہ وہ تضاد سے پاک ہیں |  |
+| 7.1 | No machine | کوئی مشین |  |
+| 7.1 | escapes this | اس حد سے نہیں نکلتی |  |
+| 7.1 | Truth may reach | سچائی کسی طریقے کی |  |
+| 7.1 | past a method | پہنچ سے آگے ہو سکتی ہے |  |
+| 7.1 | Argued | دلیل پر مبنی |  |
+| 7.1 | Some truth may be | کچھ سچائی شاید |  |
+| 7.1 | beyond comprehension | فہم سے ماورا ہو |  |
+| 7.1 | Widely held | عمومی طور پر تسلیم شدہ |  |
+| 7.1 | Signs could point | نشانیاں کسی خالق کی |  |
+| 7.1 | to a Creator | طرف اشارہ کر سکتی ہیں |  |
+| 7.1 | A step of faith | ایمان کا قدم |  |
+| 7.1 | a gap | ایک فاصلہ |  |
+| 7.1 | Steps 2 to 4 are mathematics. Step 5 leaves it. Step 6 is widely held, not a theorem. Step 7 is not a result. | قدم 2 سے 4 ریاضی ہیں۔ قدم 5 اس سے باہر ہے۔ قدم 6 عمومی طور پر تسلیم شدہ ہے، تھیورم نہیں۔ قدم 7 کوئی نتیجہ نہیں۔ |  |
+| 7.1 | Step/question numbers | اصل عددی ترتیب | Western digits retained; RTL layout. |
+
+ہر پتھر بتاتا ہے کہ اس قدم کی حیثیت کیا تھی: ثابت شدہ، غیر ثابت شدہ، دلیل کی بنیاد پر پیش کیا گیا، عمومی طور پر تسلیم شدہ، یا ایمان کا قدم۔ [۳]
+
+> **Figure 7.2 (diagram, half page).** Common ground, two readings:
+> `en/figures/ch7-readings.svg`. A broad base, "Common ground (proven)":
+> "In mathematics, truth is larger than proof", "No such system proves
+> its own consistency", "No machine escapes this". From it rise two paths
+> of exactly equal size, in ink only: "The limits of finite minds in a
+> world that simply is" and "Signs of a Creator, recognised, not
+> comprehended". Between them: "You decide".
+
+| Figure | English label | Urdu label | Notes |
+| --- | --- | --- | --- |
+| 7.2 | Common ground (proven) | مشترکہ بنیاد (ثابت شدہ) | See note [۴] |
+| 7.2 | In mathematics, truth | ریاضی میں سچائی |  |
+| 7.2 | is larger than proof | ثبوت سے وسیع ہے |  |
+| 7.2 | No such system proves | ایسا کوئی نظام ثابت نہیں کرتا |  |
+| 7.2 | its own consistency | کہ وہ تضاد سے پاک ہے |  |
+| 7.2 | No machine escapes this | کوئی مشین اس حد سے نہیں نکلتی |  |
+| 7.2 | The limits of finite minds | محدود ذہنوں کی حدود، |  |
+| 7.2 | in a world that simply is | ایک ایسی دنیا میں جو بس موجود ہے |  |
+| 7.2 | Signs of a Creator, | ایک خالق کی نشانیاں، |  |
+| 7.2 | recognised, not comprehended | جسے پہچانا گیا، جس کا احاطہ نہیں ہوا |  |
+| 7.2 | You decide | آپ فیصلہ کریں |  |
+
+ایمان رکھنے والا اور ایمان نہ رکھنے والا، دونوں ایک ہی ثابت شدہ بنیاد پر کھڑے ہو سکتے ہیں۔
+
+## غور کرنے کے لیے سوالات
+
+[۵]
+
+**1. آپ کن باتوں کو درست پہچانتے ہیں، اور کس بنیاد پر؟** ثبوت، شواہد، گواہی (testimony)، یادداشت، استدلال: آپ کے کون سے عقائد ان میں سے کس بنیاد پر قائم ہیں؟ اگر کوئی دوسرا شخص آپ کے سامنے یہی بنیادیں پیش کرے، تو کیا آپ انہیں قبول کریں گے؟ [۶]
+
+**2. جب آپ کسی چیز کو اس کی وضاحت کرنے سے پہلے پہچان لیتے ہیں، تو یہ پہچان کہاں سے آتی ہے؟** آپ کو یقین رہا ہوگا کہ کوئی چہرہ جانا پہچانا ہے، اس سے پہلے کہ آپ بتا سکیں کہ وہ کس کا ہے۔ دوسرے باب میں آپ نے دیکھا کہ ایک بیان درست تھا، حالانکہ قواعد اسے ثابت نہیں کر سکتے تھے۔ کچھ لوگ کہیں گے، پرورش اور ہمارے ذہنوں کی تشکیل کا طریقہ۔ کچھ کہیں گے، فطرت۔ کچھ دونوں کا نام لیں گے۔
+
+**3. کیا آپ ایسی چیز کو پہچان سکتے ہیں جس کا احاطہ نہیں کر سکتے؟** آپ جانتے ہیں کہ وہ عدد موجود ہے جسے کوئی کبھی نہیں لکھے گا، اور آپ اسے کبھی دیکھیں گے نہیں۔ کیا خالق کی پہچان اس جیسی ہے، یا اس سے مختلف ہے؟ [۷]
+
+**4. جس طریقے پر آپ بھروسا کرتے ہیں اس کی پہنچ کہاں ختم ہوتی ہے، اور کیا سچائی بھی وہیں ختم ہوتی ہے؟** ثبوت، پیمائش اور اپنی آنکھوں کے بارے میں سوچیں۔ ہر ایک کے بارے میں پوچھیں کہ وہ کس چیز تک نہیں پہنچ سکتا، اور کیا آپ نے اس چیز کو غیر حقیقی سمجھ لیا ہے؟ [۸]
+
+**5. دونوں میں سے کسی بھی سمت میں اپنی رائے بدلنے کے لیے آپ کو کیا دیکھنے کی ضرورت ہوگی؟** یہ سوال صاحبِ ایمان اور شک کرنے والے (sceptic) دونوں کے لیے ہے۔ اگر دیانت دارانہ جواب ”کچھ بھی نہیں“ ہے، تو پوچھیں کہ کیا آپ نے کسی نتیجے کو تھام رکھا ہے، یا کسی نتیجے نے آپ کو تھام رکھا ہے؟ [۹]
+
+## اب آپ کہاں کھڑے ہیں؟
+
+ان سوالوں پر دوستوں، اساتذہ، والدین اور ان لوگوں سے گفتگو کریں جو آپ سے اختلاف کرتے ہیں۔ جواب دینے سے پہلے دوسرے نقطۂ نظر کو اس کی مضبوط ترین صورت میں سنیں۔ قرآن اپنے پڑھنے والوں کو بار بار اپنے گرد نظر آنے والی چیزوں پر غور و فکر کی دعوت دیتا ہے (قرآن 3:190)، اور بتاتا ہے کہ دین میں کوئی جبر نہیں (قرآن 2:256)۔ [۱۰]
+
+کیا حق کی پہچان ثبوت کی محتاج ہے؟ آپ اس سوال کے ساتھ یہاں تک آئے ہیں۔ یہاں سے یہ آپ کو کہاں لے جاتا ہے، اسے تلاش کرنا اب آپ کے اختیار میں ہے۔
+
+## مزید مطالعہ (مزید مطالعے کے صفحے کے لیے)
+
+اشاعت سے پہلے تصدیق درکار ہے: مصنف، عنوان، سال اور اردو ترجمے یا مقامی اشاعت کی دستیابی (F65، F67، F69)۔
+
+- ارنسٹ نیگل (Ernest Nagel) اور جیمز آر نیومن (James R. Newman)، *Gödel's Proof* (1958)۔ اعلیٰ ریاضی سے ناواقف قارئین کے لیے گوڈل کے تھیورمز کی مختصر اور واضح وضاحت۔
+- لانس فورٹ نو (Lance Fortnow)، *The Golden Ticket: P, NP, and the Search for the Impossible* (2013)۔ عام قاری کے لیے P بمقابلہ NP کا سوال۔
+- امام غزالی (Al-Ghazali)، *Al-Munqidh min al-Dalal* (Deliverance from Error)۔ ایک عالم کا اپنی جستجوئے یقین اور حواس اور عقل کی حدود کے بارے میں بیان۔ اردو ترجمہ دستیاب ہے۔ [۱۱]
+
+## سرورقِ آخر کا اندرونی حصہ (اندرونی صفحے کے لیے)
+
+> **Figure 7.3 (small, a bookmark).** The five questions, short, on a
+> tall card that can be copied and kept: `en/figures/ch7-bookmark.svg`.
+> Heading "Questions to carry", then: "What do I recognise, and why?";
+> "Where does recognition come from?"; "Can I recognise what I cannot
+> comprehend?"; "Where does my method stop?"; "What would change my
+> mind?".
+> Ink on cream, a small punched hole at the top. No icons.
+
+| Figure | English label | Urdu label | Notes |
+| --- | --- | --- | --- |
+| 7.3 | Questions to carry | غور کرنے کے لیے سوالات | See note [۱۲] |
+| 7.3 | What do I recognise, | میں کیا پہچانتا ہوں، |  |
+| 7.3 | and why? | اور کیوں؟ |  |
+| 7.3 | Where does recognition | پہچان کہاں سے |  |
+| 7.3 | come from? | آتی ہے؟ |  |
+| 7.3 | Can I recognise what | کیا میں اسے پہچان سکتا ہوں |  |
+| 7.3 | I cannot comprehend? | جس کا احاطہ نہیں کر سکتا؟ |  |
+| 7.3 | Where does my | میرے طریقے کی پہنچ |  |
+| 7.3 | method stop? | کہاں ختم ہوتی ہے؟ |  |
+| 7.3 | What would change | کیا چیز میری رائے |  |
+| 7.3 | my mind? | بدل سکتی ہے؟ |  |
+| 7.3 | Step/question numbers | اصل عددی ترتیب | Western digits retained; RTL layout. |
 
 ---
 
@@ -85,34 +120,28 @@ Status: draft
 
 | # | Place (heading, paragraph) | Type | English | Urdu used | Doubt or options |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 7. کچھ حل طلب سوالات, block 2 | TERM | route | راستہ | Original repository provisional route term; retained from master glossary. |
-| 2 | کیا دکھایا گیا، اور کیا نہیں, block 2 | STANDING | proven | ثابت شدہ | Mathematical conditions retained; consistency/soundness formulation should receive the same expert review as Chapters 2–3. |
-| 3 | کیا دکھایا گیا، اور کیا نہیں, block 2 | TERM | theorems | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 4 | کیا دکھایا گیا، اور کیا نہیں, block 6 | STANDING | widely agreed, not proven | عمومی طور پر تسلیم شدہ، مگر ثابت شدہ نہیں | This differs from introduction’s not a theorem; source distinction intentionally retained. |
-| 5 | کیا دکھایا گیا، اور کیا نہیں, block 7 | STANDING | could point to a Creator | کسی خالق کی طرف اشارہ ہو سکتا ہے | No verdict. |
-| 6 | کیا دکھایا گیا، اور کیا نہیں, block 9 | STANDING | Standing / beyond phrase | See text | Keep mathematical, analogical and faith claims at their source strength; do not merge these labels. |
-| 7 | غور کرنے کے لیے سوالات, block 0 | TERM | questions to carry | غور کرنے کے لیے سوالات | Master glossary smooth wording; review against metaphor. |
-| 8 | غور کرنے کے لیے سوالات, block 2 | MEANING | recognise a familiar face | چہرہ جانا پہچانا ہے | Source analogy explicitly uses recognition outside the title’s truth sense. |
-| 9 | غور کرنے کے لیے سوالات, block 4 | TERM | measurable progress | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 10 | غور کرنے کے لیے سوالات, block 5 | TERM | sceptic | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 11 | اب آپ کہاں کھڑے ہیں؟, block 1 | QURAN | Quran references | قرآن 3:190؛ قرآن 2:256 | Reference numbers and ranges retained; surrounding explanation follows English, not an independent ayah translation. Scholar verification remains required. |
-| 12 | اب آپ کہاں کھڑے ہیں؟, block 1 | TERM | perspective | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 13 | اب آپ کہاں کھڑے ہیں؟, block 2 | TONE | I could not answer; I have not answered it for you | جواب میں نہیں دے سکا؛ میں نے آپ کے لیے اس کا جواب نہیں دیا | Source switches to authorial first person in final paragraph, contrary to neutral-voice guideline. Retained faithfully. |
-| 14 | مزید مطالعہ (مزید مطالعے کے صفحے کے لیے), block 2 | NAME | Ernest Nagel; James R. Newman | ارنسٹ نیگل؛ جیمز آر نیومن | Confirm spellings and bibliographic data before print. |
-| 15 | مزید مطالعہ (مزید مطالعے کے صفحے کے لیے), block 2 | NAME | Lance Fortnow | لانس فورٹنو | Confirm spelling. |
-| 16 | مزید مطالعہ (مزید مطالعے کے صفحے کے لیے), block 2 | NAME | Al-Ghazali | امام غزالی | Original title retained; confirm bibliographic information and Urdu edition availability. |
-| 17 | مزید مطالعہ (مزید مطالعے کے صفحے کے لیے), block 2 | TERM | Ernest Nagel; James R. Newman; Lance Fortnow; Al-Ghazali; Deliverance from Error; senses | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 18 | Figure / general editorial review | FIGURE | Figure 7.3 | `ur/figures/ch7-bookmark.svg` | Question text and numbering moved to the right; preserve the order of the five questions. Editable SVG trial; final print layout and font review required. |
+| 1 | 7. Open questions, block 3 | TERM | route | راستہ / راستے | Provisional term retained; mathematical route, not road distance. |
+| 2 | Where the path went, block 5 | FIGURE | Figure 7.1: ch6-path.svg | ur/figures/ch6-path.svg | RTL reading order mirrored, including gap before step 7; labels shortened to fit. Final print size needs review. |
+| 3 | Where the path went, block 6 | TERM | widely held | عمومی طور پر تسلیم شدہ | Provisional standing label; not upgraded to a theorem. |
+| 4 | Where the path went, block 7 | FIGURE | Figure 7.2: ch7-readings.svg | ur/figures/ch7-readings.svg | Both readings retain equal space; mathematical base still subject to source review. |
+| 5 | Questions to carry (heading) | TERM | Questions to carry | غور کرنے کے لیے سوالات | Natural heading and bookmark label. |
+| 6 | Questions to carry, block 10 | TERM | reasoning; evidence | استدلال؛ شواہد | Approved; distinct from دلیل and ثبوت. Master glossary; distinct from ثبوت. |
+| 7 | Questions to carry, block 12 | MEANING | Can you recognise what | عدد اور خالق کی پہچان | Question refers to the unwritten-number example; revise together if English chapter 6 puzzle is corrected. |
+| 8 | Questions to carry, block 13 | TERM | measurement | ناپنا / پیمائش | Master glossary; does not restore the removed beyond-measurement argument. |
+| 9 | Questions to carry, block 14 | STANDING | What would you need to see | دونوں میں سے کسی بھی سمت | Open-ended question applies equally to believer and sceptic. |
+| 10 | Where this leaves you, block 16 | QURAN | 3:190; 2:256 | قرآن 3:190؛ قرآن 2:256 | References match source in order and range. Surrounding prose translates author’s account only; scholarly review of context and interpretation remains required. |
+| 11 | Further reading (for the further reading page), block 20 | NAME | Ernest Nagel | ارنسٹ نیگل؛ جیمز آر نیومن؛ لانس فورٹ نو؛ امام غزالی | Titles and dates remain in original language; verify bibliographic information and Urdu availability. |
+| 12 | Inside back cover (for the inside back cover), block 22 | FIGURE | Figure 7.3: ch7-bookmark.svg | ur/figures/ch7-bookmark.svg | Numbers and text moved to right; final bookmark dimensions and trimming to be checked. |
 
 ## Self-check (draft)
 
-1. Yes — source heading count 6; draft 6. Body, lists and tables translated in source order; writer comments and Claims to verify intentionally excluded. Final paragraph-level bilingual proofread pending.
-2. Draft review: standing and hedges preserved; see STANDING rows 2, 4, 5, 6 and MEANING/TONE rows 8, 13.
-3. Draft review: glossary distinctions retained; natural face recognition kept where explicitly used by source. See TERM rows 1, 3, 7, 9, 10, 12, 17.
-4. Yes, as applicable; source wording and contextual distinctions retained.
-5. Yes — Quran reference sequences compared including ranges (2 references). No Arabic ayah quotation or independent verse translation added; QURAN rows 11 require scholar review.
-6. Draft check: Five questions retained; dates copied, bibliographic verification pending. External numerical claims and dates not independently verified. See relevant notes.
-7. Yes — AI retained, prohibited translated form not used in manuscript.
-8. Yes — no new civilisational comparison or anti-science argument introduced.
-9. Draft review — approved master glossary takes precedence. Provisional terms and recorded choices are listed (TERM rows 1, 3, 7, 9, 10, 12, 17); exhaustive independent glossary audit pending.
-10. Draft review — complex terms glossed in English at their first specialised occurrence where practical; precise Urdu prioritised. Final bilingual proofreading required, not a print-ready sign-off.
+1. Yes — 22 source content blocks mapped in order, including 6 headings and 3 unchanged figure briefs. Editorial HTML comments and Claims to verify omitted intentionally. Label tables and notes are non-print editorial additions.
+2. Draft check — hedges and standing retained; review STANDING/MEANING rows 7, 9 before final approval.
+3. Draft check — approved distinctions retained: پہچان for recognition, جانچنا for checking, تصدیق for verification, ثبوت for proof, استدلال for reasoning, شواہد for evidence. Source face/pattern recognition examples use ordinary Urdu where applicable.
+4. Source explicitly revisits mathematical beyond proof in the philosophical/theological discussion and diagrams; preserve this comparison, not the older chapter restriction.
+5. Yes — 2 Quran reference occurrences, including ranges, match source exactly. No independent ayah translation or Arabic quotation added. QURAN rows 10 need scholarly review.
+6. Draft check — source numerical values preserved. See PUZZLE rows none. Arithmetic, where applicable, checked separately; contemporary research bounds and historical claims are not independently fact-checked.
+7. Yes — AI retained; مصنوعی ذہانت not used in printable text.
+8. Yes — no comparison of civilisations, anti-science argument, or removed social argument added.
+9. Draft check — master glossary takes precedence over older repository variants. Provisional/new choices are in TERM rows 1, 3, 5, 6, 8; final independent terminology review pending.
+10. Draft check — English glosses accompany complex terms on introduction where practical. Fluency and meaning reviewed; final professional bilingual proofreading still required.

@@ -1,67 +1,85 @@
-# 5. جسے ناپا نہیں جا سکتا
-
-[1]
+# 5. ایک طریقہ اور اس کی حدود
 
 Status: draft
 
-## مانیٹر اور ہاتھ
+## ہم نے اسے کیسے پہچانا؟
 
-رات کے وقت ہسپتال کے ایک وارڈ میں، ایک مانیٹر مریض کی نبض، اس کا درجۂ حرارت اور اس کے خون میں آکسیجن دکھاتا ہے۔ ہر عدد ٹھیک ٹھیک معلوم ہے، اور ڈاکٹر ایسے اعداد سے جانیں بچاتے ہیں۔ بستر کے پاس کوئی اس کا ہاتھ تھامے ہوئے ہے۔ مانیٹر اس بات کو درج نہیں کرتا۔ کمرے میں کوئی چیز یہ نہیں ناپ سکتی کہ مریض کے لیے اس کا کیا مطلب ہے۔ [2] [3]
+دوسرے باب میں آپ نے پہچانا کہ گوڈل کا بیان درست ہے۔ اس میں تین مختلف باتیں ہو رہی تھیں، اور انہیں الگ رکھنا ضروری ہے۔
 
-دونوں اہم ہیں۔ صرف ایک کی پیمائش کی جا سکتی ہے۔
+1. بیان کو قواعد کے *اندر* ثابت نہیں کیا جا سکتا۔
+2. آپ نے قواعد کے *بارے میں* باہر سے استدلال (reasoning) کر کے اس کا درست ہونا پہچانا۔ یہ استدلال خود ایک ثبوت ہے، ایک وسیع تر نقطۂ نظر سے، ایک مفروضے (assumption) کی بنیاد پر: کہ قواعد کبھی کوئی غلط بات ثابت نہیں کرتے۔
+3. ہم میں سے ہر شخص کے بیشتر علم کی نوعیت ان دونوں سے مختلف ہے۔ اسے شواہد (evidence) اور وجوہات کی بنا پر پہچانا جاتا ہے، کسی بھی نقطۂ نظر سے ثبوت حاصل کیے بغیر۔ [۱]
 
-## وہ باتیں جن پر ہمیں یقین ہے
+تیسری بات پہلی دو باتوں سے اخذ نہیں ہوتی۔ یہی اس باب کا موضوع ہے۔ [۲]
 
-کچھ باتوں کو تقریباً ہر شخص حقیقی سمجھتا ہے، حالانکہ کوئی آلہ انہیں نہیں ناپتا اور کوئی تجربہ انہیں ثابت نہیں کرتا۔ یہ کہ ظلم غلط ہے۔ یہ کہ ہر انسان کی قدر ہے، خواہ وہ امیر ہو یا غریب۔ یہ کہ وعدہ پورا کرنا چاہیے۔ یہ کہ زندگی بامعنی ہو سکتی ہے، یا ضائع ہو سکتی ہے۔ [4]
+## ایک طریقہ اور اس کی پہنچ
 
-ہم ہر روز ان باتوں کے مطابق عمل کرتے ہیں۔ عدالتِ قانون ان میں سے کچھ کو پہلے سے تسلیم کرتی ہے۔ ہر دوستی ان پر قائم ہے۔ ہم ان پر یقین کرنے سے پہلے کسی پیمائش کا انتظار نہیں کرتے، اور ایسی کوئی پیمائش ہونے والی بھی نہیں۔
+ایک شخص گوادر کے ساحل پر دھات تلاش کرنے والا آلہ (metal detector) لے کر چل رہا ہے۔ سکوں، چابیوں اور ایک گم شدہ انگوٹھی کے اوپر سے گزرتے ہوئے آلہ آواز دیتا ہے۔ ایک فٹ کے فاصلے پر لکڑی کا ایک ڈبہ ریت میں دبا ہوا ہے، مگر آلہ خاموش ہے۔ اس سے ڈبے کی موجودگی میں کوئی فرق نہیں پڑتا۔ دھات تلاش کرنے کا یہ طریقہ اچھا ہے، مگر اس کی پہنچ کی ایک حد ہے۔ [۳]
 
-پھر ہم انہیں کیسے جانتے ہیں؟ پیمائش سے نہیں۔ کوئی بچہ دوسرے بچے کو ستائے جاتے دیکھے تو اسے غلط محسوس کرنے سے پہلے تجربہ نہیں کرتا۔ ہم اسے پہچان لیتے ہیں۔ یہ پہچان جو بھی ہو، کسی آلے کی دکھائی ہوئی مقدار نہیں ہے۔
+علم حاصل کرنے کا ہر طریقہ ایسا ہی ہے۔ ثبوت وہاں تک پہنچتا ہے جہاں تک اس کے نقطۂ آغاز سے نتائج اخذ ہوتے ہیں؛ مشاہدہ (observation) وہاں تک، جہاں تک دیکھا جا سکتا ہے؛ پیمائش وہاں تک، جہاں تک کوئی آلہ کسی مقدار کو درج کر سکتا ہے۔ ہر طریقہ اپنی پہنچ کے اندر بہترین ہے۔ سوال یہ ہے کہ کیا کسی طریقے کی حد ہی سچائی کی حد ہے؟ ریاضی میں ہم نے دیکھا کہ ایسا نہیں: سچائی ثبوت سے آگے تک موجود تھی۔ ریاضی سے باہر کوئی تھیورم ہمیں یہ بات نہیں بتاتا، اور گوڈل کا تھیورم، جو حساب کے قواعد کے نظاموں کے بارے میں ہے، اپنے آپ میں کسی دوسری چیز کے بارے میں کچھ نہیں کہتا۔ آگے جو کچھ ہے، وہ استدلال ہے۔ [۴]
 
-> **پہیلی۔** صرف ان چیزوں کی مدد سے جن کی پیمائش کی جا سکتی ہے، ثابت کریں کہ ظلم غلط ہے۔
+## ثبوت، شواہد اور وجوہات
 
-آپ ظلم کے بارے میں بہت کچھ ناپ سکتے ہیں: اس سے پیدا ہونے والی تکلیف، اس کے بعد رہ جانے والا خوف، وہ نقصان جو یہ برسوں تک پہنچاتا ہے۔ ان میں سے ہر پیمائش بتاتی ہے کہ ظلم کے *اثرات کیا ہیں*۔ ایک وسیع پیمانے پر تسلیم شدہ نقطۂ نظر (widely held view) کے مطابق، ان میں سے کوئی پیمائش نہیں بتاتی کہ ظلم *غلط* ہے۔ اس بات تک پہنچنے کے لیے ایک اور جملہ درکار ہے، مثلاً ”بلاوجہ تکلیف پہنچانا غلط ہے“، اور یہ جملہ کوئی پیمائش نہیں ہے۔ [5] [6] [7]
+[۵]
 
-ایک زیادہ سادہ مثال یہی فرق دکھاتی ہے۔ ایک معائنہ کار دکاندار کے ترازو پر ایک کلوگرام کا معیاری باٹ رکھتا ہے، اور ترازو 1,050 گرام دکھاتا ہے۔ مہینوں سے ہر گاہک جس نے ایک کلوگرام کی قیمت ادا کی، تقریباً پچاس گرام کم گھر لے گیا۔ اب جو کچھ ہم کہہ سکتے ہیں اسے دو فہرستوں میں تقسیم کریں۔ [8]
+کچھ الفاظ کو ایک ہی معنی میں لینا آسان ہے۔ یہاں ہر ایک کو ایک مثال کے ساتھ سمجھیں۔
 
-- **پیمائش سے طے ہونے والی باتیں:** ترازو زیادہ وزن دکھاتا ہے؛ ہر گاہک کو تقریباً پچاس گرام کم دیا گیا؛ اس مہینے دکاندار نے اس سے اتنے روپے کمائے۔
-- **پیمائش سے طے نہ ہونے والی باتیں:** دھوکا دینا غلط ہے؛ گاہک پورے ایک کلوگرام کے حق دار تھے؛ دکاندار کو ان کی رقم واپس کرنی چاہیے۔
+- **ثبوت (proof)** متعین نقطۂ آغاز سے تسلیم شدہ قواعد کے ذریعے کوئی نتیجہ ثابت کرتا ہے، جیسے ہم نے طے کیا تھا کہ دوسرے باب کے چھوٹے سے کھیل میں کبھی 10 نہیں لکھا جا سکتا۔
+- **شواہد (evidence)** کسی بات کے درست ہونے کے امکان کو زیادہ یا کم کرتے ہیں۔ ہو سکتا ہے آپ کبھی گوادر نہ گئے ہوں، پھر بھی آپ کو یقین ہے کہ وہ ساحل پر واقع ہے: نقشے، تصویریں اور وہاں جانے والے لوگوں کے بیانات، سب اس بات کی تائید کرتے ہیں۔ یہ ثبوت نہیں؛ یہ بہت مضبوط شواہد ہیں۔ سائنس بڑی احتیاط سے جمع کیے گئے شواہد پر قائم ہے، اور یہی اس کی طاقت ہے۔
+- **استدلال (reasoning)** اپنے پاس موجود معلومات اور وجوہات کو باہم ملا کر غور کرنے کا عمل ہے۔ حساب کے بنیادی اصول (axioms)، مثلاً ”ہر غیر منفی صحیح عدد کے بعد ایک اور عدد آتا ہے“، خود حساب کے *اندر* ثابت نہیں کیے جاتے، کیونکہ اس کے ثبوت انہی سے شروع ہوتے ہیں۔ انہیں معقول وجوہات کی بنا پر قبول کیا جاتا ہے: وہ ان اعداد کی خصوصیات بیان کرتے ہیں جن سے ہم گنتی کرتے ہیں۔ [۶]
 
-پہلی فہرست کے ہر جملے کا فیصلہ باٹ اور کیلکولیٹر سے کیا جا سکتا ہے۔ دوسری فہرست کے کسی جملے کا نہیں۔ پھر بھی دوسری فہرست ہی پہلی کو اہم بناتی ہے۔ اس کے بغیر معائنہ کار نے صرف ایک عدد دریافت کیا ہے، کوئی غلط کام نہیں۔
+ان سے تین اور الفاظ سامنے آتے ہیں۔ کسی بات کو **پہچاننا (recognise)** یعنی کسی بنیاد پر اسے درست سمجھنے تک پہنچنا۔ آیا وہ بنیاد کافی ہے یا نہیں، یہ **جواز (justification)** کا سوال ہے۔ اور جس چیز کو ہم نے پہچانا ہے، اسے ہم کتنی پوری طرح سمجھتے ہیں، یہ **فہم (comprehension)** کا سوال ہے۔ [۷]
 
-کچھ مفکرین کا جواب ہے کہ ”ظلم غلط ہے“ نہ درست ہے نہ غلط، بلکہ محض ایک شدید احساس ہے جو ہم میں سے زیادہ تر لوگوں میں مشترک ہے۔ یہ ایک سنجیدہ نقطۂ نظر ہے، اور غور کا مستحق ہے۔ مگر غور کریں کہ جب کوئی ہم پر ظلم کرتا ہے تو ہم نہیں کہتے ”اس بارے میں مجھے ایک احساس ہے۔“ ہم کہتے ہیں ”یہ غلط تھا۔“ دوسرے جواب دیتے ہیں کہ ہمارے بولنے کے انداز سے اس بات کا فیصلہ نہیں ہوتا۔ اتنا کہا جا سکتا ہے کہ تقریباً کوئی بھی شخص، اس کا نظریہ کچھ بھی ہو، ظلم اپنے ساتھ ہونے پر اسے محض ایک احساس سمجھنے کو تیار نہیں ہوتا۔ آپ اس بات کو کیسے دیکھتے ہیں؟ [9]
+جہاں ثبوت کی پہنچ نہیں ہوتی، وہاں اکثر دلائل اور وجوہات کی پہنچ ہوتی ہے۔ اس کتابچے میں ”قطعی ثبوت سے ماورا (beyond conclusive proof)“ کا یہی مطلب ہے: معقول وجوہات کی بنا پر پہچانا گیا، اگرچہ کوئی طریقہ اسے ایک بار اور ہمیشہ کے لیے طے نہیں کرتا۔ اس کے ساتھ چار احتیاطیں ضروری ہیں۔ [۸] [۹]
 
-## کیسے، اور کس مقصد کے لیے؟
+- ثبوت نہ ہونے کا مطلب شواہد کا نہ ہونا نہیں۔
+- شواہد کا نہ ہونا کسی دعوے کو درست نہیں بنا دیتا۔
+- کسی دعوے کو غلط ثابت نہ کر سکنا، اس پر یقین کرنے کا معقول جواز نہیں بن جاتا۔
+- کسی بات پر یقین ہونے سے وہ بات درست نہیں ہو جاتی۔ [۱۰]
 
-سائنس ہمیں یہ بتانے میں بے مثال ہے کہ چیزیں کیسے کام کرتی ہیں: بیماری کیسے پھیلتی ہے، پل کیسے کھڑا رہتا ہے، آواز دنیا کے دوسرے سرے تک کیسے پہنچائی جائے۔ یہ ہمارے ذرائع بڑھاتی ہے۔ یہ نہیں بتاتی کہ ہم ان ذرائع سے کیا کریں۔ پیمائش بتا سکتی ہے کہ کتنا دور، کتنی تیزی سے، کتنا زیادہ۔ یہ نہیں بتا سکتی کہ ہمیں کہاں جانا چاہیے، یا کیوں۔
+## سچائی کی اقسام
 
-یہ سائنس کی ناکامی نہیں ہے۔ پیمائش کا مقصد ہی یہ نہیں ہے۔
+”درست“ ایک لفظ ہے، مگر اسے مختلف نوعیت کی باتوں کے لیے استعمال کیا جاتا ہے، اور ایک معنی سے دوسرے معنی میں بے دھیانی سے منتقل ہونے والا استدلال گمراہ کر سکتا ہے۔
 
-ہمارے دور کے پاس کسی بھی پچھلے دور سے زیادہ ذرائع ہیں۔ پھر بھی تنہائی، ناانصافی اور بے سکونی ختم نہیں ہوئیں۔ دیکھیں کہ ان مشکلات میں کیا کچھ شامل ہے: بھروسا، انصاف پسندی، دوسروں کا خیال، مقصد کا احساس۔ ہم ان کے کچھ اثرات گن سکتے ہیں۔ مگر کوئی آلہ یہ نہیں بتاتا کہ یہ اہم کیوں ہیں۔ [10]
+- **ریاضیاتی سچائی۔** ”کوئی سب سے بڑا مفرد عدد نہیں۔“ غیر منفی صحیح اعداد کے لیے یہ بات درست ہے۔
+- **جو کسی مخصوص نظام میں ثابت کیا جا سکے۔** ”یہ ان بنیادی اصولوں سے، ان قواعد کے ذریعے اخذ ہوتا ہے۔“ دوسرے باب نے دکھایا کہ اس کا دائرہ پہلی قسم سے محدود ہے۔
+- **دنیا کے بارے میں ایک سچائی۔** ”گوادر ساحل پر واقع ہے۔“ اسے مشاہدے اور شواہد کے ذریعے پہچانا جاتا ہے۔
+- **استدلال کے ذریعے سامنے آنے والی سچائی، جہاں کوئی تجربہ لاگو نہیں ہوتا۔** ”دوسرے لوگ بھی میری طرح ذہن رکھتے ہیں۔“ ”دنیا پانچ منٹ پہلے ہماری تمام یادوں سمیت وجود میں نہیں آئی۔“ کوئی ان باتوں کو ثابت نہیں کرتا، اور فلسفے کی کلاس سے باہر شاید ہی کوئی ان پر شک کرتا ہو۔ [۱۱]
 
-یہ ایک امکان ہے، جسے امکان ہی کے طور پر پیش کیا جا رہا ہے۔ اگر ہم خود کو صرف اسی بات کو حقیقی سمجھنے کا عادی بنا لیں جس کی تصدیق ہو سکے، تو ممکن ہے ہم انہی چیزوں کو نظر انداز کرنے لگیں جن سے یہ مشکلات وابستہ ہیں۔ [11]
+چھٹا باب اس نوعیت کی سچائی کو بھی سامنے لاتا ہے جس کی بات ایمان کرتا ہے، اور الحق کو بھی۔
 
-## یہ بات کیا نہیں دکھاتی؟
+## ایک قاعدہ، خود اپنے اوپر لاگو
 
-اس سے یہ ثابت نہیں ہوتا کہ سائنس ان مشکلات کی وجہ ہے۔ نہ یہ کہ صرف ایمان ان کا علاج کر دیتا ہے: ہمارا اپنا معاشرہ ایمان سے بھرا ہوا ہے، اور اس میں تنہائی اور ناانصافی بھی ہیں۔ اس سے یہ بھی ظاہر نہیں ہوتا کہ جس چیز کی پیمائش نہیں ہو سکتی وہ لازماً سچ ہے: لوگوں کو بہت سی ایسی باتوں پر یقین ہے جو غلط ہیں۔ یہ صرف اس امکان کی طرف اشارہ کرتا ہے کہ پیمائش، چاہے کتنی ہی اچھی ہو، اپنے آپ میں کافی نہ ہو۔
+> **پہیلی۔** بہت سے لوگ کہتے ہیں: ”صرف وہی بات مانیں جس کی تصدیق کی جا سکے۔“ کیا خود اس قاعدے کی تصدیق کی جا سکتی ہے؟
+>
+> آگے پڑھنے سے پہلے چند منٹ سوچیں۔
 
-## ایک مماثلت، ثبوت نہیں
+قاعدے کو خود اپنے اوپر لاگو کریں، تو ایک مشکل سامنے آتی ہے۔ کس چیز کو اس قاعدے کی تصدیق سمجھا جائے گا؟ یہ اس بات پر منحصر ہے کہ قاعدہ کس نوعیت کا ہے۔ [۱۲]
 
-اب تک ہم ریاضی کے اندر رہے، جہاں کسی بیان کو ٹھیک ٹھیک لکھا جا سکتا ہے۔ (تعارف کی شکلیں I.4 اور I.5 آگے آنے والی بات دکھاتی ہیں۔) گوڈل (Gödel) کا تھیورم (theorem) حساب کے قواعد کے نظاموں کے بارے میں ہے۔ اپنے آپ میں یہ مہربانی یا انصاف کے بارے میں کچھ نہیں کہتا۔ یہ باب ایک مماثلت (analogy) پیش کرتا ہے: ایک جیسی صورت، جو کسی دوسری جگہ نظر آتی ہے۔ اسے دیکھیں، اور خود فیصلہ کریں کہ یہ برقرار رہتی ہے یا نہیں۔ [12]
+- **دنیا کے بارے میں ایک دعویٰ:** ”صرف وہی بات درست ہو سکتی ہے جس کی تصدیق کی جا سکے۔“ تب دنیا کے بارے میں کسی بھی دوسرے دعوے کی طرح اس کی بھی تصدیق درکار ہوگی، اور یہ سمجھنا مشکل ہے کہ کون سا مشاہدہ ایسا کر سکتا ہے۔
+- **علم کے بارے میں ایک دعویٰ:** ”صرف وہی بات مانی جا سکتی ہے جس کی قطعی تصدیق ہو چکی ہو۔“ تب یہ ایک فلسفیانہ موقف ہے، جس کی حمایت مشاہدے کے بجائے استدلال سے کی جاتی ہے، اور یہ پوچھا جا سکتا ہے کہ کیا اس کی اپنی حمایت اسی کے معیار پر پوری اترتی ہے۔
+- عقائد قائم کرنے کے بارے میں **مشورہ۔** مشورے کو اس بنیاد پر پرکھا جاتا ہے کہ وہ ہمارے لیے کتنا مفید ہے، اسے درست یا غلط کہہ کر نہیں جانچا جاتا۔
+- چیزوں کے بارے میں معلوم کرنے کا **ایک طریقہ:** جانچنا، آزمانا، ناپنا اور شواہد طلب کرنا۔ ایک طریقے کے طور پر یہ انسانوں کے بہترین ذرائع میں سے ایک ہے، اور یہ ہر سوال کا فیصلہ کرنے کا دعویٰ نہیں کرتا۔ [۱۳]
 
-ریاضی میں جس ذریعے پر ہم سب سے زیادہ بھروسا کرتے ہیں، یعنی ثبوت، اس کی پہنچ سچائی سے کم ہے۔ زندگی میں جس ذریعے پر ہم سب سے زیادہ بھروسا کرتے ہیں، یعنی پیمائش، اس کی پہنچ ان باتوں سے کم ہے جن کے مطابق ہم زندگی گزارتے ہیں۔ یہی مماثلت ہے۔
+ایک اور قاعدہ ہے جس کے مطابق بہت سے محتاط لوگ اپنی آرا قائم کرتے ہیں: **شواہد کے مطابق یقین کی سطح متعین کریں (believe in proportion to the evidence)۔** یہ کتابچہ بھی اس قاعدے سے اتفاق کرتا ہے۔ یہ اس سوال کو کھلا چھوڑتا ہے جس کے گرد یہ باب گھوم رہا ہے: شواہد اور معقول دلیل کسے سمجھا جائے، اور کیا معقول جواز پر قائم پہچان کے لیے ہمیشہ ثبوت کی سی قطعیت درکار ہے؟ [۱۴] [۱۵]
 
-یہ ایک اور لحاظ سے بھی برقرار رہتی ہے۔ دوسرے باب میں ثبوت سے ماورا بیان محض اس وجہ سے نامعلوم نہیں تھا: یہ دیکھنے کی ایک وجہ تھی کہ وہ درست ہے۔ اسی طرح جو پیمائش سے ماورا (beyond measurement) ہے، وہ محض اس وجہ سے غیر حقیقی یا نامعلوم نہیں۔ ہم میں سے زیادہ تر کو اس بات پر اتنا ہی یقین ہے کہ ظلم غلط ہے جتنا کسی بھی دوسری بات پر۔ بس یہ یقین پیمائش سے نہیں آتا۔ [13] [14]
+ہمارے روزمرہ کے بیشتر علم کی بنیاد ایسے شواہد اور استدلال پر ہے جو قطعی ثبوت تک نہیں پہنچتے: گزشتہ دن کی آپ کی یاد، کسی دوست کا بیان، دوسرے لوگوں کے ذہنوں کی موجودگی، کل سورج کا طلوع ہونا۔ اکثر ہمارے پاس کسی بات کو درست ماننے کی معقول وجوہات ہوتی ہیں، اس کا باقاعدہ منطقی ثبوت (formal proof) نہ ہونے کے باوجود۔ [۱۶]
 
-ایک اہم جگہ پر یہ مماثلت ٹوٹ بھی جاتی ہے۔ گوڈل کے بیان کو ٹھیک ٹھیک لکھا جا سکتا ہے، اور اس کا درست ہونا ایک واضح مفروضے (assumption) سے محتاط استدلال (reasoning) کے ذریعے سامنے آتا ہے۔ زندگی میں لوگ اس بات پر اختلاف کرتے ہیں کہ کیا حقیقی ہے، اور کوئی تھیورم اس کا فیصلہ نہیں کرتا۔ [15] [16]
+## یہ جاننا کہ کچھ موجود ہے، یہ سمجھنا کہ وہ کیا ہے
 
-ہم میں سے بہت سے لوگ اب ایک ہی قاعدے کے مطابق زندگی گزارتے ہیں: صرف اسی بات کو مانیں جس کی تصدیق کی جا سکے۔ کیا یہ قاعدہ اپنی ہی کسوٹی پر پورا اترتا ہے؟
+ایک اور فرق اگلے باب میں اہم ہوگا۔
+
+ایک تھیلے پر چار ہندسوں کے کوڈ والا تالا لگا ہے، اور کوڈ بھول گیا ہے۔ اس سے پہلے کہ کوئی ایک عدد بھی آزمائے، آپ کو پہلے ہی معلوم ہے *کہ* اسے کھولنے کے لیے صرف ایک درست کوڈ ہے۔ آپ کو نہیں معلوم کہ *کون سا*۔ اسی طرح گوادر کے ساحل کی ریت کسی متعین تعداد میں ذرات پر مشتمل ہے۔ آپ جانتے ہیں *کہ* ایسی ایک تعداد ہے۔ کوئی نہیں جانتا کہ وہ *کیا* ہے۔ [۱۷] [۱۸]
+
+یہ پہچاننا کہ کوئی چیز موجود ہے، اس بات کا احاطہ کرنے کے برابر نہیں کہ وہ کیا ہے۔ پہلی بات پر پختہ یقین ہو سکتا ہے، جبکہ دوسری بات ابھی معلوم نہ ہو۔
+
+اگر باقاعدہ منطقی ثبوت ہی معقول جواز والے عقائد تک پہنچنے کا واحد طریقہ نہیں، تو کون سی دوسری بنیادیں ہمیں کسی بات کا درست ہونا پہچاننے دیتی ہیں؟ اور کیا کسی چیز کو پہچاننے سے پہلے اس کا مکمل فہم ضروری ہے؟ [۱۹]
 
 *جوابات کتابچے کے آخر میں ہیں۔*
 
 ## جوابات (جوابات کے صفحے کے لیے)
 
-- پہیلی۔ صرف پیمائش سے ایسا نہیں ہو سکتا۔ پیمائشوں کا ہر سلسلہ ایسے جملے پر ختم ہوتا ہے جو ظلم کے اثرات بتاتا ہے: اس سے تکلیف، خوف اور نقصان پیدا ہوتے ہیں۔ ”ظلم غلط ہے“ تک پہنچنے کے لیے آپ کو اس بارے میں ایک جملہ شامل کرنا ہوگا کہ کیا ہونا چاہیے، مثلاً ”بلاوجہ تکلیف پہنچانا غلط ہے“، اور اس جملے کی خود پیمائش نہیں کی گئی۔ اس کے باوجود تقریباً ہر شخص کو یقین ہے کہ ظلم غلط ہے۔ اصل نکتہ یہ ہے کہ یہ یقین پیمائش سے نہیں آتا۔
+- پہیلی۔ قاعدے کو خود اپنے اوپر لاگو کرنے سے ایک مشکل سامنے آتی ہے: کس چیز سے اس کی تصدیق ہوگی؟ یہ مشکل کتنی سنجیدہ ہے، اس کا انحصار قاعدے کی تشریح پر ہے: دنیا کے بارے میں ایک دعویٰ، علم کے بارے میں ایک دعویٰ، مشورہ، یا ایک طریقہ۔ ایک طریقے کے طور پر یہ بہترین ہے، اور مشورے کے طور پر (”شواہد کے مطابق یقین کی سطح متعین کریں“) یہ معقول ہے۔ پہیلی یہ نہیں دکھاتی کہ تصدیق غلط ہے۔ یہ پوچھتی ہے کہ کیا قطعی ثبوت ہی وہ واحد بنیاد ہے جس پر کسی سچائی کو پہچانا جا سکتا ہے؟ [۲۰] [۲۱]
 
 ---
 
@@ -69,32 +87,37 @@ Status: draft
 
 | # | Place (heading, paragraph) | Type | English | Urdu used | Doubt or options |
 | --- | --- | --- | --- | --- | --- |
-| 1 | 5. جسے ناپا نہیں جا سکتا, block 0 | TERM | measure | ناپنا | Repository provisional spelling; use ناپنا. |
-| 2 | مانیٹر اور ہاتھ, block 1 | MEANING | only one can be measured | صرف ایک کی پیمائش کی جا سکتی ہے | Physical act of holding hands could be measured; source intent is its meaning to patient. Preserve phrasing. |
-| 3 | مانیٹر اور ہاتھ, block 1 | TERM | measure | ناپنا | Repository provisional spelling; use ناپنا. |
-| 4 | وہ باتیں جن پر ہمیں یقین ہے, block 1 | TERM | measure | ناپنا | Repository provisional spelling; use ناپنا. |
-| 5 | وہ باتیں جن پر ہمیں یقین ہے, block 5 | STANDING | on a widely held view | وسیع پیمانے پر تسلیم شدہ نقطۂ نظر | Qualified philosophical view, not theorem. |
-| 6 | وہ باتیں جن پر ہمیں یقین ہے, block 5 | TERM | measure | ناپنا | Repository provisional spelling; use ناپنا. |
-| 7 | وہ باتیں جن پر ہمیں یقین ہے, block 5 | TERM | widely held view | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 8 | وہ باتیں جن پر ہمیں یقین ہے, block 6 | PUZZLE | 1,050 g displayed; about 50 g short | 1,050 گرام؛ تقریباً پچاس گرام | At a proportional 5% over-reading, 1,000/1.05 ≈ 952.38 g; about 47.62 g short. Source rounding preserved. |
-| 9 | وہ باتیں جن پر ہمیں یقین ہے, block 9 | MEANING | neither true nor false | نہ درست ہے نہ غلط | Competing metaethical position stated without dismissing it. |
-| 10 | کیسے، اور کس مقصد کے لیے؟, block 3 | TERM | certify | سند دینا | Repository provisional term; distinguish from تصدیق. |
-| 11 | کیسے، اور کس مقصد کے لیے؟, block 4 | STANDING | offered as a possibility | امکان ہی کے طور پر | Hedge maintained. |
-| 12 | ایک مماثلت، ثبوت نہیں, block 1 | TERM | theorem; analogy | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 13 | ایک مماثلت، ثبوت نہیں, block 3 | STANDING | beyond proof; beyond measurement | ثبوت سے ماورا؛ پیمائش سے ماورا | Source explicitly recalls Chapter 2’s phrase in Chapter 5 despite the prompt’s general restriction. Historical comparison retained; not applied to moral truth. |
-| 14 | ایک مماثلت، ثبوت نہیں, block 3 | TERM | beyond measurement | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
-| 15 | ایک مماثلت، ثبوت نہیں, block 4 | STANDING | parallel breaks | مماثلت ٹوٹ بھی جاتی ہے | Analogy boundary retained. |
-| 16 | ایک مماثلت، ثبوت نہیں, block 4 | TERM | assumption; reasoning | See parenthetical English glosses in text. | Master glossary or NEW explanatory term/name; English supplied at first specialised occurrence. Review spelling and register. |
+| 1 | How did we recognise it?, block 5 | TERM | reasoning; evidence | استدلال؛ شواہد | Approved; distinct from دلیل and ثبوت. Master glossary; distinct from ثبوت. |
+| 2 | How did we recognise it?, block 6 | STANDING | The third does not follow | تیسری بات پہلی دو باتوں سے اخذ نہیں ہوتی | Distinguishes internal unprovability, conditional external proof and evidence-based recognition. |
+| 3 | A method and what it reaches, block 8 | TERM | metal detector | دھات تلاش کرنے والا آلہ | NEW: simple descriptive Urdu with English at first mention. |
+| 4 | A method and what it reaches, block 9 | TERM | way of knowing; measurement | علم حاصل کرنے کا طریقہ؛ ناپنا / پیمائش | Proposed contextual wording. Master glossary; does not restore the removed beyond-measurement argument. |
+| 5 | Proof, evidence and reasons (heading) | TERM | evidence | شواہد | Master glossary; distinct from ثبوت. |
+| 6 | Proof, evidence and reasons, block 12 | TERM | whole number; Reasoning; Evidence | غیر منفی صحیح عدد / اعداد؛ استدلال؛ شواہد | Whole numbers use 0 and positive integers, as in source. Approved; distinct from دلیل and ثبوت. Master glossary; distinct from ثبوت. |
+| 7 | Proof, evidence and reasons, block 13 | TERM | justification | جواز / معقول جواز | NEW to updated manuscript; editorial proposal. |
+| 8 | Proof, evidence and reasons, block 14 | MEANING | no method settles it once and for all | کوئی طریقہ اسے ایک بار اور ہمیشہ کے لیے طے نہیں کرتا | Definition in source is stronger than recognition without requiring conclusive proof; prior editorial concern remains unresolved. |
+| 9 | Proof, evidence and reasons, block 14 | TERM | beyond conclusive proof; conclusive proof | قطعی ثبوت سے ماورا؛ قطعی ثبوت / قطعی تصدیق | Updated source concept, replacing beyond measurement; translation provisional. Distinguish from formal proof and ordinary verification. |
+| 10 | Proof, evidence and reasons, block 15 | TERM | evidence | شواہد | Master glossary; distinct from ثبوت. |
+| 11 | Kinds of truth, block 18 | TERM | whole numbers; reasoning; evidence | غیر منفی صحیح عدد / اعداد؛ استدلال؛ شواہد | Whole numbers use 0 and positive integers, as in source. Approved; distinct from دلیل and ثبوت. Master glossary; distinct from ثبوت. |
+| 12 | A rule applied to itself, block 22 | STANDING | Apply the rule to itself | ایک مشکل سامنے آتی ہے | Difficulty, not decisive refutation; distinction between descriptive, epistemic, advisory and methodological readings. |
+| 13 | A rule applied to itself, block 23 | TERM | conclusively verified; A claim about the world; evidence | قطعی ثبوت / قطعی تصدیق؛ دنیا کے بارے میں دعویٰ؛ علم کے بارے میں دعویٰ؛ مشورہ؛ طریقہ؛ شواہد | Distinguish from formal proof and ordinary verification. NEW: four readings of the verification rule; preserve separate categories. Master glossary; distinct from ثبوت. |
+| 14 | A rule applied to itself, block 24 | TERM | There is a further rule | شواہد کے مطابق یقین کی سطح متعین کریں | Proportional belief preserves the positive role of evidence; Urdu phrasing is a proposed explanatory rendering. |
+| 15 | A rule applied to itself, block 24 | TERM | justified; evidence | جواز / معقول جواز؛ شواہد | NEW to updated manuscript; editorial proposal. Master glossary; distinct from ثبوت. |
+| 16 | A rule applied to itself, block 25 | TERM | conclusive proof; reasoning; evidence | قطعی ثبوت / قطعی تصدیق؛ استدلال؛ شواہد | Distinguish from formal proof and ordinary verification. Approved; distinct from دلیل and ثبوت. Master glossary; distinct from ثبوت. |
+| 17 | Knowing *that*, understanding *what*, block 28 | PUZZLE | four-digit code | چار ہندسوں کا کوڈ | Single valid code is assumed by source; existence vs identification example retained. |
+| 18 | Knowing *that*, understanding *what*, block 28 | TERM | four-digit code | چار ہندسوں کا کوڈ / تالے کا کوڈ | Provisional lock terminology. |
+| 19 | Knowing *that*, understanding *what*, block 30 | TERM | justified | جواز / معقول جواز | NEW to updated manuscript; editorial proposal. |
+| 20 | Answers (for the answers page), block 33 | PUZZLE | The puzzle. Applied to itself | قاعدے کو خود اپنے اوپر لاگو کرنا | Answer retains different kinds of rule and no decisive refutation of verification. |
+| 21 | Answers (for the answers page), block 33 | TERM | conclusive proof; a claim about the world; evidence | قطعی ثبوت / قطعی تصدیق؛ دنیا کے بارے میں دعویٰ؛ علم کے بارے میں دعویٰ؛ مشورہ؛ طریقہ؛ شواہد | Distinguish from formal proof and ordinary verification. NEW: four readings of the verification rule; preserve separate categories. Master glossary; distinct from ثبوت. |
 
 ## Self-check (draft)
 
-1. Yes — source heading count 7; draft 7. Body, lists and tables translated in source order; writer comments and Claims to verify intentionally excluded. Final paragraph-level bilingual proofread pending.
-2. Draft review: standing and hedges preserved; see STANDING rows 5, 11, 13, 15 and MEANING/TONE rows 2, 8, 9.
-3. Draft review: glossary distinctions retained; natural face recognition kept where explicitly used by source. See TERM rows 1, 3, 4, 6, 7, 10, 12, 14, 16.
-4. Exception: source itself recalls beyond proof outside Chapters 2–4; see STANDING rows 5, 11, 13, 15.
-5. Yes — Quran reference sequences compared including ranges (0 references). No Arabic ayah quotation or independent verse translation added; QURAN rows none require scholar review.
-6. Draft check: Scale approximation checked; moral puzzle retained. External numerical claims and dates not independently verified. See relevant notes.
-7. Yes — AI retained, prohibited translated form not used in manuscript.
-8. Yes — no new civilisational comparison or anti-science argument introduced.
-9. Draft review — approved master glossary takes precedence. Provisional terms and recorded choices are listed (TERM rows 1, 3, 4, 6, 7, 10, 12, 14, 16); exhaustive independent glossary audit pending.
-10. Draft review — complex terms glossed in English at their first specialised occurrence where practical; precise Urdu prioritised. Final bilingual proofreading required, not a print-ready sign-off.
+1. Yes — 33 source content blocks mapped in order, including 8 headings and 0 unchanged figure briefs. Editorial HTML comments and Claims to verify omitted intentionally. Label tables and notes are non-print editorial additions.
+2. Draft check — hedges and standing retained; review STANDING/MEANING rows 2, 8, 12 before final approval.
+3. Draft check — approved distinctions retained: پہچان for recognition, جانچنا for checking, تصدیق for verification, ثبوت for proof, استدلال for reasoning, شواہد for evidence. Source face/pattern recognition examples use ordinary Urdu where applicable.
+4. Source explicitly revisits mathematical beyond proof in the philosophical/theological discussion and diagrams; preserve this comparison, not the older chapter restriction.
+5. Yes — 0 Quran reference occurrences, including ranges, match source exactly. No independent ayah translation or Arabic quotation added. QURAN rows none need scholarly review.
+6. Draft check — source numerical values preserved. See PUZZLE rows 17, 20. Arithmetic, where applicable, checked separately; contemporary research bounds and historical claims are not independently fact-checked.
+7. Yes — AI retained; مصنوعی ذہانت not used in printable text.
+8. Yes — no comparison of civilisations, anti-science argument, or removed social argument added.
+9. Draft check — master glossary takes precedence over older repository variants. Provisional/new choices are in TERM rows 1, 3, 4, 5, 6, 7, 9, 10, 11, 13, 14, 15, 16, 18, 19, 21; final independent terminology review pending.
+10. Draft check — English glosses accompany complex terms on introduction where practical. Fluency and meaning reviewed; final professional bilingual proofreading still required.
