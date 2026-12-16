@@ -38,8 +38,8 @@ reading.
 | 2 | The shock | Pillar 1 | In mathematics truth is larger than proof (proven). We recognise Gödel's statement as true, given an assumption about the rules | "This statement cannot be proved" | How did we recognise it, and on what did that rest? |
 | 3 | Seeing from outside | Pillar 2 | Such a system cannot prove its own consistency; trust in it is placed from outside, for reasons | A notice on a wall: "Every notice on this wall is true." | Could a faster machine make that unnecessary? |
 | 4 | Can AI escape? | Closes the escape route | The limits bind machines too; limits of time and limits of method are different | Can there be a perfect checker? | Is the reach of a method the reach of truth? |
-| 5 | A method and its limits | The bridge | Truth vs methods; proof, evidence and reasons; the kinds of truth; the four readings of the verification rule; knowing *that* vs understanding *what* | Can "believe only what can be verified" be verified? | Is anything true that no human mind could understand? |
-| 6 | The turn | Step E argued; step F, the step faith takes | Three propositions kept apart; recognised, not comprehended; both readings | The number nobody will ever write | |
+| 5 | A method and its limits | The bridge | Truth vs methods; proof, evidence and reasons; the kinds of truth; what kind of rule the verification principle is (a difficulty, not a refutation); believe in proportion to the evidence; knowing *that* vs understanding *what* | Can "believe only what can be verified" be verified? | Is anything true that no human mind could understand? |
+| 6 | The turn | Step E argued; step F, the step faith takes | Four questions kept apart; the limits of comprehension (three strengths) are not the reason for recognition; recognition through signs (look, examine, ask for grounds, ask again: 10:101, 29:20, 3:190 to 3:191, 6:75 to 6:79, 27:64, 2:260); recognised, not comprehended; both readings | The number nobody will ever write | |
 | 7 | Open questions | Close | What was shown and what was not; no verdict; questions to carry | | |
 
 ## How the argument is built
@@ -51,7 +51,7 @@ reading.
 | C | Such a system cannot prove its own consistency, and no machine escapes B | Proven (Gödel's second theorem; Turing), always stated with its conditions |
 | D | The limits of a method are not necessarily the limits of truth; conclusive proof is not the only basis for recognising truth | Argued, in ch5. Mathematics gives one proven instance; the rest is argued on its own terms, not inferred from Gödel |
 | E | (1) Our understanding is limited. (2) Some truths may be permanently beyond human comprehension | (1) widely agreed. (2) "may never" is well supported; "could not possibly" is a philosophical position. Neither is a theorem. Argued in ch6 |
-| F | This could point to a Creator, recognised but not comprehended | A step of faith, stated as such in ch6, with the naturalist reading beside it. An invitation. Never presented as proof |
+| F | Signs could point to a Creator, recognised but not comprehended. The turn rests on what is observed and understood, not on what is not | A step of faith, stated as such in ch6, with the naturalist reading beside it. An invitation. Never presented as proof |
 
 ## Wording rule
 

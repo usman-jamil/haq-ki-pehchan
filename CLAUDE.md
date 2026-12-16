@@ -28,7 +28,13 @@ before changing anything.
 
 1. **Never overclaim.** P vs NP is unproven. Gödel's theorems do not prove
    the existence of Allah; they show that truth is larger than proof. Say so
-   plainly in the text.
+   plainly. General disclaimers (not a proof of Allah, not against
+   science, both readings start from the same facts, the reader decides)
+   are stated in the preface and the introduction only; the chapters keep
+   only the qualifications their accuracy needs (P vs NP unresolved, the
+   conditions on Gödel's and Turing's results, consistency vs soundness,
+   the standing of each step). Decided 16 December 2026
+   (`notes/reviews/revision-proposal-2026-12b.md`).
 2. **Analogy is analogy.** Links between mathematics and faith (fitra, iman
    bil-ghayb) are presented as parallels, never as derivations.
 3. **No mention of the West, and no comparison between civilisations.**
@@ -117,8 +123,9 @@ before changing anything.
   the two questions and how firm each step will be, without giving away
   the results. The heritage chapter is removed.
 - Chapter 5 is "A method and its limits", the philosophical bridge: truth
-  and methods; proof, evidence and reasons; the four readings of the
-  verification rule; knowing *that* and understanding *what*. Decided 16
+  and methods; proof, evidence and reasons; what kind of rule the
+  verification principle is (a difficulty, not a refutation); knowing
+  *that* and understanding *what*. Decided 16
   December 2026; it replaced "What cannot be measured".
 - The preface leans, implicitly, towards a higher truth (Allah): the
   title word حق is also al-Haqq, a name of Allah, and the preface says so
