@@ -5,8 +5,7 @@ mosaic. The tesserae are small and follow the light and the rock, so the
 mountain reads as real and the mosaic stays in the background. A lone
 explorer, very small and drawn as a real person, not a cartoon, stands on a
 boulder at Concordia and looks up at it. Title and subtitle at the top; at the
-foot, in Urdu, a two-sentence note: the words were written by AI, the thinking
-behind them is the author's. No buildings, no religious symbols.
+foot, in Urdu, the author's name. No buildings, no religious symbols.
 
 The scene is computed, not drawn by hand: each layer (sky, K2, the flanking
 peaks, the glacier, the moraine) has a colour function, and the layer is cut
@@ -321,14 +320,12 @@ o.append(f'<text x="{W / 2}" y="150" text-anchor="middle" direction="rtl" font-s
 o.append(line(330, 210, 470, 210, stroke=tint(SAFF, .7), sw=2.4))
 o.append(f'<text x="{W / 2}" y="270" text-anchor="middle" direction="rtl" font-size="28" fill="{tint(SAFF, .22)}" {URDU}>{SUB1}</text>')
 
-# ---- the note on who wrote the booklet ----------------------------------------------------------------------
-NOTE = ['اس کتابچے کے الفاظ AI نے لکھے ہیں۔',
-        'ان الفاظ کے پیچھے فکر محمد عثمان جمیل بھٹی کی ہے۔']
+# ---- the author's name --------------------------------------------------------------------------------------
+AUTHOR = 'محمد عثمان جمیل بھٹی'
 o.append(rect(0, NB, W, H - NB, INK, stroke='none', sw=0))
 o.append(line(330, NB, 470, NB, stroke=tint(SAFF, .7), sw=2))
-for k, t in enumerate(NOTE):
-    o.append(f'<text x="{W / 2}" y="{NB + 40 + k * 38}" text-anchor="middle" direction="rtl" unicode-bidi="embed" '
-             f'font-size="20" fill="{tint(SAFF, .18)}" {URDU}>{t}</text>')
+o.append(f'<text x="{W / 2}" y="{NB + 64}" text-anchor="middle" direction="rtl" unicode-bidi="embed" '
+         f'font-size="26" fill="{tint(SAFF, .18)}" {URDU}>{AUTHOR}</text>')
 
 o.insert(0, '<defs>' + ''.join(DEFS) + '</defs>' + rect(-5, -5, W + 10, H + 10, INK, stroke='none', sw=0))
 open(OUT + '/cover.svg', 'w').write(svg(W, H, ''.join(o)))
