@@ -95,7 +95,7 @@ rule 11), so the page estimate counts only the diagrams that stay.
 
 | Part | English words, at most | Rough printed Urdu pages |
 | --- | --- | --- |
-| Front matter (title, dedication, how it was written) | 200 | 4 |
+| Front matter (title, dedication) | 200 | 4 |
 | Preface | 700 | 3 |
 | Introduction | 1,100 | 5 |
 | Chapter 1, with the map and the distance chart | 1,400 | 8 |
