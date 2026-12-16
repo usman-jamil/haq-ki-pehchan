@@ -228,19 +228,12 @@ One more thing the picture hides. "Whatever is proved is true" holds
 only if the rules never prove anything false. Keep that in mind; the next
 chapter is about it.
 
-## What Gödel did not say
+## The first case of the title's question
 
-Results this surprising are easy to stretch. Three warnings:
-
-- It does **not** say that everything is uncertain. Most of mathematics is
-  proved, and those proofs stand.
-- It does **not** say these truths are beyond our understanding. You have
-  just seen why one of them is true, *given* that the rules never prove
-  anything false. You recognised it by reasoning about the rules from
-  outside, not by a proof inside them.
-- It does **not** prove anything about God. It says one precise thing:
-  in mathematics, truth is larger than what any one set of rules can
-  prove.
+None of this makes mathematics uncertain: most of it is proved, and those
+proofs stand. Nor are these truths beyond understanding. You have just
+seen why one of them is true, by reasoning about the rules from outside,
+not by a proof inside them.
 
 So here is the first case of the title's question. You recognised a
 truth that the rules could not prove. But that recognition rested on

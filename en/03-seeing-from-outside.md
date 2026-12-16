@@ -97,11 +97,9 @@ Could we write the assumption in as a new rule? We could. But then we
 have a new, larger system, and Gödel's second theorem applies to it too.
 To be sure of it, we would have to step outside again.
 
-This holds for anyone or anything that reasons by fixed rules, whether a
-person working with pencil and paper or a machine. This booklet does not
-claim that people can always step outside, or that machines never can. It
-claims only this: no system of this kind can prove, from inside, that it
-is free of contradiction.
+This holds for anyone or anything that reasons by fixed rules, with
+pencil and paper or by machine: no system of this kind can prove, from
+inside, that it is free of contradiction.
 
 ## A notice on a wall
 
@@ -111,10 +109,7 @@ is free of contradiction.
 > Hint: picture two walls. On the first, every notice is true. On the
 > second, some notices are false. Could this notice hang on both?
 
-## What this does not say
-
-Try to make the picture complete from inside, and something is always
-left outside.
+## Trusting the rules
 
 None of this says mathematics is unreliable. Arithmetic works, and
 mathematicians have strong reasons to trust it: its axioms say plain
@@ -129,15 +124,12 @@ trusting the rules from outside. That recognition is exactly as firm as
 our reasons for the trust. For the rules of ordinary arithmetic those
 reasons are very strong. For some far larger systems that mathematicians
 use, nobody can be as sure, and so nobody can be as sure of their Gödel
-statements either. Recognition here rests on reasons. It is not proof,
-and it is not nothing.
+statements either. The reasoning from outside is a proof of its own, but
+a proof that starts from trust in the rules, and that trust rests on
+reasons.
 
-## Back to the three layers
-
-In chapter 1 we said: whatever checks out is true. For proofs, that
-holds only if the rules never prove anything false, and the rules of
-arithmetic cannot prove that about themselves. We rely on it from
-outside.
+In the picture of the three layers, this is the border between
+"checked" and "true".
 
 > **Figure 3.1 (diagram, half page).** The bridge:
 > `en/figures/ch3-bridge.svg`. The three layers again. The border of

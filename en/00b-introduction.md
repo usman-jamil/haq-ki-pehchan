@@ -17,7 +17,10 @@ by one paragraph.
 Wording rule 6: the three "beyond" phrases are named once, each tied to
 its chapter and its standing.
 
-Quran by reference only: 17:36 (F74), 29:20 (F75).
+Second brief (notes/reviews/revision-proposal-2026-12b.md): the general
+disclaimers are consolidated here in one paragraph; the chapters keep only
+the qualifications their accuracy needs. 17:36 (F74) and 29:20 (F75)
+moved to chapter 6, so the introduction cites no ayah.
 -->
 
 ## The question
@@ -89,12 +92,15 @@ Each chapter has one idea and one puzzle. Try the puzzle before you read
 on; the answers are at the back. Look for flaws, especially in the
 arguments, and talk about them with others.
 
-The Quran asks its readers not to follow what they have no knowledge of
-(Quran 17:36), and to travel and see how creation began (Quran 29:20).
-Bring the same care to this booklet, including to what it says.
+Four things hold throughout, so the chapters need not keep saying them.
+No theorem in this booklet proves or disproves the existence of Allah,
+and no theological reading is offered as a theorem. Nothing here argues
+against science or evidence. Where believers and others read the same
+facts differently, both readings start from those facts, and mathematics
+does not choose between them. And the ayat cited are never steps in an
+argument; they show how the Islamic tradition itself speaks.
 
-The author is a believer, and the preface says so. The argument is laid
-out so that you can judge every step yourself, and the booklet ends with
+The author is a believer, and the preface says so. The booklet ends with
 questions, not a verdict. Let us begin with a puzzle.
 
 ## Claims to verify

@@ -141,12 +141,11 @@ None of this makes AI small. It searches faster than any person, spots
 patterns nobody had noticed, and has already helped mathematicians settle
 problems that stood open for decades.
 
-## Back to the three layers
+## A method and its reach
 
 In the picture of the three layers (figure 2.1), AI finds more of what
-can be found, and faster. But what the rules can prove is fixed by the
-rules, not by the speed of whoever searches. AI can extend our search; it
-cannot close the gap between truth and proof.
+can be found, and faster; what the rules can prove stays fixed by the
+rules.
 
 Look at what the last three chapters have shown. Proof is a method, and
 it has a limit. Computing is a method, and it has a limit. In each case
