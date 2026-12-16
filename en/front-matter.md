@@ -24,7 +24,7 @@ convictions that gave it a reason to exist.
 
 He set the direction; Claude did the writing. They worked through it
 together, a chapter at a time, and he read, questioned and corrected each
-draft before it went further. The illustrations were also made with
+draft before it went further. The diagrams were also made with
 Claude. The preface is written in his voice, from his own account.
 
 He is sharing it freely, in the hope that it starts honest conversations.

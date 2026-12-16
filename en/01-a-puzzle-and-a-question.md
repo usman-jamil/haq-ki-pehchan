@@ -10,8 +10,8 @@ unproven and the text says so; nothing later rests on it.
 Illustrations were taken out of the chapters on 14 December 2026, at
 the author's request, until the text is complete; the files stay in
 en/illustrations/ and en/figures/ (see notes/illustrations.md). The
-booklet's seven summary diagrams are in the introduction. Figures 1.2
-and 1.3 stay: the puzzle needs the map and the distance chart.
+booklet's diagrams sit in the chapters they explain (revision of 16
+December 2026). Figures 1.2 and 1.3 stay: the puzzle needs the map and the distance chart.
 -->
 
 A salesman lives in Lahore. His company wants him to visit seven other
@@ -40,9 +40,8 @@ to Lahore, and is shorter than **3,400 km** in total.
 Take a pencil. Draw on the map, add up the numbers, try again. Take your
 time.
 
-Done? If you did not find one, do not worry: that is the point. Notice
-how you worked. You tried one order, added it up, changed two cities
-round, added it up again. Perhaps you spotted a pattern that helped. Even
+Done? If you did not find one, do not worry: that is the point. You
+tried one order, added it up, swapped two cities, added it up again. Even
 with eight cities it takes a while.
 
 ## Now check this one
@@ -87,10 +86,10 @@ Add a sixth city: each of the 12 routes has five legs to slot it into, so
 So with eight cities there are 2,520 different routes. With patience you
 could try them all.
 
-Checking does not grow like this. To check your friend's eight-city route
-you added eight numbers. For twenty cities you would add twenty numbers,
-and for thirty cities, thirty. The work of checking grows gently, one
-addition for each city. The work of trying every route explodes.
+Checking does not grow like this. For eight cities you added eight
+numbers; for thirty cities you would add thirty. The work of checking
+grows gently, one addition for each city. The work of trying every route
+explodes.
 
 With twenty cities there are about sixty thousand million million. A
 computer that checks a billion routes every second would need about two
@@ -99,8 +98,7 @@ years to try them all.
 With thirty cities, the same computer would need about ten thousand times
 the age of the universe.
 
-That does not mean the salesman is stuck. People are clever, and so are the
-methods they program into computers. Clever methods have found the
+That does not mean the salesman is stuck. Clever methods have found the
 shortest route through tens of thousands of points. But nobody knows a
 method that is sure to be fast for *every* map, however the cities are
 scattered. And nobody has proved that no such method exists.
@@ -118,9 +116,12 @@ false that a route under 3,400 km exists. The answer did not wait for you
 to find it or to check it.
 
 Now ask a different question about your friend's route: is it the
-*shortest* possible? That too is simply true or false. But checking it is
-not quick at all. Adding up eight numbers tells you nothing about the 2,519
-other routes.
+*shortest* possible? That too is simply true or false. But adding up eight
+numbers tells you nothing about the 2,519 other routes, and nobody knows a
+quick way to check that a route is the shortest. So "is this route under
+3,500 km?" and "is this the shortest route?" are different questions.
+(On this map they happen to meet: the one route under 3,400 km is also
+the shortest. With a different limit, they need not.)
 
 The same three things appear with plain numbers. Is 1,001 a prime number,
 or can it be split into smaller whole numbers multiplied together?
@@ -132,9 +133,9 @@ or can it be split into smaller whole numbers multiplied together?
 - **What is true.** 1,001 was 7 × 11 × 13 before anyone divided anything.
 
 So what we can find, what we can check and what is true are linked.
-Whatever you find, you can check. Whatever checks out is true. But they
-are not the same thing, and the distances between them are what this
-booklet is about.
+Whatever you find, you can check. Whatever checks out, if the checking
+was done correctly, is true. But they are not the same thing, and the
+distances between them are what this booklet is about.
 
 ## The question has a name
 
@@ -148,9 +149,8 @@ checking a route did, one addition per city, and not explosively, the
 way trying every route did. They call **P** the problems whose answers
 can be *found* quickly, and **NP** the problems whose answers can be
 *checked* quickly. Anything you can find quickly, you can also check
-quickly: if you can quickly find out whether a route under 3,400 km
-exists, you do not need your friend's route at all. So every P problem is
-also an NP problem. NP contains P.
+quickly: given a claimed answer, just find the answer yourself and
+compare. So every P problem is also an NP problem. NP contains P.
 
 But "contains" does not have to mean "is bigger than". Everyone who lives
 in Lahore lives in Punjab. We know Punjab is bigger than Lahore because we
@@ -170,7 +170,7 @@ minutes ago. Yet nobody, not the best mathematicians and not the
 fastest computers, has been able to prove it. Belief is not proof.
 
 So the question stays open, and nothing later in this booklet rests on it.
-It is a doorway, not a foundation. But it opens onto a larger question.
+But it opens onto a larger question.
 Finding a route was slow and checking one was quick. Behind both stood a
 third thing: what is true, whether or not anyone has found it or checked
 it. How do we come to know what is true? That is the question that runs
@@ -191,6 +191,11 @@ and it is far more surprising.
 - Now check this one. Your friend is right: 310 + 380 + 370 + 470 + 730 +
   690 + 140 + 380 = 3,470 km, which is under 3,500 km. But it is not the
   shortest route.
+- A note on P and NP. Strictly, P and NP are defined for yes-or-no
+  questions, such as "is there a route under 3,400 km?". NP means that
+  when the answer is yes, there is something (here, the route itself)
+  that lets you check the yes quickly. Finding the route and answering the
+  yes-or-no question turn out to be equally hard for this problem.
 
 ## Claims to verify
 

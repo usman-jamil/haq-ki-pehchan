@@ -25,7 +25,10 @@ limits?).
 Illustrations were taken out of the chapters on 14 December 2026, at
 the author's request, until the text is complete; the files stay in
 en/illustrations/ and en/figures/ (see notes/illustrations.md). The
-booklet's seven summary diagrams are in the introduction.
+booklet's diagrams sit in the chapters they explain: figure 3.1, the
+bridge (was I.3 in the introduction). Gödel's second theorem is always
+stated with its conditions: such a system cannot prove its own
+consistency (13.4 of notes/reviews/revision-proposal-2026-12.md).
 -->
 
 ## Who vouches for the rules?
@@ -39,8 +42,7 @@ shown that the rules of arithmetic can speak about their own proofs.
 Surely they can also prove one simple thing about themselves: "we never
 contradict ourselves."
 
-In the same paper of 1931, Gödel stated that they cannot, with an outline
-of the proof. This is his
+In the same paper of 1931, Gödel stated that they cannot. This is his
 **second theorem**: if a system of rules can be checked step by step, is
 free of contradiction and is rich enough for ordinary arithmetic, it
 cannot prove that it is free of contradiction.
@@ -71,7 +73,9 @@ And never contradicting yourself is the least that rules can promise.
 the smaller promise about themselves, they cannot prove the larger one
 either.
 
-Describing yourself is not the same as vouching for yourself.
+For rules of this kind, describing themselves is not the same as
+vouching for their own consistency, that is, their freedom from
+contradiction.
 
 ## A clock cannot check itself
 
@@ -79,27 +83,15 @@ A wall clock cannot tell you whether it is right. Whatever it shows about
 itself is just another reading of the same clock. To check it, you need
 something outside it: another clock, or the time announced on the radio.
 
-Everyday life is full of the same pattern.
+A man who tells you "I always tell the truth" is in the same position: a
+liar would say the same words. These are only likenesses. The theorem
+itself is about one thing, a system proving its own freedom from
+contradiction. With a clock it is obvious. With the rules of mathematics,
+which can talk about themselves, it was not obvious at all.
 
-- A man tells you, "I always tell the truth." A truthful man would say
-  those words, and so would a liar. The words alone cannot tell you which
-  one you are talking to.
-- A student marks her own exam and gives herself full marks. The marks
-  may even be right. But nobody, including the student, learns from them
-  whether they are right. For that, someone else has to read the paper.
-
-You have already met this in chapter 2. The little game could never
-write 10, and that was true, but the game could not say so. We saw it
-from outside.
-
-With a clock or an exam this is obvious. With the rules of mathematics it
-was not obvious at all. The rules can talk about themselves, yet they
-still cannot vouch for themselves.
-
-So how did we see, in chapter 2, that Gödel's statement is true? We stood
-outside the rules and assumed that they never prove anything false. From
-inside, the rules could not prove the statement. From outside, given that
-assumption, its truth was plain.
+So how did we see, in chapter 2, that Gödel's statement is true? As with
+the little game, we stood outside the rules and assumed that they never
+prove anything false. Given that assumption, its truth was plain.
 
 Could we write the assumption in as a new rule? We could. But then we
 have a new, larger system, and Gödel's second theorem applies to it too.
@@ -108,7 +100,8 @@ To be sure of it, we would have to step outside again.
 This holds for anyone or anything that reasons by fixed rules, whether a
 person working with pencil and paper or a machine. This booklet does not
 claim that people can always step outside, or that machines never can. It
-claims only this: from inside, no such system can fully certify itself.
+claims only this: no system of this kind can prove, from inside, that it
+is free of contradiction.
 
 ## A notice on a wall
 
@@ -124,22 +117,39 @@ Try to make the picture complete from inside, and something is always
 left outside.
 
 None of this says mathematics is unreliable. Arithmetic works, and
-mathematicians have strong reasons to trust it. Its freedom from
+mathematicians have strong reasons to trust it: its axioms say plain
+things about the whole numbers we all know, and it has been used for
+centuries without a contradiction turning up. Its freedom from
 contradiction can even be proved, but only by stepping outside it, with
 other rules, which then face the same question. The point is narrower: the
 trust never comes from the rules vouching for themselves.
 
+This matters for chapter 2. We recognised Gödel's statement as true by
+trusting the rules from outside. That recognition is exactly as firm as
+our reasons for the trust. For the rules of ordinary arithmetic those
+reasons are very strong. For some far larger systems that mathematicians
+use, nobody can be as sure, and so nobody can be as sure of their Gödel
+statements either. Recognition here rests on reasons. It is not proof,
+and it is not nothing.
+
 ## Back to the three layers
 
-In chapter 1 we said: whatever checks out is true. For the rules of
-arithmetic, if they are free of contradiction, that sentence is one they
-cannot prove about themselves. We rely on it from outside: this is the
-bridge drawn in figure I.3 of the introduction. That is a
-limit of proof, not of understanding.
+In chapter 1 we said: whatever checks out is true. For proofs, that
+holds only if the rules never prove anything false, and the rules of
+arithmetic cannot prove that about themselves. We rely on it from
+outside.
+
+> **Figure 3.1 (diagram, half page).** The bridge:
+> `en/figures/ch3-bridge.svg`. The three layers again. The border of
+> "checked", where it meets "true", is marked: "Whatever checks out is
+> true. This border cannot be proved from inside the rules." An eye
+> outside all the layers looks at it: "Assumed from outside."
+
+That is a limit of proof, not of understanding.
 
 Today many people hope that AI, given enough speed and data, will one day
-settle every question. But a computer also works by rules, only very fast.
-Can a machine get past these limits?
+settle every question. A computer also works by rules, only very fast.
+Could a fast enough machine make this trust from outside unnecessary?
 
 *Answers are at the back of the booklet.*
 

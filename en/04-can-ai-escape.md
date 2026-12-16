@@ -7,7 +7,7 @@ Role in the argument: closes the escape route (step C in OUTLINE.md,
 second half). The limits of chapters 2 and 3 are not a weakness that a
 faster machine will fix: they bind machines too. Proven (Turing 1936,
 with Gödel). Wording rule: "beyond proof" only. Never "beyond
-comprehension", and leave "beyond measurement" to chapter 5.
+comprehension", and leave "beyond conclusive proof" to chapter 5.
 
 Rule 10: AI is a tool people build to pursue their own goals. The chapter
 claims only that AI does not escape these limits. It says nothing either
@@ -19,12 +19,12 @@ answers every case correctly; individual cases can still be settled. Say
 so in the text.
 
 Picks up from chapter 3 ("Can a machine get past these limits?") and
-hands over to chapter 5 (life outside mathematics).
+hands over to chapter 5 (is the reach of a method the reach of truth?).
 
 Illustrations were taken out of the chapters on 14 December 2026, at
 the author's request, until the text is complete; the files stay in
 en/illustrations/ and en/figures/ (see notes/illustrations.md). The
-booklet's seven summary diagrams are in the introduction.
+booklet's diagrams sit in the chapters they explain.
 -->
 
 ## Still working, or stuck?
@@ -46,9 +46,8 @@ in a loop for ever. Here are three tiny programs.
   odd, multiply it by 3 and add 1. Stop when you reach 1."
 
 Try program C with 6: 6, 3, 10, 5, 16, 8, 4, 2, 1. It stops after eight
-steps. Try it with 7: 7, 22, 11, 34, 17, 52, 26, 13, 40, 20, 10, 5, 16, 8,
-4, 2, 1. It stops too. Start at 27 and it wanders for 111 steps, climbing
-as high as 9,232, before it comes down to 1.
+steps. Start at 27 and it wanders for 111 steps, climbing as high as
+9,232, before it comes down to 1.
 
 Does program C stop for *every* starting number? Nobody knows.
 Computers have tried every starting number up to more than two thousand
@@ -108,13 +107,11 @@ proved is that no single method settles them all.
 
 ## Two kinds of limit
 
-Chapter 1 met a different kind of limit. For thirty cities, trying every
-route would take a fast computer far longer than the age of the universe.
-But the list of routes is finite. A faster machine gets further down it.
-For twenty cities, a computer that checks a billion routes a second needs
-about two years; one a thousand times faster needs less than a day. And a
-cleverer method might one day cut the list short. That limit is about
-time.
+Chapter 1 met a different kind of limit. The list of routes is long but
+finite. For twenty cities, a computer that checks a billion routes a
+second needs about two years; one a thousand times faster needs less than
+a day. A cleverer method might one day cut the list short. That limit is
+about time.
 
 Turing's limit is not about time. Give the checker a faster machine, more
 memory, a thousand years: Ulta still defeats it. There is no method to
@@ -126,8 +123,9 @@ AI is a tool that people build to pursue their own goals. However it was
 trained, an AI runs as a program on a computer. Its instructions may be
 vast, they may have been shaped by learning from data, and they may even
 include chance, like the toss of a coin. It is still a step-by-step
-procedure of the kind Turing described, and even a program that tosses
-coins can be imitated by one that does not.
+procedure of the kind Turing described. Even chance does not take it
+outside: anything a coin-tossing program can settle reliably, a program
+without coins can settle too, though perhaps far more slowly.
 
 So both kinds of limit bind it. Speed helps with the first kind. Nothing
 helps with the second. An AI may be right about a great many programs,
@@ -139,23 +137,22 @@ Do human minds escape these limits? That is a different question, and
 this booklet leaves it open. The claim here is only about machines: a
 faster machine is still a machine.
 
-## What AI does do
-
-None of this makes AI small. It searches faster than any person and
-spots patterns nobody had noticed. It has already helped mathematicians
-settle problems that stood open for decades. What we know
-is growing quickly.
+None of this makes AI small. It searches faster than any person, spots
+patterns nobody had noticed, and has already helped mathematicians settle
+problems that stood open for decades.
 
 ## Back to the three layers
 
-In the picture of the three layers (figure I.1), AI finds more of what can be found,
-and faster. But what the rules can prove is fixed by the
+In the picture of the three layers (figure 2.1), AI finds more of what
+can be found, and faster. But what the rules can prove is fixed by the
 rules, not by the speed of whoever searches. AI can extend our search; it
 cannot close the gap between truth and proof.
 
-So far every limit has been inside mathematics, where a statement can at
-least be written down exactly. Most of what matters in a life cannot be
-written down that way at all. What happens to truth there?
+Look at what the last three chapters have shown. Proof is a method, and
+it has a limit. Computing is a method, and it has a limit. In each case
+the truth went on past the place where the method stopped. So far every
+example has been inside mathematics. Outside it, is the reach of a method
+the reach of truth?
 
 *Answers are at the back of the booklet.*
 
