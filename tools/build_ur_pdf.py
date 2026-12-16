@@ -190,7 +190,13 @@ def front_matter():
 
 
 CSS = """
-@page { size: A5; margin: 15mm 14mm 17mm 14mm; }
+@page { size: A5; margin: 15mm 12mm 17mm 12mm; }
+/* Nastaliq glyphs reach about 1 mm past the line box, at the start of a
+   line (right) and its end (left), and Chrome clips them when printing.
+   Pad every text block by 2 mm on both sides; the page margins above are
+   2 mm narrower, so the text column keeps its width. */
+p, h1, h2, h3, li, blockquote, figcaption, td, th, .dedication, .cover {
+    padding-left: 2mm; padding-right: 2mm; }
 @page front { margin: 0; }
 .frontcover { page: front; width: 150mm; height: 209.5mm; margin: 0 -1mm;
               overflow: hidden; }
