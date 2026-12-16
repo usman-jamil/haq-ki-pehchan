@@ -1,19 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 492" width="600" height="492" font-family="Noto Sans, Helvetica, Arial, sans-serif">
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 492" width="600" height="492" font-family="Noto Naskh Arabic, Noto Sans Arabic, Noto Sans, sans-serif" xml:lang="ur">
 <rect width="600" height="492" fill="#FBF6EC"/>
-<rect x="170" y="20" width="260" height="50" rx="10" fill="#E3E6EE" stroke="#1E2A44" stroke-width="2"/><text x="300.0" y="51.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44">Ulta reads a program</text>
+<rect x="170" y="20" width="260" height="50" rx="10" fill="#E3E6EE" stroke="#1E2A44" stroke-width="2"/><text x="300.0" y="51.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">اُلٹا ایک پروگرام پڑھتا ہے</text>
 <line x1="300" y1="70" x2="300" y2="96" stroke="#1E2A44" stroke-width="2"/><polygon points="294,94 306,94 300,104" fill="#1E2A44"/>
-<rect x="110" y="104" width="380" height="72" rx="10" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/><text x="300.0" y="135.0" text-anchor="middle" font-size="17" fill="#1E2A44">Ulta asks the checker: “Will this</text><text x="300.0" y="157.0" text-anchor="middle" font-size="17" fill="#1E2A44">program finish if it reads its own text?”</text>
+<rect x="110" y="104" width="380" height="72" rx="10" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/><text x="300.0" y="135.0" text-anchor="middle" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">اُلٹا جانچنے والے سے پوچھتا ہے: ”کیا یہ</text><text x="300.0" y="157.0" text-anchor="middle" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">پروگرام اپنا متن پڑھ کر مکمل ہوگا؟“</text>
 <line x1="230" y1="176" x2="150" y2="228" stroke="#1E2A44" stroke-width="2"/><polygon points="144,226 156,226 150,236" fill="#1E2A44"/>
 <line x1="370" y1="176" x2="450" y2="228" stroke="#1E2A44" stroke-width="2"/><polygon points="444,226 456,226 450,236" fill="#1E2A44"/>
-<rect x="30" y="236" width="240" height="50" rx="10" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/><text x="150.0" y="267.0" text-anchor="middle" font-size="17" fill="#1E2A44">Checker: “it finishes”</text>
-<rect x="330" y="236" width="240" height="50" rx="10" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/><text x="450.0" y="267.0" text-anchor="middle" font-size="17" fill="#1E2A44">Checker: “it never finishes”</text>
+<rect x="30" y="236" width="240" height="50" rx="10" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/><text x="150.0" y="267.0" text-anchor="middle" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">جانچنے والا: ”یہ مکمل ہوتا ہے“</text>
+<rect x="330" y="236" width="240" height="50" rx="10" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/><text x="450.0" y="267.0" text-anchor="middle" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">جانچنے والا: ”یہ کبھی مکمل نہیں ہوتا“</text>
 <line x1="150" y1="286" x2="150" y2="312" stroke="#1E2A44" stroke-width="2"/><polygon points="144,310 156,310 150,320" fill="#1E2A44"/>
 <line x1="450" y1="286" x2="450" y2="312" stroke="#1E2A44" stroke-width="2"/><polygon points="444,310 456,310 450,320" fill="#1E2A44"/>
-<rect x="30" y="320" width="240" height="66" rx="10" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/><text x="150.0" y="348.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44">Ulta loops</text><text x="150.0" y="370.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44">for ever</text>
+<rect x="30" y="320" width="240" height="66" rx="10" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/><text x="150.0" y="348.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">اُلٹا چکر میں گھومتا ہے</text><text x="150.0" y="370.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">ہمیشہ کے لیے</text>
 <path d="M82.0,335.7 A20,20 0 1 1 62.0,335.7" fill="none" stroke="#1E2A44" stroke-width="3"/><polygon points="75.0,332.7 87.0,326.7 85.0,340.7" fill="#1E2A44"/>
-<rect x="330" y="320" width="240" height="66" rx="10" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/><text x="450.0" y="348.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44">Ulta stops</text><text x="450.0" y="370.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44">at once</text>
+<rect x="330" y="320" width="240" height="66" rx="10" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/><text x="450.0" y="348.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">اُلٹا رک جاتا ہے</text><text x="450.0" y="370.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">فوراً</text>
 <polygon points="390.5,360.7 379.7,371.5 364.3,371.5 353.5,360.7 353.5,345.3 364.3,334.5 379.7,334.5 390.5,345.3" fill="#FBF6EC" stroke="#1E2A44" stroke-width="3"/><rect x="361" y="350" width="22" height="6" fill="#1E2A44"/>
 <rect x="30" y="412" width="540" height="62" rx="10" fill="#E3E6EE" stroke="#1E2A44" stroke-width="2"/>
-<text x="300.0" y="438.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#1E2A44">Give Ulta its own text: it does the opposite</text>
-<text x="300.0" y="461.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#1E2A44">of whatever the checker says about it.</text>
+<text x="300.0" y="438.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">اُلٹا کو اس کا اپنا متن دیں: یہ اس کے الٹ کرتا ہے</text>
+<text x="300.0" y="461.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">جو جانچنے والا اس کے بارے میں کہتا ہے۔</text>
 </svg>

@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 632" width="612" height="632" font-family="Noto Sans Arabic, Noto Naskh Arabic, Arial, sans-serif" xml:lang="ur">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612 632" width="612" height="632" font-family="Noto Naskh Arabic, Noto Sans Arabic, Noto Sans, sans-serif" xml:lang="ur">
 <rect width="612" height="632" fill="#FBF6EC"/>
-<text x="306" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">فاصلے کلومیٹر میں (سیدھی لکیر)</text>
+<text x="306" y="36" text-anchor="middle" font-size="22" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">سیدھی لکیر میں فاصلے (کلومیٹر)</text>
 <text x="110" y="109" text-anchor="start" font-size="16" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">اسلام آباد</text>
 <rect x="120" y="70" width="66" height="66" fill="#F6E2B0" stroke="#5E6678"/>
 <text x="153" y="109" text-anchor="middle" font-size="17" fill="#1E2A44">270</text>

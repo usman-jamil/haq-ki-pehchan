@@ -1,30 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Noto Sans, Helvetica, Arial, sans-serif">
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" font-family="Noto Naskh Arabic, Noto Sans Arabic, Noto Sans, sans-serif" xml:lang="ur">
 <rect width="800" height="480" fill="#FBF6EC"/>
 <ellipse cx="300" cy="250" rx="280" ry="210" fill="#F6E2B0" stroke="#E2A01B" stroke-width="3"/>
 <circle cx="230" cy="80" r="11" fill="#E2A01B" stroke="#1E2A44" stroke-width="1.5"/><line x1="245.0" y1="80.0" x2="251.0" y2="80.0" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="240.6" y1="90.6" x2="244.8" y2="94.8" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="230.0" y1="95.0" x2="230.0" y2="101.0" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="219.4" y1="90.6" x2="215.2" y2="94.8" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="215.0" y1="80.0" x2="209.0" y2="80.0" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="219.4" y1="69.4" x2="215.2" y2="65.2" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="230.0" y1="65.0" x2="230.0" y2="59.0" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="240.6" y1="69.4" x2="244.8" y2="65.2" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/>
-<text x="260.0" y="87.0" text-anchor="start" font-size="20" font-weight="bold" fill="#1E2A44">True</text>
+<text x="260.0" y="87.0" text-anchor="end" font-size="20" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">درست</text>
 <ellipse cx="300" cy="285" rx="200" ry="150" fill="#D6E5DB" stroke="#1F6B4A" stroke-width="3"/>
 <path d="M186.0,175.0 l6.0,7.0 l12.0,-14.0" fill="none" stroke="#1F6B4A" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="212.0" y="182.0" text-anchor="start" font-size="19" font-weight="bold" fill="#1F6B4A">Checked (proved)</text>
+<text x="212.0" y="182.0" text-anchor="end" font-size="19" font-weight="bold" fill="#1F6B4A" direction="rtl" unicode-bidi="embed">جانچے گئے (ثابت شدہ)</text>
 <ellipse cx="300" cy="318" rx="140" ry="92" fill="#F1DCD3" stroke="#B4462B" stroke-width="3"/>
 <ellipse cx="300" cy="330" rx="88" ry="58" fill="none" stroke="#B4462B" stroke-width="1.5" stroke-dasharray="5 6" opacity="0.7"/>
 <path d="M265,314 a5,5 0 0 1 10,0" fill="none" stroke="#1E2A44" stroke-width="2"/><rect x="262" y="316" width="16" height="22" rx="3" fill="#F6E2B0" stroke="#B4462B" stroke-width="2.5"/><path d="M270,322 q4,6 0,10 q-4,-4 0,-10" fill="#E2A01B"/>
-<text x="288.0" y="336.0" text-anchor="start" font-size="19" font-weight="bold" fill="#B4462B">Found</text>
+<text x="288.0" y="336.0" text-anchor="end" font-size="19" font-weight="bold" fill="#B4462B" direction="rtl" unicode-bidi="embed">تلاش کیے گئے</text>
 <line x1="211.7" y1="308.8" x2="177.8" y2="301.3" stroke="#B4462B" stroke-width="2"/><polygon points="177.8,301.3 186.5,298.8 184.6,307.2" fill="#B4462B"/>
 <line x1="267.9" y1="271.7" x2="255.5" y2="251.1" stroke="#B4462B" stroke-width="2"/><polygon points="255.5,251.1 263.3,255.6 255.9,260.1" fill="#B4462B"/>
 <line x1="332.1" y1="271.7" x2="344.5" y2="251.1" stroke="#B4462B" stroke-width="2"/><polygon points="344.5,251.1 344.1,260.1 336.7,255.6" fill="#B4462B"/>
 <line x1="388.3" y1="308.8" x2="422.2" y2="301.3" stroke="#B4462B" stroke-width="2"/><polygon points="422.2,301.3 415.4,307.2 413.5,298.8" fill="#B4462B"/>
 <line x1="636" y1="372" x2="431.6" y2="349.5" stroke="#B4462B" stroke-width="1.5"/><circle cx="431.6" cy="349.5" r="4" fill="#B4462B"/>
-<text x="640.0" y="370.0" text-anchor="start" font-size="15" font-weight="bold" fill="#B4462B">AI widens</text>
-<text x="640.0" y="390.0" text-anchor="start" font-size="15" font-weight="bold" fill="#B4462B">what we find</text>
+<text x="640.0" y="370.0" text-anchor="end" font-size="15" font-weight="bold" fill="#B4462B" direction="rtl" unicode-bidi="embed">AI بڑھاتی ہے</text>
+<text x="640.0" y="390.0" text-anchor="end" font-size="15" font-weight="bold" fill="#B4462B" direction="rtl" unicode-bidi="embed">ہماری تلاش کی پہنچ</text>
 <circle cx="432" cy="285" r="16" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/>
-<text x="432.0" y="292.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#1E2A44">?</text>
-<text x="454.0" y="291.0" text-anchor="start" font-size="15" fill="#1E2A44">unknown</text>
+<text x="432.0" y="292.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">؟</text>
+<text x="454.0" y="291.0" text-anchor="end" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">نامعلوم</text>
 <rect x="420" y="102" width="166" height="46" rx="12" fill="#1E2A44"/>
-<text x="503.0" y="121.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#FBF6EC">No one set of rules</text>
-<text x="503.0" y="139.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#FBF6EC">reaches all of it</text>
+<text x="503.0" y="121.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#FBF6EC" direction="rtl" unicode-bidi="embed">قواعد کا کوئی ایک مجموعہ</text>
+<text x="503.0" y="139.0" text-anchor="middle" font-size="13" font-weight="bold" fill="#FBF6EC" direction="rtl" unicode-bidi="embed">تمام سچائی تک نہیں پہنچتا</text>
 <line x1="475" y1="148" x2="458" y2="197" stroke="#1E2A44" stroke-width="2"/>
 <line x1="586" y1="125" x2="636" y2="125" stroke="#1E2A44" stroke-width="1.5"/>
-<text x="640.0" y="121.0" text-anchor="start" font-size="15" font-weight="bold" fill="#1E2A44">No machine</text>
-<text x="640.0" y="141.0" text-anchor="start" font-size="15" font-weight="bold" fill="#1E2A44">closes this gap</text>
+<text x="640.0" y="121.0" text-anchor="end" font-size="15" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">کوئی مشین</text>
+<text x="640.0" y="141.0" text-anchor="end" font-size="15" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">یہ فرق ختم نہیں کرتی</text>
 </svg>

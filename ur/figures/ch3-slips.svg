@@ -1,25 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 538" width="620" height="538" font-family="Noto Sans, Helvetica, Arial, sans-serif">
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 538" width="620" height="538" font-family="Noto Naskh Arabic, Noto Sans Arabic, Noto Sans, sans-serif" xml:lang="ur">
 <rect width="620" height="538" fill="#FBF6EC"/>
-<text x="374.0" y="36.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44">Whose names are on each slip</text>
-<text x="374.0" y="60.0" text-anchor="middle" font-size="14" fill="#5E6678">(names of students 1 to 4)</text>
+<text x="374.0" y="36.0" text-anchor="middle" font-size="17" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">ہر پرچی پر کن کے نام ہیں</text>
+<text x="374.0" y="60.0" text-anchor="middle" font-size="14" fill="#5E6678" direction="rtl" unicode-bidi="embed">(طلبہ 1 سے 4 کے نام)</text>
 <text x="281.0" y="84.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#1E2A44">1</text>
 <text x="343.0" y="84.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#1E2A44">2</text>
 <text x="405.0" y="84.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#1E2A44">3</text>
 <text x="467.0" y="84.0" text-anchor="middle" font-size="16" font-weight="bold" fill="#1E2A44">4</text>
-<text x="234.0" y="133.0" text-anchor="end" font-size="15" fill="#1E2A44">Slip of student 1</text>
+<text x="234.0" y="133.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">طالب علم 1 کی پرچی</text>
 <rect x="250" y="96" width="62" height="62" fill="#E3E6EE" stroke="#1E2A44" stroke-width="1.2"/>
 <circle cx="281.0" cy="127.0" r="9" fill="#1E2A44"/>
 <rect x="312" y="96" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <rect x="374" y="96" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <circle cx="405.0" cy="127.0" r="9" fill="#1E2A44"/>
 <rect x="436" y="96" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
-<text x="234.0" y="195.0" text-anchor="end" font-size="15" fill="#1E2A44">Slip of student 2</text>
+<text x="234.0" y="195.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">طالب علم 2 کی پرچی</text>
 <rect x="250" y="158" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <circle cx="281.0" cy="189.0" r="9" fill="#1E2A44"/>
 <rect x="312" y="158" width="62" height="62" fill="#E3E6EE" stroke="#1E2A44" stroke-width="1.2"/>
 <rect x="374" y="158" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <rect x="436" y="158" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
-<text x="234.0" y="257.0" text-anchor="end" font-size="15" fill="#1E2A44">Slip of student 3</text>
+<text x="234.0" y="257.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">طالب علم 3 کی پرچی</text>
 <rect x="250" y="220" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <rect x="312" y="220" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <circle cx="343.0" cy="251.0" r="9" fill="#1E2A44"/>
@@ -27,12 +28,12 @@
 <circle cx="405.0" cy="251.0" r="9" fill="#1E2A44"/>
 <rect x="436" y="220" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <circle cx="467.0" cy="251.0" r="9" fill="#1E2A44"/>
-<text x="234.0" y="319.0" text-anchor="end" font-size="15" fill="#1E2A44">Slip of student 4</text>
+<text x="234.0" y="319.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">طالب علم 4 کی پرچی</text>
 <rect x="250" y="282" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <rect x="312" y="282" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <rect x="374" y="282" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <rect x="436" y="282" width="62" height="62" fill="#E3E6EE" stroke="#1E2A44" stroke-width="1.2"/>
-<text x="234.0" y="403.0" text-anchor="end" font-size="15" font-weight="bold" fill="#1E2A44">The teacher's slip</text>
+<text x="234.0" y="403.0" text-anchor="start" font-size="15" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">استاد کی پرچی</text>
 <rect x="250" y="366" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <rect x="312" y="366" width="62" height="62" fill="#FBF6EC" stroke="#1E2A44" stroke-width="1.2"/>
 <circle cx="343.0" cy="397.0" r="9" fill="#1E2A44"/>
@@ -44,7 +45,7 @@
 <rect x="312" y="158" width="62" height="62" fill="none" stroke="#1E2A44" stroke-width="3.5"/>
 <rect x="374" y="220" width="62" height="62" fill="none" stroke="#1E2A44" stroke-width="3.5"/>
 <rect x="436" y="282" width="62" height="62" fill="none" stroke="#1E2A44" stroke-width="3.5"/>
-<text x="310.0" y="468.0" text-anchor="middle" font-size="15" fill="#5E6678">Shaded squares: each student meets their own name.</text>
-<text x="310.0" y="492.0" text-anchor="middle" font-size="15" fill="#5E6678">The teacher's slip flips every shaded square,</text>
-<text x="310.0" y="516.0" text-anchor="middle" font-size="15" fill="#5E6678">so it differs from every slip.</text>
+<text x="310.0" y="468.0" text-anchor="middle" font-size="15" fill="#5E6678" direction="rtl" unicode-bidi="embed">رنگین خانے: ہر طالب علم کا اپنا نام۔</text>
+<text x="310.0" y="492.0" text-anchor="middle" font-size="15" fill="#5E6678" direction="rtl" unicode-bidi="embed">استاد کی پرچی ہر رنگین خانے کی حالت الٹ دیتی ہے،</text>
+<text x="310.0" y="516.0" text-anchor="middle" font-size="15" fill="#5E6678" direction="rtl" unicode-bidi="embed">اس لیے یہ ہر پرچی سے مختلف ہے۔</text>
 </svg>

@@ -1,23 +1,23 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 580" width="300" height="580" font-family="Noto Sans Arabic, Noto Naskh Arabic, Arial, sans-serif" xml:lang="ur">
-<rect width="300" height="580" fill="#FBF6EC"/>
-<rect x="20" y="20" width="260" height="540" rx="16" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 600" width="300" height="600" font-family="Noto Naskh Arabic, Noto Sans Arabic, Noto Sans, sans-serif" xml:lang="ur">
+<rect width="300" height="600" fill="#FBF6EC"/>
+<rect x="20" y="20" width="260" height="560" rx="16" fill="#FBF6EC" stroke="#1E2A44" stroke-width="2"/>
 <circle cx="150" cy="52" r="9" fill="none" stroke="#1E2A44" stroke-width="2"/>
 <text x="150.0" y="104.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#1E2A44" direction="rtl" unicode-bidi="embed">غور کرنے کے لیے سوالات</text>
 <line x1="60" y1="124" x2="240" y2="124" stroke="#1E2A44" stroke-width="1.5"/>
-<text x="256" y="176.0" text-anchor="end" font-size="16" font-weight="bold" fill="#5E6678">1</text>
-<text x="236" y="176.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">میں کس پر بھروسا کرتا ہوں،</text>
-<text x="236" y="198.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">اور کیوں؟</text>
+<text x="256" y="172.0" text-anchor="end" font-size="16" font-weight="bold" fill="#5E6678">1</text>
+<text x="236" y="172.0" text-anchor="start" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">میں کیا پہچانتا ہوں،</text>
+<text x="236" y="206.0" text-anchor="start" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">اور کیوں؟</text>
 <text x="256" y="256.0" text-anchor="end" font-size="16" font-weight="bold" fill="#5E6678">2</text>
-<text x="236" y="256.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">پہچان کہاں سے</text>
-<text x="236" y="278.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">آتی ہے؟</text>
-<text x="256" y="336.0" text-anchor="end" font-size="16" font-weight="bold" fill="#5E6678">3</text>
-<text x="236" y="336.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">میں کیا سچ مانتا ہوں</text>
-<text x="236" y="358.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">بغیر ثبوت کے؟</text>
-<text x="256" y="416.0" text-anchor="end" font-size="16" font-weight="bold" fill="#5E6678">4</text>
-<text x="236" y="416.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">ترقی میں کیا چیز</text>
-<text x="236" y="438.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">کم ہو سکتی ہے؟</text>
-<text x="256" y="496.0" text-anchor="end" font-size="16" font-weight="bold" fill="#5E6678">5</text>
-<text x="236" y="496.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">میری رائے کس چیز سے</text>
-<text x="236" y="518.0" text-anchor="start" font-size="15" fill="#1E2A44" direction="rtl" unicode-bidi="embed">بدل سکتی ہے؟</text>
+<text x="236" y="256.0" text-anchor="start" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">پہچان کہاں سے</text>
+<text x="236" y="290.0" text-anchor="start" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">آتی ہے؟</text>
+<text x="256" y="340.0" text-anchor="end" font-size="16" font-weight="bold" fill="#5E6678">3</text>
+<text x="236" y="340.0" text-anchor="start" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">کیا میں اسے پہچان سکتا ہوں</text>
+<text x="236" y="374.0" text-anchor="start" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">جس کا احاطہ نہیں کر سکتا؟</text>
+<text x="256" y="424.0" text-anchor="end" font-size="16" font-weight="bold" fill="#5E6678">4</text>
+<text x="236" y="424.0" text-anchor="start" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">میرے طریقے کی پہنچ</text>
+<text x="236" y="458.0" text-anchor="start" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">کہاں ختم ہوتی ہے؟</text>
+<text x="256" y="508.0" text-anchor="end" font-size="16" font-weight="bold" fill="#5E6678">5</text>
+<text x="236" y="508.0" text-anchor="start" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">کیا چیز میری رائے</text>
+<text x="236" y="542.0" text-anchor="start" font-size="17" fill="#1E2A44" direction="rtl" unicode-bidi="embed">بدل سکتی ہے؟</text>
 </svg>
