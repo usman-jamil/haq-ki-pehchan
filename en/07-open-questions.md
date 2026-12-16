@@ -8,11 +8,15 @@ Role in the argument: the close. Leaves the reader thinking. No verdict
 (notes/reviews/revision-proposal-2026-12.md): the summary follows the new
 step table; questions 2, 3 and 4 no longer use moral or social examples;
 figures 7.1 (the path, was I.2) and 7.2 (two readings, was I.7) moved
-here from the introduction.
+here from the introduction. Second brief (revision-proposal-2026-12b.md):
+the recap is now the two figures; the "misread" paragraph and the
+opening defence are gone (general disclaimers live in the preface and
+introduction); the questions follow brief 25; the closing lines are kept
+word for word.
 
 Rules for this chapter:
-- No new claims and no new argument. The chapter sorts what was shown
-  from what was not, then hands the questions to the reader.
+- No new claims and no new argument. The two figures carry the recap;
+  then the questions go to the reader.
 - Every question is open in both directions. None is a disguised answer.
 - Wording rule: the phrase "beyond comprehension" belongs to chapter 6;
   here step E is described in plain words with its standing.
@@ -27,74 +31,45 @@ stays on the inside back cover.
 -->
 
 We began with a route through eight cities and a question nobody has
-answered. We end with questions too. That is not a failure to reach a
-conclusion. Everything up to now was laid out so that you could judge
-each step for yourself. The next step is yours.
+answered. We end with questions too.
 
-## What was shown, and what was not
+## Where the path went
 
 > **Figure 7.1 (diagram, half page).** The path as seven stepping stones:
 > `en/figures/ch6-path.svg`. Each stone carries its step and its
 > standing; the seventh stands a little apart, across a gap.
 
-**Proven.** In mathematics, truth is larger than proof: any set of rules
-that can be checked step by step, is free of contradiction and is rich
-enough for arithmetic leaves some true statement unproved. Each such
-statement can be proved from larger rules, but no one set proves them
-all. No such system can prove its own freedom from contradiction. No
-machine escapes these limits, however fast it runs.
-
-**Open.** Whether finding is really harder than checking. Nobody knows,
-and nothing in this booklet rests on it.
-
-**Argued.** That the limit of a method is not, by itself, the limit of
-truth; that the rule "only what can be verified can be true" fails its
-own test; and that conclusive proof is not the only basis on which people
-recognise truth (chapter 5). These are arguments. Look for a flaw.
-
-**Argued from counting.** That most truths will never be understood by
-anyone, simply because there are infinitely many of them (chapter 6).
-
-**Widely held, not proven.** That human understanding is limited, and
-that some truths could not be understood even in principle. Many hold
-this; it is not a theorem.
-
-**A step of faith.** That this could point to a Creator, recognised but
-never comprehended. Chapter 6 offered it as an invitation and set the
-other reading beside it.
-
-So if anyone tells you this booklet proved that Allah exists, they have
-misread it. If anyone tells you it proved that faith is unreasonable,
-they have misread it too.
+The stones carry what each step was worth: proven, unproven, argued,
+widely held, or a step of faith.
 
 > **Figure 7.2 (diagram, half page).** Common ground, two readings:
 > `en/figures/ch7-readings.svg`. A broad base, "Common ground (proven)":
 > "In mathematics, truth is larger than proof", "No such system proves
-> its own consistency", "No machine escapes this". From it rise two paths of
-> exactly equal size, in ink only: "The limits of finite minds in a world
-> that simply is" and "A sign of a truth greater than us, that could
-> point to a Creator". Between them: "You decide".
+> its own consistency", "No machine escapes this". From it rise two paths
+> of exactly equal size, in ink only: "The limits of finite minds in a
+> world that simply is" and "Signs of a Creator, recognised, not
+> comprehended". Between them: "You decide".
 
 Someone who believes and someone who does not can stand on the same
-proven ground. The theorems do not choose between them.
+proven ground.
 
 ## Questions to carry
 
-**1. Nobody lives by conclusive proof alone. So what do you trust, and
-for what reasons?** Would you accept your reasons if someone else gave
-them to you?
+**1. What do you recognise as true, and on what grounds?** Proof,
+evidence, testimony, memory, reasoning: which of them carries which of
+your beliefs? Would you accept your grounds if someone else offered them
+to you?
 
-**2. When you recognise something as true before you can explain why,
-where does that recognition come from?** You have been sure a face was
-familiar before you could say whose it was. In chapter 2 you saw that a
-statement was true although the rules could not prove it. Some will say
+**2. When you recognise something before you can explain it, where does
+that recognition come from?** You have been sure a face was familiar
+before you could say whose it was. In chapter 2 you saw that a statement
+was true although the rules could not prove it. Some will say
 upbringing and the way our minds were shaped. Some will say fitra. Some
 will say both.
 
-**3. Which things do you hold to be true without proof?** That your
-memory of yesterday is real. That a friend means what she says. That the
-world did not begin this morning. Make your own list. It may be longer
-than you expect.
+**3. Can you recognise what you cannot comprehend?** You know the number
+nobody will ever write is there, and you will never see it. Is
+recognising the Creator like that, or unlike it?
 
 **4. Where does a method you trust stop, and does truth stop there
 too?** Think of proof, of measurement, of your own eyes. For each, ask
@@ -111,8 +86,7 @@ Talk about these questions with friends, teachers, parents, and people
 who disagree with you. Listen for the strongest form of the other view
 before you answer it. The Quran asks its readers, again and again, to
 reflect on what they see around them (Quran 3:190), and it says that
-there is no compulsion in religion (Quran 2:256). This booklet asks only
-that you reflect, and it leaves the choice with you.
+there is no compulsion in religion (Quran 2:256).
 
 Does the recognition of truth depend on proof? You have followed the
 question this far. Where it leads from here is yours to find.
@@ -135,9 +109,10 @@ translation or a local edition is available (F65, F67, F69).
 
 > **Figure 7.3 (small, a bookmark).** The five questions, short, on a
 > tall card that can be copied and kept: `en/figures/ch7-bookmark.svg`.
-> Heading "Questions to carry", then: "What do I trust, and why?";
-> "Where does recognition come from?"; "What do I hold true without
-> proof?"; "Where does my method stop?"; "What would change my mind?".
+> Heading "Questions to carry", then: "What do I recognise, and why?";
+> "Where does recognition come from?"; "Can I recognise what I cannot
+> comprehend?"; "Where does my method stop?"; "What would change my
+> mind?".
 > Ink on cream, a small punched hole at the top. No icons.
 
 ## Claims to verify
