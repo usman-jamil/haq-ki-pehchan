@@ -6,15 +6,23 @@ before changing anything.
 ## Audience and aim
 
 - Readers are young people in Pakistan, many of them sceptical.
-- The booklet has ONE subject: the existence of truth beyond what can be
-  verified. Do not add a second theme (for example the scientific heritage
-  of the region).
-- The motivation: material gain, measurable truth and scientific advancement
-  have not solved the social struggles of society, possibly because
-  something very fundamental is being missed. State this as a possibility,
-  not a conclusion.
-- The aim is to invite thinking beyond the tangible, not to win an argument.
-  The reader is free to think in any direction.
+- The booklet has ONE subject: truth, proof and the recognition of truth.
+  It keeps two questions apart: (A) can a truth exist without proof? and
+  (B) can a person recognise a truth without proof? The title asks B. Do
+  not add a second theme (for example the scientific heritage of the
+  region).
+- Unifying principle: the limits of a method of knowing are not
+  necessarily the limits of truth itself.
+- The motivation is intellectual: many people quietly assume that only
+  what is proved or verified counts as known, and mathematics now has
+  something exact to say about that assumption. The booklet makes no
+  social, moral or societal argument (loneliness, injustice, progress,
+  morality, the meaning of life). That argument was removed on 16
+  December 2026 (`notes/reviews/revision-proposal-2026-12.md`); do not
+  bring it back or replace it with other social content.
+- The aim is to invite reflection on ultimate truth and the recognition of
+  Allah (al-Haqq), not to win an argument. The reader is free to think in
+  any direction.
 
 ## Rules for the content
 
@@ -36,11 +44,14 @@ before changing anything.
    the word budget in `OUTLINE.md`.
 5. **End with questions.** The final chapter gives no verdict.
 6. **Keep three phrases apart.** "Beyond proof" for Gödel and Turing
-   (chapters 2 to 4), "beyond measurement" for chapter 5, and "beyond
-   comprehension" only in chapter 6, argued as widely agreed but not a
-   theorem. Two exceptions: the introduction previews all three phrases,
-   each tied to its chapter and its standing, and the preface may state
-   the author's own belief in truth beyond comprehension, as his belief.
+   (chapters 2 to 4: true, but not provable by a given system; proven),
+   "beyond conclusive proof" for chapter 5 (recognised for reasons, though
+   no method settles it conclusively; argued), and "beyond comprehension"
+   only in chapter 6, with its three strengths kept apart (not currently,
+   may never, could not possibly) and never presented as a theorem. Two
+   exceptions: the introduction may name all three phrases, each tied to
+   its chapter and its standing, and the preface may state the author's
+   own belief in truth beyond comprehension, as his belief.
    The step of faith is the next one, that this could point to a
    Creator, and it is always marked as such, with the naturalist reading
    given equal room.
@@ -56,14 +67,21 @@ before changing anything.
    invites looking, reflecting, questioning and asking for evidence, and
    where the booklet describes the Islamic tradition. Never use an ayah as
    a premise in the argument.
+   Keep the categories of truth apart: a true statement of mathematics,
+   what is provable in a given system, empirical truth, philosophical
+   truth, theological truth, and al-Haqq, the Truth, a name of Allah. In
+   English, "check" is for the three layers (mathematics) and "verify" for
+   the verification rule and empirical confirmation.
 10. **Neutral on humans and machines.** Machines are tools people build to
     pursue their own goals. The booklet does not argue that human minds
     escape the limits machines face, nor that they do not.
 11. **Illustrations are on hold.** Since 14 December 2026 the chapters
     carry no illustrations until the text is complete; then pictures are
-    chosen afresh from the content. Kept now: the seven summary diagrams
-    in the introduction, the chapter 1 map and distance chart (the puzzle
-    needs them), and the bookmark. When pictures return, people are shown
+    chosen afresh from the content. Diagrams that explain the argument
+    are kept where they explain it: the three layers (ch2), the bridge
+    (ch3), beyond proof and beyond comprehension (ch6), the path and the
+    two readings (ch7), the chapter 1 map and distance chart (the puzzle
+    needs them), and the bookmark. The introduction carries none. When pictures return, people are shown
     in Pakistani dress and Pakistani settings, briefs go in the chapter
     file and are listed in `notes/illustrations.md`, and diagrams are
     drawn as SVG in `en/figures/` by scripts in `tools/`.
@@ -95,9 +113,13 @@ before changing anything.
 - Length: this is a booklet, not a book: 100 printed pages at most, all
   in. (The earlier 40 to 50 page limit was lifted on 14 December 2026.)
 - Seven chapters plus a preface and an introduction, following the
-  single direction in `OUTLINE.md`. The introduction states the aim and
-  the whole train of thought in plain words before the mathematics
-  starts. The heritage chapter is removed.
+  single direction in `OUTLINE.md`. The introduction is short: it states
+  the two questions and how firm each step will be, without giving away
+  the results. The heritage chapter is removed.
+- Chapter 5 is "A method and its limits", the philosophical bridge: truth
+  and methods; proof, evidence and reasons; the four readings of the
+  verification rule; knowing *that* and understanding *what*. Decided 16
+  December 2026; it replaced "What cannot be measured".
 - The preface leans, implicitly, towards a higher truth (Allah): the
   title word حق is also al-Haqq, a name of Allah, and the preface says so
   once, as the author's hope. The chapters keep the argument fair to
@@ -105,8 +127,11 @@ before changing anything.
 - Printed in full colour on good paper, with a four-colour palette (ink,
   green, terracotta, saffron) on a cream page. Finding, checking and true
   have fixed colours and icons. See `notes/design.md`.
-- Findable, verifiable and true are linked layers, not equal ones. The text
-  must keep them distinct and never present them as the same thing.
+- Found, checked and true are linked layers, not equal ones. The text
+  must keep them distinct and never present them as the same thing. The
+  two gaps are of different kinds: finding vs checking is about time
+  (unproven); proved vs true is about possibility (proven), and "whatever
+  is proved is true" holds only for rules that never prove anything false.
   Chapter 1 introduces them lightly; chapters 2 and 3 return to them.
 - The chapter 1 puzzle is a route through cities on the map of Pakistan
   (the travelling salesman problem), not Sudoku and not a wedding.

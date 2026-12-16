@@ -14,18 +14,23 @@ written by Claude, and the front matter says so (`en/front-matter.md`).
 
 ## What the booklet does
 
-It has one subject: truth beyond what can be verified. It starts from a
-famous unsolved question in mathematics (P vs NP: is checking a correct
-answer fundamentally easier than finding one?), moves through the proven
-limits of proof (Gödel, Turing), asks whether the same pattern holds in
-human life, and invites the reader to consider that a truth beyond our
-comprehension could point to a Creator. It ends with questions, not a
-verdict. See `OUTLINE.md` for how the argument is built.
+It has one subject: truth, proof and the recognition of truth. It keeps
+two questions apart: can a truth exist without proof, and can a person
+recognise a truth without proof? The title asks the second.
 
-A short introduction sets out the aim and the whole path in plain words,
-with seven summary diagrams, before the mathematics starts. The preface
-says, in the author's voice and without arguing it, where his own hope
-lies: حق, truth, is also al-Haqq, a name of Allah.
+It starts from a famous unsolved question in mathematics (P vs NP: is
+checking a correct answer fundamentally easier than finding one?), moves
+through the proven limits of proof (Gödel, Turing), and then asks, as
+philosophy, whether the limits of a method of knowing are the limits of
+truth. It ends by inviting the reader to consider that a truth beyond our
+comprehension, recognised but never comprehended, could point to a
+Creator. It ends with questions, not a verdict. See `OUTLINE.md` for how
+the argument is built.
+
+A short introduction names the two questions and says how firm each step
+will be, without giving the results away. The preface says, in the
+author's voice and without arguing it, where his own hope lies: حق,
+truth, is also al-Haqq, a name of Allah.
 
 It will be printed in full colour. Illustrations are on hold until the
 text is complete; then they will be chosen from the content, with people
@@ -68,6 +73,6 @@ and places from Pakistan.
 | 2 | The shock | draft | no | no | no |
 | 3 | Seeing from outside | draft | no | no | no |
 | 4 | Can AI escape? | draft | no | no | no |
-| 5 | What cannot be measured | draft | no | no | no |
+| 5 | A method and its limits | draft | no | no | no |
 | 6 | The turn | draft | no | no | no |
 | 7 | Open questions | draft | no | no | no |

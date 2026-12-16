@@ -1,5 +1,13 @@
 # Theology and coherence review
 
+> **Historical.** This review describes the text before the revision of
+> 16 December 2026 (`notes/reviews/revision-proposal-2026-12.md`). Since
+> then the social and moral argument has been removed (cruelty, worth,
+> meaning, progress), chapter 5 has been rebuilt as "A method and its
+> limits", the introduction's diagrams have moved into the chapters, and
+> Quran 91:7 to 91:8 has been removed. Where this review cites those
+> passages, read it as a record, not as the current text.
+
 Reviewer: Claude, 14 December 2026, at the author's request ("I have
 concerns regarding the theology of the book. I want this to be coherent.").
 Read: `en/00` to `en/07` as they stood at 765299e, `OUTLINE.md`,
