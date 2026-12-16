@@ -21,11 +21,11 @@ from ch3_figures import INK_TINT, text  # noqa: E402
 
 STEPS = [
     ("1", ["Finding may be", "harder than checking"], "Unproven", "open"),
-    ("2", ["Truth is larger", "than proof"], "Proven", "proven"),
-    ("3", ["No system vouches", "for itself"], "Proven", "proven"),
+    ("2", ["In mathematics, truth", "is larger than proof"], "Proven", "proven"),
+    ("3", ["Rules cannot prove", "they are consistent"], "Proven", "proven"),
     ("4", ["No machine", "escapes this"], "Proven", "proven"),
-    ("5", ["What matters most", "is not measured"], "A parallel", "parallel"),
-    ("6", ["Some truth is beyond", "comprehension"], "Widely agreed", "agreed"),
+    ("5", ["Truth may reach", "past a method"], "Argued", "parallel"),
+    ("6", ["Some truth may be", "beyond comprehension"], "Widely held", "agreed"),
     ("7", ["This could point", "to a Creator"], "A step of faith", "faith"),
 ]
 
@@ -45,7 +45,7 @@ def pill(x, y, label, kind):
 
 
 def path():
-    """Figure 6.2: the path as seven stepping stones, each with its standing."""
+    """Figure 7.1 (was 6.2, then I.2): the path as seven stepping stones."""
     b = []
     xs = [85, 235, 385, 535, 685, 835, 1035]
     ys = [70] * 7
@@ -66,7 +66,7 @@ def path():
              f'stroke-width="1.5" stroke-dasharray="4 6"/>')
     b.append(text(935, 36, "a gap", 14, GREY))
     b.append(text(560, 280, "Steps 2 to 4 are mathematics. Step 5 leaves it. "
-                  "Step 6 is widely agreed. Step 7 is not a result.", 14,
+                  "Step 6 is widely held, not a theorem. Step 7 is not a result.", 14,
                   GREY))
     return svg(1120, 300, b)
 
@@ -82,7 +82,7 @@ def star(x, y, r=11):
 
 
 def step():
-    """Figure 6.3: beyond proof (understood), and beyond comprehension."""
+    """Figure 6.1 (was 6.3, then I.6): beyond proof, and beyond comprehension."""
     b = []
     cx, cy = 330, 260
     # True: larger than understanding. Inside part solid, outside dashed.
@@ -109,7 +109,8 @@ def step():
     gx, gy = cx + 120, cy - 40
     b.append(star(gx, gy))
     b.append(text(gx, gy + 32, "Beyond proof,", 14, bold=True))
-    b.append(text(gx, gy + 50, "yet understood", 14, bold=True))
+    b.append(text(gx, gy + 50, "recognised", 14, bold=True))
+    b.append(text(gx, gy + 68, "for a reason", 14, bold=True))
     # Sun for true, inside the understood part.
     b.append(sun(cx - 70, cy - 105, 10))
     b.append(text(cx - 52, cy - 99, "True", 17, anchor="start", bold=True))
@@ -120,8 +121,8 @@ def step():
              f'<circle cx="680" cy="200" r="4" fill="{INK}"/>')
     b.append(text(lx, 96, "Beyond comprehension:", 15, anchor="start",
                   bold=True))
-    b.append(text(lx, 118, "not a theorem,", 15, anchor="start"))
-    b.append(text(lx, 138, "but hard to deny", 15, anchor="start"))
+    b.append(text(lx, 118, "held by many,", 15, anchor="start"))
+    b.append(text(lx, 138, "not a theorem", 15, anchor="start"))
     return svg(960, 520, b)
 
 

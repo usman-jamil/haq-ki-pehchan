@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600" height="480" font-family="Noto Sans, Helvetica, Arial, sans-serif">
-<rect width="600" height="480" fill="#FBF6EC"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" width="600" height="520" font-family="Noto Sans, Helvetica, Arial, sans-serif">
+<rect width="600" height="520" fill="#FBF6EC"/>
 <ellipse cx="300" cy="250" rx="280" ry="210" fill="#F6E2B0" stroke="#E2A01B" stroke-width="3"/>
 <circle cx="230" cy="80" r="11" fill="#E2A01B" stroke="#1E2A44" stroke-width="1.5"/><line x1="245.0" y1="80.0" x2="251.0" y2="80.0" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="240.6" y1="90.6" x2="244.8" y2="94.8" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="230.0" y1="95.0" x2="230.0" y2="101.0" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="219.4" y1="90.6" x2="215.2" y2="94.8" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="215.0" y1="80.0" x2="209.0" y2="80.0" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="219.4" y1="69.4" x2="215.2" y2="65.2" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="230.0" y1="65.0" x2="230.0" y2="59.0" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/><line x1="240.6" y1="69.4" x2="244.8" y2="65.2" stroke="#E2A01B" stroke-width="3" stroke-linecap="round"/>
 <text x="260" y="87" font-size="20" font-weight="bold" fill="#1E2A44">True</text>
 <ellipse cx="300" cy="285" rx="200" ry="150" fill="#D6E5DB" stroke="#1F6B4A" stroke-width="3"/>
 <path d="M186.0,175.0 l6.0,7.0 l12.0,-14.0" fill="none" stroke="#1F6B4A" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="212" y="182" font-size="19" font-weight="bold" fill="#1F6B4A">Checked (proved)</text>
+<text x="212" y="182" font-size="19" font-weight="bold" fill="#1F6B4A">Checked (step by step)</text>
 <ellipse cx="300" cy="320" rx="110" ry="80" fill="#F1DCD3" stroke="#B4462B" stroke-width="3"/>
 <path d="M217,304 a5,5 0 0 1 10,0" fill="none" stroke="#1E2A44" stroke-width="2"/><rect x="214" y="306" width="16" height="22" rx="3" fill="#F6E2B0" stroke="#B4462B" stroke-width="2.5"/><path d="M222,312 q4,6 0,10 q-4,-4 0,-10" fill="#E2A01B"/>
 <text x="240" y="326" font-size="19" font-weight="bold" fill="#B4462B">Found quickly</text>
@@ -15,4 +15,7 @@
 <text x="511" y="123" text-anchor="middle" font-size="13" font-weight="bold" fill="#FBF6EC">No one set of rules</text>
 <text x="511" y="141" text-anchor="middle" font-size="13" font-weight="bold" fill="#FBF6EC">reaches all of it</text>
 <line x1="475" y1="150" x2="458" y2="197" stroke="#1E2A44" stroke-width="2"/>
+<text x="511" y="72" text-anchor="middle" font-size="12" font-style="italic" fill="#1E2A44">if the rules never</text>
+<text x="511" y="88" text-anchor="middle" font-size="12" font-style="italic" fill="#1E2A44">prove anything false</text>
+<text x="300" y="500" text-anchor="middle" font-size="14" font-style="italic" fill="#1E2A44">A picture of how the ideas sit, not a theorem</text>
 </svg>

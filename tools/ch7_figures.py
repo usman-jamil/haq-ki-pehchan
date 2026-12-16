@@ -25,10 +25,13 @@ def readings():
              f'fill="{GREEN_TINT}" stroke="{GREEN}" stroke-width="2.5"/>')
     b.append(tick(325, 362, 1.0))
     b.append(text(460, 370, "Common ground (proven)", 18, bold=True))
-    items = ["Truth is larger than proof", "No system vouches for itself",
-             "No machine escapes this"]
-    for i, item in enumerate(items):
-        b.append(text(210 + i * 240, 408, item, 15))
+    items = [["In mathematics, truth", "is larger than proof"],
+             ["No such system proves", "its own consistency"],
+             ["No machine escapes this"]]
+    for i, lines in enumerate(items):
+        y0 = 408 - 9 * (len(lines) - 1)
+        for k, line in enumerate(lines):
+            b.append(text(210 + i * 240, y0 + 18 * k, line, 15))
     # Two paths, mirror images of each other.
     for side in (-1, 1):
         x2 = 450 + side * 220
@@ -49,7 +52,7 @@ QUESTIONS = [
     ["What do I trust,", "and why?"],
     ["Where does recognition", "come from?"],
     ["What do I hold true", "without proof?"],
-    ["What might progress", "be missing?"],
+    ["Where does my", "method stop?"],
     ["What would change", "my mind?"],
 ]
 

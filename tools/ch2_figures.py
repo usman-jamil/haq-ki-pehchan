@@ -119,7 +119,7 @@ def three_layers():
              f'stroke="{GREEN}" stroke-width="3"/>')
     b.append(tick(cx - 105, 175))
     b.append(f'<text x="{cx - 88}" y="182" font-size="19" font-weight="bold" '
-             f'fill="{GREEN}">Checked (proved)</text>')
+             f'fill="{GREEN}">Checked (step by step)</text>')
     # Inner: found.
     b.append(f'<ellipse cx="{cx}" cy="320" rx="110" ry="80" fill="{TERRACOTTA_TINT}" '
              f'stroke="{TERRACOTTA}" stroke-width="3"/>')
@@ -140,7 +140,14 @@ def three_layers():
                  f'font-size="13" font-weight="bold" fill="{PAPER}">{line}</text>')
     b.append(f'<line x1="{cx + 175}" y1="150" x2="{cx + 158}" y2="197" '
              f'stroke="{INK}" stroke-width="2"/>')
-    return svg(600, 480, b)
+    # The soundness note on the outer border (13.3 of the revision proposal).
+    for i, line in enumerate(["if the rules never", "prove anything false"]):
+        b.append(f'<text x="{cx + 211}" y="{72 + i * 16}" text-anchor="middle" '
+                 f'font-size="12" font-style="italic" fill="{INK}">{line}</text>')
+    b.append(f'<text x="{cx}" y="500" text-anchor="middle" font-size="14" '
+             f'font-style="italic" fill="{INK}">A picture of how the ideas '
+             f'sit, not a theorem</text>')
+    return svg(600, 520, b)
 
 
 if __name__ == "__main__":
