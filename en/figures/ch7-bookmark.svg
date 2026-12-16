@@ -5,14 +5,14 @@
 <text x="150.0" y="104.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#1E2A44">Questions to carry</text>
 <line x1="60" y1="124" x2="240" y2="124" stroke="#1E2A44" stroke-width="1.5"/>
 <text x="44.0" y="176.0" text-anchor="start" font-size="16" font-weight="bold" fill="#5E6678">1</text>
-<text x="64.0" y="176.0" text-anchor="start" font-size="15" fill="#1E2A44">What do I trust,</text>
+<text x="64.0" y="176.0" text-anchor="start" font-size="15" fill="#1E2A44">What do I recognise,</text>
 <text x="64.0" y="198.0" text-anchor="start" font-size="15" fill="#1E2A44">and why?</text>
 <text x="44.0" y="256.0" text-anchor="start" font-size="16" font-weight="bold" fill="#5E6678">2</text>
 <text x="64.0" y="256.0" text-anchor="start" font-size="15" fill="#1E2A44">Where does recognition</text>
 <text x="64.0" y="278.0" text-anchor="start" font-size="15" fill="#1E2A44">come from?</text>
 <text x="44.0" y="336.0" text-anchor="start" font-size="16" font-weight="bold" fill="#5E6678">3</text>
-<text x="64.0" y="336.0" text-anchor="start" font-size="15" fill="#1E2A44">What do I hold true</text>
-<text x="64.0" y="358.0" text-anchor="start" font-size="15" fill="#1E2A44">without proof?</text>
+<text x="64.0" y="336.0" text-anchor="start" font-size="15" fill="#1E2A44">Can I recognise what</text>
+<text x="64.0" y="358.0" text-anchor="start" font-size="15" fill="#1E2A44">I cannot comprehend?</text>
 <text x="44.0" y="416.0" text-anchor="start" font-size="16" font-weight="bold" fill="#5E6678">4</text>
 <text x="64.0" y="416.0" text-anchor="start" font-size="15" fill="#1E2A44">Where does my</text>
 <text x="64.0" y="438.0" text-anchor="start" font-size="15" fill="#1E2A44">method stop?</text>

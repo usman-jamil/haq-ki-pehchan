@@ -26,7 +26,7 @@ STEPS = [
     ("4", ["No machine", "escapes this"], "Proven", "proven"),
     ("5", ["Truth may reach", "past a method"], "Argued", "parallel"),
     ("6", ["Some truth may be", "beyond comprehension"], "Widely held", "agreed"),
-    ("7", ["This could point", "to a Creator"], "A step of faith", "faith"),
+    ("7", ["Signs could point", "to a Creator"], "A step of faith", "faith"),
 ]
 
 

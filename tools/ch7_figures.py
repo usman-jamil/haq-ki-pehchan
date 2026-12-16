@@ -42,16 +42,16 @@ def readings():
                  f'stroke-linejoin="round"/>')
     b.append(box(60, 60, 340, 105, ["The limits of finite minds",
                                     "in a world that simply is"]))
-    b.append(box(500, 60, 340, 105, ["A sign of a truth greater than us,",
-                                     "that could point to a Creator"]))
+    b.append(box(500, 60, 340, 105, ["Signs of a Creator,",
+                                     "recognised, not comprehended"]))
     b.append(text(450, 200, "You decide", 18, bold=True))
     return svg(900, 460, b)
 
 
 QUESTIONS = [
-    ["What do I trust,", "and why?"],
+    ["What do I recognise,", "and why?"],
     ["Where does recognition", "come from?"],
-    ["What do I hold true", "without proof?"],
+    ["Can I recognise what", "I cannot comprehend?"],
     ["Where does my", "method stop?"],
     ["What would change", "my mind?"],
 ]
